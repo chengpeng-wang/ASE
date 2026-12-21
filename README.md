@@ -1,6 +1,6 @@
 # Agentic Software Engineering (ASE) <a href="https://github.com/PurCL/ASE"><img src="https://img.shields.io/github/stars/PurCL/ASE" width="120" height="26" /></a>
 
-A curated literature database of **1,663** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
+A curated literature database of **1,687** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
 
 ## Table of Contents
 
@@ -100,37 +100,67 @@ Tracked venues:
 
 ## Taxonomy
 
-Papers are classified using a two-level taxonomy with 9 top-level categories and 47 sub-categories. A paper may carry multiple labels. The taxonomy is organized into three super-groups:
+<!-- TAXONOMY:START -->
 
-### Agent for SE
+Papers are classified using a two-level taxonomy with 14 top-level categories and 68 sub-categories (defined in [`data/taxonomy.json`](data/taxonomy.json)). A paper may carry multiple labels. The taxonomy is organized into 6 super-groups and centres on **agentic program analysis in both directions**: agents that perform program analysis, and program analysis for agents.
 
-Papers where LLMs or AI agents are applied to core software engineering tasks.
+### Agents for Program Analysis
 
-| Category | Sub-Categories | Papers |
-|----------|---------------|--------|
-| **Code Generation** | Program Synthesis (410), Code Completion (68), Program Repair (223), Code Translation (69), Decompilation (23), Refactoring (37) | 750 |
-| **Static Analysis** | Bug Detection (249), Program Verification (44), Specification Inference (33), Type Inference (18), Data-flow Analysis (23), Taint Analysis (16), Code Summarization (67), Code Search (51), Clone Detection (21), Call Graph Analysis (8), Symbolic Execution (7), Pointer Analysis (3), Abstract Interpretation (3) | 446 |
-| **Dynamic Analysis** | Test Case Generation (118), Fuzzing (58), Domain-Specific Testing (56), Debugging (40), PoC and Exploit Generation (23), Test Oracle (19), Bug Reproduction (19), Mutation Testing (6) | 287 |
-| **Code Model** | Model Training (407), Binary and IR Model (35) | 427 |
-| **Other SE Tasks** | Doc/Comment/Commit Message Generation (35), Log Analysis (34), Code Review (29) | 96 |
-
-### Agent Design and Analysis
-
-Research on agent architectures and the safety and security properties of code-oriented LLMs.
+LLMs and agents that analyze, verify, test and secure programs. This is the primary focus of the database.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Agent Design** | Planning (206), Tool Use (156), Multi-Agent (96), Memory Management (30) | 328 |
-| **Model Safety and Security** | Adversarial Attack (85), Jailbreaking (66), Secure Code Generation (65), Memorization (40), Backdoor Detection (36), Watermarking (35) | 267 |
-| **Agent Safety and Security** | Prompt Injection (73), Agent Defense (36), Access Control (12) | 97 |
+| **Static Analysis** | Bug Detection (165), Analyzer Augmentation (38), Data-flow and Taint Analysis (38), Call Graph and Pointer Analysis (11), Type Inference (18), Symbolic Execution and Abstract Interpretation (10), Program Semantics Reasoning (26) | 240 |
+| **Formal Verification** | Specification Inference (43), Invariant Synthesis (12), Proof Generation (22), Model Checking and Protocol Verification (6), Verified Code Generation (12) | 79 |
+| **Dynamic Analysis** | Test Generation (123), Test Oracle (19), Fuzzing (63), Domain-Specific Testing (56), Debugging and Fault Localization (51), Bug Reproduction (19), Mutation Testing (6) | 286 |
+| **Security Analysis** | Vulnerability Detection (95), Exploit and Penetration Testing (37), Binary Analysis and Decompilation (41), Malware and Supply Chain (12), Smart Contract Security (33), Patch and Vulnerability Management (22) | 198 |
+
+### Program Analysis for Agents
+
+Program analysis that grounds, checks, debugs and secures LLM agents. This is the second focus of the database.
+
+| Category | Sub-Categories | Papers |
+|----------|---------------|--------|
+| **Analysis-Augmented Agents** | Code Context Retrieval (23), Constrained and Feedback-Guided Generation (29), Output Validation (23) | 74 |
+| **Agent Reliability** | Trajectory and Failure Analysis (12), Agent Harness and Framework Bugs (7), Agent Testing and Observability (12) | 30 |
+| **Agent Security** | Prompt Injection (73), Runtime Defense and Policy Enforcement (40), Isolation and Access Control (7), Tool and MCP Security (13) | 92 |
+
+### Agents for Software Development
+
+LLMs and agents that write, transform and maintain software.
+
+| Category | Sub-Categories | Papers |
+|----------|---------------|--------|
+| **Code Generation** | Program Synthesis (417), Code Completion (68), Issue Resolution and Repo-Level Coding (27), Program Repair (224), Code Translation and Migration (69), Refactoring and Optimization (50) | 744 |
+| **Software Maintenance** | Code Review (29), Documentation and Summarization (100), Log Analysis and Incident Management (40), Build and Environment Setup (20), Code Search and Clone Detection (68), Requirements and Design (23) | 257 |
+
+### Foundations
+
+Agent architectures, code models, and the safety and security of the models themselves.
+
+| Category | Sub-Categories | Papers |
+|----------|---------------|--------|
+| **Agent Design** | Planning and Search (208), Memory and Context Management (34), Tool Use (159), Multi-Agent (98), Self-Refinement (24) | 349 |
+| **Code Model** | Model Training and Data (408), Reinforcement Learning and Rewards (34), Representation and Interpretability (63), Binary and IR Model (35) | 466 |
+| **Model Safety and Security** | Adversarial Attack (85), Backdoor and Poisoning (36), Memorization and Privacy (40), Secure Code Generation (65), Watermarking and Provenance (35), Jailbreaking and Misuse (66) | 267 |
 
 ### Evaluation
 
-Benchmarks, empirical studies, and surveys that assess LLM/agent capabilities for code.
+Benchmarks, empirical and user studies, and surveys.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Evaluation** | Empirical Study (620), Benchmark (392), Survey (26) | 914 |
+| **Evaluation** | Benchmark (397), Empirical Study (625), User Study and Practice (33), Survey (43) | 935 |
+
+### Scope
+
+Papers kept for context whose core is not code, programs or software.
+
+| Category | Sub-Categories | Papers |
+|----------|---------------|--------|
+| **Peripheral** | General LLM Safety (42), General LLM Agents (16) | 58 |
+
+<!-- TAXONOMY:END -->
 
 ---
 
@@ -291,7 +321,7 @@ Full documentation: `.claude/skills/paper-labeler/USAGE.md`
    }
    ```
 2. Labels must be drawn from the [taxonomy](#taxonomy) above.
-3. Rebuild the website: `python .claude/skills/paper-labeler/scripts/build_site.py`.
+3. Rebuild the website and README counts: `python .claude/skills/paper-labeler/scripts/build_site.py && python .claude/skills/paper-labeler/scripts/update_readme.py`.
 4. Open a pull request.
 
 ### Add a new venue
@@ -315,7 +345,7 @@ The pipeline is fully configurable. To track a **different research topic** acro
 
 - **`## Relevance Criteria`** — keyword lists and the natural-language prompt used by Claude to decide whether a paper is relevant. For example, to track LLM-for-theorem-proving, add proof-related keywords and update the relevance description.
 
-- **`## Label Taxonomy`** — the two-level category hierarchy. Add, remove, or rename categories as needed. After editing, keep the `TAXONOMY` dict in `build_site.py` and `label_papers.py` in sync.
+- **`data/taxonomy.json`** — the two-level category hierarchy, super-groups and one-line definitions. It is the single source of truth: `label_papers.py` and `build_site.py` both read it. After editing it, update the `## Label Taxonomy` section of `SKILL.md`, then run `build_site.py` and `update_readme.py`.
 
 Re-run the pipeline on existing rawdata to reclassify papers under the updated taxonomy:
 

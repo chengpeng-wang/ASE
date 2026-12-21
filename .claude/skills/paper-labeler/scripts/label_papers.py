@@ -31,81 +31,23 @@ import os
 import sys
 import time
 
-TAXONOMY = {
-    "Code Generation": [
-        "Program Synthesis",
-        "Code Completion",
-        "Program Repair",
-        "Code Translation",
-        "Decompilation",
-        "Refactoring",
-    ],
-    "Static Analysis": [
-        "Bug Detection",
-        "Program Verification",
-        "Specification Inference",
-        "Pointer Analysis",
-        "Call Graph Analysis",
-        "Type Inference",
-        "Data-flow Analysis",
-        "Taint Analysis",
-        "Symbolic Execution",
-        "Abstract Interpretation",
-        "Code Summarization",
-        "Code Search",
-        "Clone Detection",
-    ],
-    "Dynamic Analysis": [
-        "Test Case Generation",
-        "Test Oracle",
-        "Fuzzing",
-        "Debugging",
-        "Mutation Testing",
-        "Bug Reproduction",
-        "Domain-Specific Testing",
-        "PoC and Exploit Generation",
-    ],
-    "Model Safety and Security": [
-        "Adversarial Attack",
-        "Backdoor Detection",
-        "Memorization",
-        "Secure Code Generation",
-        "Watermarking",
-        "Jailbreaking",
-    ],
-    "Agent Safety and Security": [
-        "Prompt Injection",
-        "Agent Defense",
-        "Access Control",
-    ],
-    "Agent Design": [
-        "Planning",
-        "Memory Management",
-        "Tool Use",
-        "Multi-Agent",
-    ],
-    "Code Model": [
-        "Model Training",
-        "Binary and IR Model",
-    ],
-    "Other SE Tasks": [
-        "Code Review",
-        "Doc/Comment/Commit Message Generation",
-        "Log Analysis",
-    ],
-    "Evaluation": [
-        "Benchmark",
-        "Empirical Study",
-        "Survey",
-    ],
-}
+# The taxonomy lives in data/taxonomy.json (single source of truth, shared with build_site.py).
+_REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
+with open(os.path.join(_REPO_ROOT, "data", "taxonomy.json"), encoding="utf-8") as _f:
+    TAXONOMY_SPEC = json.load(_f)
+
+TAXONOMY = {top: list(v["subs"].keys()) for top, v in TAXONOMY_SPEC["categories"].items()}
 
 ALL_LABELS = []
 for top, subs in TAXONOMY.items():
     for sub in subs:
         ALL_LABELS.append(f"{top}, {sub}")
 
-TAXONOMY_STR = json.dumps(TAXONOMY, indent=2)
+# Taxonomy with one-line definitions, shown to the labeling model.
+TAXONOMY_STR = "\n".join(
+    f"{top} ({v['desc']})\n" + "\n".join(f"  - {sub}: {d}" for sub, d in v["subs"].items())
+    for top, v in TAXONOMY_SPEC["categories"].items()
+)
 
 # ── Phase 1: keyword-based relevance filter ──────────────────────────────────
 
@@ -203,6 +145,12 @@ LABELING RULES (only if the paper IS relevant):
 2. Only use labels from the provided taxonomy. Do not invent new labels.
 3. Always include the most specific applicable sub-level labels.
 4. Be precise: only assign a label if the paper clearly fits that category.
+5. The database focuses on agentic program analysis in both directions: LLMs/agents that perform
+   static/dynamic analysis, verification and security analysis, and program analysis that grounds,
+   checks or secures LLM agents ("Analysis-Augmented Agents", "Agent Reliability", "Agent Security").
+   Label these aspects whenever they apply.
+6. Use "Peripheral, General LLM Safety" or "Peripheral, General LLM Agents" (in addition to other
+   labels) when no code, program or software artifact is central to the paper.
 
 TAXONOMY:
 """ + TAXONOMY_STR

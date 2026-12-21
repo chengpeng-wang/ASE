@@ -1,0 +1,152 @@
+{
+  "version": "2.0",
+  "focus": "Agentic program analysis in both directions: (1) LLMs/agents that perform program analysis, verification, testing and security analysis; (2) program analysis that makes coding agents more reliable, grounded and secure. Broader agentic software engineering is kept for context.",
+  "super_groups": [
+    ["Agents for Program Analysis", ["Static Analysis", "Formal Verification", "Dynamic Analysis", "Security Analysis"]],
+    ["Program Analysis for Agents", ["Analysis-Augmented Agents", "Agent Reliability", "Agent Security"]],
+    ["Agents for Software Development", ["Code Generation", "Software Maintenance"]],
+    ["Foundations", ["Agent Design", "Code Model", "Model Safety and Security"]],
+    ["Evaluation", ["Evaluation"]],
+    ["Scope", ["Peripheral"]]
+  ],
+  "categories": {
+    "Static Analysis": {
+      "desc": "LLMs/agents analyzing source code without running it, alone or together with classic analyzers.",
+      "subs": {
+        "Bug Detection": "non-security defect detection: crashes, resource leaks, null dereferences, API misuse, code smells, logic bugs, defect prediction",
+        "Analyzer Augmentation": "LLMs inside or around a classic analyzer: warning triage, false-positive pruning, path feasibility, checker/query/rule synthesis (CodeQL, Semgrep, linters), analyzer-in-the-loop agents",
+        "Data-flow and Taint Analysis": "data dependence, value flow, information flow, source-sink/taint propagation, sanitizer reasoning",
+        "Call Graph and Pointer Analysis": "call graph construction, indirect/virtual call resolution, points-to, alias and heap analysis",
+        "Type Inference": "type prediction, type annotation, type-error detection and migration",
+        "Symbolic Execution and Abstract Interpretation": "path exploration, constraint solving, concolic execution, abstract domains, LLMs acting as symbolic/abstract interpreters",
+        "Program Semantics Reasoning": "LLM reasoning about program behavior: execution/output prediction, equivalence checking, slicing, coverage prediction, code comprehension of semantics"
+      }
+    },
+    "Formal Verification": {
+      "desc": "LLMs/agents producing specifications, invariants and proofs, or code that comes with machine-checked guarantees.",
+      "subs": {
+        "Specification Inference": "pre/postconditions, contracts, API and protocol specifications, NL-to-formal-spec translation, function summaries",
+        "Invariant Synthesis": "loop, class and contract invariants for verification or model checking",
+        "Proof Generation": "proof scripts and annotations for Coq, Isabelle, Lean, Dafny, Verus, F* and similar; proof repair",
+        "Model Checking and Protocol Verification": "model checking, temporal logic, autoformalization of models, security/network protocol verification",
+        "Verified Code Generation": "synthesis or translation whose output is formally verified or proved equivalent (e.g., verified transpilation, proof-oriented programming)"
+      }
+    },
+    "Dynamic Analysis": {
+      "desc": "LLMs/agents that execute programs to test, fuzz, debug or reproduce failures.",
+      "subs": {
+        "Test Generation": "unit/integration/system/regression test generation, test input generation, test repair and evolution",
+        "Test Oracle": "assertion generation, expected output inference, metamorphic and differential oracles",
+        "Fuzzing": "LLM-guided fuzzing: seed/input generation, harness/driver synthesis, mutators, protocol/kernel/library fuzzing",
+        "Domain-Specific Testing": "compiler, DBMS, GUI/mobile, web, REST API, autonomous-system, DL-library and protocol testing",
+        "Debugging and Fault Localization": "root-cause analysis, fault/bug localization, interactive debugging, failure explanation",
+        "Bug Reproduction": "reproducing crashes and bug reports, failure-inducing input construction",
+        "Mutation Testing": "mutant generation, equivalent mutant detection, mutation-based assessment"
+      }
+    },
+    "Security Analysis": {
+      "desc": "LLMs/agents finding, exploiting, understanding and fixing security problems in software and binaries.",
+      "subs": {
+        "Vulnerability Detection": "detecting or localizing security vulnerabilities in source code or repositories (classification, agentic auditing, CWE reasoning)",
+        "Exploit and Penetration Testing": "PoC/exploit generation, CVE reproduction, penetration testing, CTF solving, offensive security agents",
+        "Binary Analysis and Decompilation": "decompilation, symbol/type recovery, binary similarity, reverse engineering, deobfuscation",
+        "Malware and Supply Chain": "malicious package/app/code detection, software supply-chain security",
+        "Smart Contract Security": "vulnerability detection, auditing, exploitation and repair for smart contracts and DeFi",
+        "Patch and Vulnerability Management": "security patch identification, patch presence/porting, vulnerability description, scoring and triage"
+      }
+    },
+    "Analysis-Augmented Agents": {
+      "desc": "Program analysis that grounds, constrains or checks what LLMs/agents produce.",
+      "subs": {
+        "Code Context Retrieval": "static/dependency/graph analysis to retrieve repository context for LLMs (code graphs, dependency-aware RAG, localization graphs)",
+        "Constrained and Feedback-Guided Generation": "type/grammar-constrained decoding, compiler/analyzer/verifier/execution feedback in the generation loop",
+        "Output Validation": "checking LLM-generated code: hallucination detection, correctness/quality/equivalence checking, patch validation"
+      }
+    },
+    "Agent Reliability": {
+      "desc": "Analyzing, testing and debugging LLM agents and LLM-integrated software themselves.",
+      "subs": {
+        "Trajectory and Failure Analysis": "analysis of agent trajectories, failure modes, livelocks, cost and behavior of coding agents",
+        "Agent Harness and Framework Bugs": "bugs and design flaws in agent harnesses, workflow frameworks and LLM-integrated applications",
+        "Agent Testing and Observability": "testing, monitoring, tracing and evaluating LLM apps/agents at runtime"
+      }
+    },
+    "Agent Security": {
+      "desc": "Attacks on and defenses for LLM agents and LLM-integrated applications.",
+      "subs": {
+        "Prompt Injection": "direct/indirect prompt injection, goal hijacking, prompt leaking and data exfiltration via prompts",
+        "Runtime Defense and Policy Enforcement": "guardrails, runtime monitoring, program analysis over agent traces, policy enforcement, agent alignment",
+        "Isolation and Access Control": "sandboxing, execution isolation, least privilege, permission and credential handling for agents",
+        "Tool and MCP Security": "security of tools, plugins, MCP servers, GPTs/app stores, and the agent supply chain"
+      }
+    },
+    "Code Generation": {
+      "desc": "LLMs/agents writing and transforming code.",
+      "subs": {
+        "Program Synthesis": "NL-to-code, text-to-SQL, competitive programming, domain-specific and multimodal (UI-to-code) generation",
+        "Code Completion": "token/line/block completion, fill-in-the-middle, IDE suggestions",
+        "Issue Resolution and Repo-Level Coding": "resolving GitHub issues, SWE-bench style tasks, repository-level feature implementation by agents",
+        "Program Repair": "automated bug/vulnerability fixing, patch generation, compilation-error repair",
+        "Code Translation and Migration": "cross-language translation (e.g., C-to-Rust), API/library/framework migration",
+        "Refactoring and Optimization": "refactoring, code editing, performance and efficiency optimization"
+      }
+    },
+    "Software Maintenance": {
+      "desc": "LLMs/agents for the rest of the software lifecycle.",
+      "subs": {
+        "Code Review": "review comment generation, review automation, PR assessment",
+        "Documentation and Summarization": "code summarization, comments, docstrings, commit messages, release notes",
+        "Log Analysis and Incident Management": "log parsing, anomaly detection, logging statements, incident/outage root-cause and alerting",
+        "Build and Environment Setup": "building projects, CI/CD, dependency and configuration, environment setup and test execution",
+        "Code Search and Clone Detection": "code retrieval, API recommendation, clone and similarity detection",
+        "Requirements and Design": "requirements engineering, design, modeling, effort estimation"
+      }
+    },
+    "Agent Design": {
+      "desc": "How LLM agents are built.",
+      "subs": {
+        "Planning and Search": "task decomposition, reasoning strategies, tree/graph search, workflow orchestration",
+        "Memory and Context Management": "context windows, memory, retrieval-augmented generation, skills and knowledge bases",
+        "Tool Use": "function calling, API and tool invocation, code interpreters, MCP clients",
+        "Multi-Agent": "collaborating, debating or role-based agent teams",
+        "Self-Refinement": "self-debugging, self-repair, reflection and iterative self-correction without an external analyzer"
+      }
+    },
+    "Code Model": {
+      "desc": "Training and understanding models of code.",
+      "subs": {
+        "Model Training and Data": "pre-training, fine-tuning, instruction tuning, data curation and synthesis, distillation",
+        "Reinforcement Learning and Rewards": "RL from execution/verifier feedback, reward and process-reward models, preference optimization",
+        "Representation and Interpretability": "code representations and embeddings, probing, attention/neuron analysis, calibration, explanation",
+        "Binary and IR Model": "models of binaries, assembly, bytecode and compiler IR"
+      }
+    },
+    "Model Safety and Security": {
+      "desc": "Safety and security of the models themselves (code models and LLMs).",
+      "subs": {
+        "Adversarial Attack": "adversarial examples and robustness of code models",
+        "Backdoor and Poisoning": "backdoor/trojan insertion and detection, data and context poisoning",
+        "Memorization and Privacy": "memorization, training-data extraction, membership inference, contamination, privacy leakage",
+        "Secure Code Generation": "making generated code secure: security-aware training, decoding and prompting",
+        "Watermarking and Provenance": "watermarking, fingerprinting, AI-generated code detection, authorship and licensing",
+        "Jailbreaking and Misuse": "jailbreaks, red teaming, harmful/malicious code generation, misuse"
+      }
+    },
+    "Evaluation": {
+      "desc": "How the field is measured.",
+      "subs": {
+        "Benchmark": "datasets, benchmarks, evaluation frameworks and metrics",
+        "Empirical Study": "large-scale evaluations, comparative and replication studies",
+        "User Study and Practice": "developer/user studies, surveys of practitioners, industrial deployment and case studies",
+        "Survey": "literature reviews, systematic mapping, roadmaps and vision papers"
+      }
+    },
+    "Peripheral": {
+      "desc": "Kept for context but outside the code-centric scope: no code, program or software artifact is central.",
+      "subs": {
+        "General LLM Safety": "LLM safety/security/privacy work not specific to code or software",
+        "General LLM Agents": "agent methods or benchmarks not specific to code or software"
+      }
+    }
+  }
+}

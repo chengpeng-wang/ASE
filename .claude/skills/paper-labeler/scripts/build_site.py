@@ -17,55 +17,37 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.p
 DATA_PATH = os.path.join(REPO_ROOT, "data", "labeldata", "labeldata.json")
 OUTPUT_PATH = os.path.join(REPO_ROOT, "web", "index.html")
 
-# The two-level taxonomy
-TAXONOMY = {
-    "Code Generation": [
-        "Program Synthesis", "Code Completion", "Program Repair",
-        "Code Translation", "Decompilation", "Refactoring"
-    ],
-    "Static Analysis": [
-        "Bug Detection", "Program Verification", "Specification Inference",
-        "Pointer Analysis", "Call Graph Analysis", "Type Inference",
-        "Data-flow Analysis", "Taint Analysis", "Symbolic Execution",
-        "Abstract Interpretation", "Code Summarization", "Code Search",
-        "Clone Detection"
-    ],
-    "Dynamic Analysis": [
-        "Test Case Generation", "Test Oracle", "Fuzzing",
-        "Debugging", "Mutation Testing", "Bug Reproduction",
-        "Domain-Specific Testing", "PoC and Exploit Generation"
-    ],
-    "Model Safety and Security": [
-        "Adversarial Attack", "Backdoor Detection", "Memorization",
-        "Secure Code Generation", "Watermarking", "Jailbreaking"
-    ],
-    "Agent Safety and Security": [
-        "Prompt Injection", "Agent Defense", "Access Control"
-    ],
-    "Agent Design": [
-        "Planning", "Memory Management", "Tool Use", "Multi-Agent"
-    ],
-    "Code Model": [
-        "Model Training", "Binary and IR Model"
-    ],
-    "Other SE Tasks": [
-        "Code Review", "Doc/Comment/Commit Message Generation", "Log Analysis"
-    ],
-    "Evaluation": [
-        "Benchmark", "Empirical Study", "Survey"
-    ],
-}
+# The two-level taxonomy and super-groups live in data/taxonomy.json
+# (single source of truth, shared with label_papers.py).
+TAXONOMY_PATH = os.path.join(REPO_ROOT, "data", "taxonomy.json")
+with open(TAXONOMY_PATH, encoding="utf-8") as _f:
+    _SPEC = json.load(_f)
+TAXONOMY = {top: list(v["subs"].keys()) for top, v in _SPEC["categories"].items()}
+SUPER_GROUPS = [(name, cats) for name, cats in _SPEC["super_groups"]]
 
-SUPER_GROUPS = [
-    ("Agent for SE", [
-        "Code Generation", "Static Analysis", "Dynamic Analysis",
-        "Code Model", "Other SE Tasks"
-    ]),
-    ("Agent Design and Analysis", [
-        "Model Safety and Security", "Agent Safety and Security", "Agent Design"
-    ]),
-    ("Evaluation", ["Evaluation"]),
+# (accent, text) colour per top-level category, in TAXONOMY order.
+PALETTE = [
+    ("#8b5cf6", "#7c3aed"), ("#6366f1", "#4f46e5"), ("#06b6d4", "#0891b2"), ("#ef4444", "#dc2626"),
+    ("#0ea5e9", "#0369a1"), ("#14b8a6", "#0f766e"), ("#f97316", "#ea580c"), ("#3b82f6", "#2563eb"),
+    ("#ec4899", "#db2777"), ("#10b981", "#059669"), ("#a855f7", "#9333ea"), ("#f43f5e", "#e11d48"),
+    ("#eab308", "#a16207"), ("#9ca3af", "#4b5563"),
 ]
+
+
+def _hex_rgb(h):
+    h = h.lstrip("#")
+    return ",".join(str(int(h[i:i + 2], 16)) for i in (0, 2, 4))
+
+
+def color_css():
+    """CSS custom properties, label-pill and border classes for every top-level category."""
+    lines_vars, lines_lp, lines_bc = [], [], []
+    for i, top in enumerate(TAXONOMY):
+        accent, text = PALETTE[i % len(PALETTE)]
+        lines_vars.append(f"  --c{i}: {accent}; /* {top} */")
+        lines_lp.append(f".lp-{i} {{ background: rgba({_hex_rgb(accent)},0.1); color: {text}; }}")
+        lines_bc.append(f".bc-{i} {{ border-left-color: var(--c{i}); }}")
+    return "\n".join(lines_vars), "\n".join(lines_lp), "\n".join(lines_bc)
 
 
 def build_compact_papers(data):
@@ -127,6 +109,7 @@ def generate_html(papers, cat_counts, venue_counts, year_counts):
     cat_counts_json = json.dumps(cat_counts)
     papers_json = json.dumps(papers, ensure_ascii=False)
     super_groups_json = json.dumps(SUPER_GROUPS)
+    css_vars, css_lp, css_bc = color_css()
 
     html_content = f"""<!DOCTYPE html>
 <html lang="en">
@@ -152,15 +135,7 @@ a {{ color: inherit; text-decoration: none; }}
 
 /* ============ COLOR PALETTE ============ */
 :root {{
-  --c0: #3b82f6; /* Code Generation - blue */
-  --c1: #8b5cf6; /* Static Analysis - purple */
-  --c2: #06b6d4; /* Dynamic Analysis - cyan */
-  --c3: #ef4444; /* Model Safety - red */
-  --c4: #f97316; /* Agent Safety - orange */
-  --c5: #10b981; /* Agent Design - green */
-  --c6: #6366f1; /* Code Model - indigo */
-  --c7: #ec4899; /* Other SE Tasks - pink */
-  --c8: #eab308; /* Evaluation - yellow */
+{css_vars}
   --sidebar-w: 290px;
   --header-h: 64px;
 }}
@@ -569,26 +544,10 @@ a {{ color: inherit; text-decoration: none; }}
 }}
 
 /* ============ LABEL PILL COLORS ============ */
-.lp-0 {{ background: rgba(59,130,246,0.1); color: #2563eb; }}
-.lp-1 {{ background: rgba(139,92,246,0.1); color: #7c3aed; }}
-.lp-2 {{ background: rgba(6,182,212,0.1); color: #0891b2; }}
-.lp-3 {{ background: rgba(239,68,68,0.1); color: #dc2626; }}
-.lp-4 {{ background: rgba(249,115,22,0.1); color: #ea580c; }}
-.lp-5 {{ background: rgba(16,185,129,0.1); color: #059669; }}
-.lp-6 {{ background: rgba(99,102,241,0.1); color: #4f46e5; }}
-.lp-7 {{ background: rgba(236,72,153,0.1); color: #db2777; }}
-.lp-8 {{ background: rgba(234,179,8,0.12); color: #a16207; }}
+{css_lp}
 
 /* Border colors for top cats */
-.bc-0 {{ border-left-color: var(--c0); }}
-.bc-1 {{ border-left-color: var(--c1); }}
-.bc-2 {{ border-left-color: var(--c2); }}
-.bc-3 {{ border-left-color: var(--c3); }}
-.bc-4 {{ border-left-color: var(--c4); }}
-.bc-5 {{ border-left-color: var(--c5); }}
-.bc-6 {{ border-left-color: var(--c6); }}
-.bc-7 {{ border-left-color: var(--c7); }}
-.bc-8 {{ border-left-color: var(--c8); }}
+{css_bc}
 
 /* ============ BACK-TO-TOP ============ */
 .back-to-top {{
@@ -617,7 +576,7 @@ a {{ color: inherit; text-decoration: none; }}
   </button>
   <div class="header-title"><span>Agentic Software Engineering</span> (ASE)</div>
   <div class="header-count" id="headerCount">{total} papers from {len(venues_sorted)} venues</div>
-  <div class="header-desc">A curated database of Agentic SE from top-tier venues</div>
+  <div class="header-desc">A curated database of agentic SE and agentic program analysis from top-tier venues</div>
 </header>
 
 <div class="layout">

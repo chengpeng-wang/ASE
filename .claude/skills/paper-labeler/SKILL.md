@@ -23,6 +23,7 @@ Four steps, run in sequence:
 2. **label_papers.py** — Filter by relevance keywords, then label with Claude API
 3. **merge_labeldata.py** — Merge results into `data/labeldata/labeldata.json`
 4. **build_site.py** — Rebuild the website from updated labeldata
+5. **update_readme.py** — Refresh the paper count and taxonomy tables in README.md
 
 Batch mode:
 - **process_folder.py** — Scan a rawdata folder, skip venues already in `data/venues.json`,
@@ -155,6 +156,7 @@ After merging new papers into labeldata.json, rebuild the website:
 
 ```bash
 python .claude/skills/paper-labeler/scripts/build_site.py
+python .claude/skills/paper-labeler/scripts/update_readme.py
 ```
 
 This reads `data/labeldata/labeldata.json` and generates `web/index.html` — a single-page app
@@ -163,78 +165,159 @@ Evaluation), search, year/venue filters, and expandable abstracts.
 
 ## Label Taxonomy
 
-The complete two-level taxonomy is hardcoded below. A paper can belong to multiple categories.
+The taxonomy is defined in `data/taxonomy.json`, the single source of truth that `label_papers.py` and
+`build_site.py` both load. It is reproduced here for reference (taxonomy v2, December 2026).
+A paper can belong to multiple categories.
 
-### 1. Code Generation
-- **Program Synthesis** — generating code from natural language descriptions, formal specifications, or input-output examples; includes NL2Code, text-to-SQL, text-to-code, sketch-based synthesis, inductive synthesis, competition programming, code infilling
-- **Code Completion** — token-level, line-level, or block-level prediction in editing context; next-token prediction, fill-in-the-middle, IDE autocompletion, inline suggestion, code recommendation
-- **Program Repair** — automated bug fixing, patch generation, vulnerability remediation, error correction, program healing, fault repair, security patch, hotfix generation
-- **Code Translation** — cross-language migration, transpilation, language porting, API migration, framework migration, legacy modernization, parallel code translation
-- **Decompilation** — recovering high-level source code from binary, bytecode, IR, or WebAssembly; lifting, binary-to-source, disassembly-to-C, neural decompilation
-- **Refactoring** — code transformation, extract method, rename, move method, code cleanup, style improvement, dead code removal, design pattern application, technical debt reduction
+**Focus.** The database centres on *agentic program analysis in both directions*:
+(1) LLMs/agents that perform static analysis, verification, testing and security analysis
+("Agents for Program Analysis"), and (2) program analysis that grounds, checks, debugs and secures
+LLM agents ("Program Analysis for Agents"). Broader agentic SE is kept for context. When searching for
+new papers, prioritise these two groups.
 
-### 2. Static Analysis
-- **Bug Detection** — non-security defects, code smells, anti-patterns, defect prediction, error-prone pattern detection, anomaly detection in code, coding rule violation
-- **Program Verification** — formal proof generation, loop invariant synthesis, model checking, theorem proving, Hoare logic, SMT-based verification, bounded model checking, safety property verification, correctness proof, program equivalence
-- **Specification Inference** — precondition inference, postcondition inference, contract generation, API specification mining, behavioral specification, protocol inference, function summary generation
-- **Pointer Analysis** — points-to analysis, alias analysis, heap modeling, shape analysis, pointer dereference safety, null pointer detection
-- **Call Graph Analysis** — call graph construction, function call resolution, virtual dispatch resolution, dynamic dispatch analysis, indirect call analysis, call graph pruning, call graph completeness
-- **Type Inference** — type prediction, type annotation generation, gradual typing, type migration, TypeScript/Python type inference, generic type instantiation, type error detection
-- **Data-flow Analysis** — reaching definitions, def-use chains, live variable analysis, constant propagation, value-flow analysis, information flow analysis, data dependency analysis
-- **Taint Analysis** — taint propagation, source-sink analysis, injection vulnerability detection, untrusted input tracking, sanitization checking, taint policy enforcement
-- **Symbolic Execution** — path exploration, constraint solving, concolic execution, symbolic path analysis, path feasibility checking, automatic test input generation via symbolic methods
-- **Abstract Interpretation** — numerical abstract domains, interval analysis, polyhedral analysis, widening/narrowing, semantic abstraction, fixpoint computation, over-approximation
-- **Code Summarization** — function-level summary, module-level summary, code documentation generation, code explanation, natural language description of code, code narration, code captioning
-- **Code Search** — semantic code search, natural language code query, code retrieval, code recommendation, API discovery, example-based code search, cross-lingual code search
-- **Clone Detection** — code clone detection, near-miss clone, semantic clone, Type-1/2/3/4 clone, code plagiarism, code similarity measurement, code duplication
+### Super-group: Agents for Program Analysis
 
-### 3. Dynamic Analysis
-- **Test Case Generation** — unit test generation, integration test generation, system test generation, regression test generation, parameterized test, property-based test, boundary value test, test input generation
-- **Test Oracle** — assertion generation, expected output inference, metamorphic relation, test oracle derivation, differential oracle, invariant-based oracle, specification-based oracle
-- **Fuzzing** — coverage-guided fuzzing, grammar-based fuzzing, mutation-based fuzzing, protocol fuzzing, API fuzzing, kernel fuzzing, IoT fuzzing, seed generation, harness generation, directed fuzzing
-- **Debugging** — root cause analysis, automated debugging, fault localization, spectrum-based fault localization, delta debugging, statistical debugging, interactive debugging, failure explanation
-- **Mutation Testing** — mutant generation, equivalent mutant detection, mutation score, mutation operator, higher-order mutant, mutation-based test assessment
-- **Bug Reproduction** — crash reproduction, bug report reproduction, failure-inducing input, crash deduplication, core dump analysis, reproducing field failures
-- **Domain-Specific Testing** — DBMS testing, compiler testing, network protocol testing, kernel testing, GUI testing, mobile app testing, web application testing, embedded system testing, smart contract testing
-- **PoC and Exploit Generation** — proof-of-concept generation, exploit synthesis, vulnerability triggering, attack payload construction, CVE reproduction, exploit chain construction
+#### 1. Static Analysis
+_LLMs/agents analyzing source code without running it, alone or together with classic analyzers._
 
-### 4. Model Safety and Security
-- **Adversarial Attack** — adversarial examples against code models, evasion attacks, adversarial perturbation, identifier renaming attack, dead code insertion, semantic-preserving perturbation, adversarial robustness evaluation
-- **Backdoor Detection** — trojan detection in code models, backdoor trigger identification, poisoned model detection, neural cleanse for code models, training data poisoning defense, supply chain attack on models, model integrity verification
-- **Memorization** — training data extraction, membership inference attack, data contamination detection, benchmark contamination, verbatim memorization, privacy leakage, copyright infringement, data provenance
-- **Secure Code Generation** — generating vulnerability-free code, security-aware code generation, CWE-free generation, constrained decoding for security, RLHF for safe code, security policy enforcement during generation
-- **Watermarking** — code watermark embedding, watermark detection, AI-generated code identification, code authorship attribution, code provenance verification, model fingerprinting, intellectual property protection
-- **Jailbreaking** — bypassing model safety alignment, automated red teaming, safety guardrail evasion, harmful code generation, misuse potential evaluation, safety benchmark, attack taxonomy for code LLMs
+- **Bug Detection** — non-security defect detection: crashes, resource leaks, null dereferences, API misuse, code smells, logic bugs, defect prediction
+- **Analyzer Augmentation** — LLMs inside or around a classic analyzer: warning triage, false-positive pruning, path feasibility, checker/query/rule synthesis (CodeQL, Semgrep, linters), analyzer-in-the-loop agents
+- **Data-flow and Taint Analysis** — data dependence, value flow, information flow, source-sink/taint propagation, sanitizer reasoning
+- **Call Graph and Pointer Analysis** — call graph construction, indirect/virtual call resolution, points-to, alias and heap analysis
+- **Type Inference** — type prediction, type annotation, type-error detection and migration
+- **Symbolic Execution and Abstract Interpretation** — path exploration, constraint solving, concolic execution, abstract domains, LLMs acting as symbolic/abstract interpreters
+- **Program Semantics Reasoning** — LLM reasoning about program behavior: execution/output prediction, equivalence checking, slicing, coverage prediction, code comprehension of semantics
 
-### 5. Agent Safety and Security
-- **Prompt Injection** — direct prompt injection, indirect prompt injection, context manipulation, instruction override, data exfiltration via prompt, cross-plugin attack, prompt leaking, goal hijacking
-- **Agent Defense** — runtime trace analysis, agent sandboxing, guardrail enforcement, output filtering, safety monitoring, anomaly detection in agent behavior, agent alignment, safe tool invocation
-- **Access Control** — permission management, least privilege enforcement, capability restriction, resource access policy, file system access control, network access control, API scope limitation, privilege escalation prevention, credential handling
+#### 2. Formal Verification
+_LLMs/agents producing specifications, invariants and proofs, or code that comes with machine-checked guarantees._
 
-### 6. Agent Design
-- **Planning** — task decomposition, hierarchical planning, multi-step reasoning, goal-directed planning, plan generation, plan refinement, backtracking, subgoal identification, workflow orchestration, chain-of-thought, tree-of-thought, graph-of-thought
-- **Memory Management** — context window management, long-term memory, episodic memory, working memory, conversation history compression, retrieval-augmented generation, knowledge base grounding, repo-level context retrieval, codebase indexing
-- **Tool Use** — function calling, API invocation, compiler interaction, debugger integration, test execution, shell command execution, code interpreter, web browsing, database query, external tool orchestration, MCP
-- **Multi-Agent** — multi-agent collaboration, pair programming, role-based agent teams, agent communication protocol, task delegation, agent negotiation, debate-based verification, ensemble of agents, agent specialization
+- **Specification Inference** — pre/postconditions, contracts, API and protocol specifications, NL-to-formal-spec translation, function summaries
+- **Invariant Synthesis** — loop, class and contract invariants for verification or model checking
+- **Proof Generation** — proof scripts and annotations for Coq, Isabelle, Lean, Dafny, Verus, F* and similar; proof repair
+- **Model Checking and Protocol Verification** — model checking, temporal logic, autoformalization of models, security/network protocol verification
+- **Verified Code Generation** — synthesis or translation whose output is formally verified or proved equivalent (e.g., verified transpilation, proof-oriented programming)
 
-### 7. Code Model
-- **Model Training** — pre-training objectives (MLM, CLM, denoising), code-specific pre-training, continual pre-training, parameter-efficient fine-tuning (LoRA, adapter, prefix tuning), instruction tuning, RLHF, DPO, data curation, synthetic data generation, curriculum learning, code tokenization
-- **Binary and IR Model** — binary code representation learning, LLVM IR modeling, assembly language model, WebAssembly model, bytecode model, cross-architecture binary analysis, binary similarity, binary function embedding
+#### 3. Dynamic Analysis
+_LLMs/agents that execute programs to test, fuzz, debug or reproduce failures._
 
-### 8. Other SE Tasks
-- **Code Review** — automated code review, review comment generation, review score prediction, code change assessment, reviewer recommendation, review quality evaluation, pull request analysis
-- **Doc/Comment/Commit Message Generation** — docstring generation, inline comment generation, commit message generation, changelog generation, API documentation, README generation, release note generation, Javadoc
-- **Log Analysis** — log parsing, log anomaly detection, logging statement generation, log template extraction, log-based failure diagnosis, log level recommendation, structured logging
+- **Test Generation** — unit/integration/system/regression test generation, test input generation, test repair and evolution
+- **Test Oracle** — assertion generation, expected output inference, metamorphic and differential oracles
+- **Fuzzing** — LLM-guided fuzzing: seed/input generation, harness/driver synthesis, mutators, protocol/kernel/library fuzzing
+- **Domain-Specific Testing** — compiler, DBMS, GUI/mobile, web, REST API, autonomous-system, DL-library and protocol testing
+- **Debugging and Fault Localization** — root-cause analysis, fault/bug localization, interactive debugging, failure explanation
+- **Bug Reproduction** — reproducing crashes and bug reports, failure-inducing input construction
+- **Mutation Testing** — mutant generation, equivalent mutant detection, mutation-based assessment
 
-### 9. Evaluation
-- **Benchmark** — dataset construction, evaluation framework, leaderboard, test suite, code generation benchmark, analysis benchmark, security benchmark, multi-task benchmark, cross-lingual benchmark, execution-based evaluation, human evaluation protocol
-- **Empirical Study** — large-scale evaluation, comparative study, user study, developer survey, ablation study, replication study, industrial case study, mixed-methods study, A/B testing of LLM tools
-- **Survey** — literature review, systematic literature review, systematic mapping study, meta-analysis, research roadmap, taxonomy study, state-of-the-art review, tutorial overview
+#### 4. Security Analysis
+_LLMs/agents finding, exploiting, understanding and fixing security problems in software and binaries._
+
+- **Vulnerability Detection** — detecting or localizing security vulnerabilities in source code or repositories (classification, agentic auditing, CWE reasoning)
+- **Exploit and Penetration Testing** — PoC/exploit generation, CVE reproduction, penetration testing, CTF solving, offensive security agents
+- **Binary Analysis and Decompilation** — decompilation, symbol/type recovery, binary similarity, reverse engineering, deobfuscation
+- **Malware and Supply Chain** — malicious package/app/code detection, software supply-chain security
+- **Smart Contract Security** — vulnerability detection, auditing, exploitation and repair for smart contracts and DeFi
+- **Patch and Vulnerability Management** — security patch identification, patch presence/porting, vulnerability description, scoring and triage
+
+### Super-group: Program Analysis for Agents
+
+#### 5. Analysis-Augmented Agents
+_Program analysis that grounds, constrains or checks what LLMs/agents produce._
+
+- **Code Context Retrieval** — static/dependency/graph analysis to retrieve repository context for LLMs (code graphs, dependency-aware RAG, localization graphs)
+- **Constrained and Feedback-Guided Generation** — type/grammar-constrained decoding, compiler/analyzer/verifier/execution feedback in the generation loop
+- **Output Validation** — checking LLM-generated code: hallucination detection, correctness/quality/equivalence checking, patch validation
+
+#### 6. Agent Reliability
+_Analyzing, testing and debugging LLM agents and LLM-integrated software themselves._
+
+- **Trajectory and Failure Analysis** — analysis of agent trajectories, failure modes, livelocks, cost and behavior of coding agents
+- **Agent Harness and Framework Bugs** — bugs and design flaws in agent harnesses, workflow frameworks and LLM-integrated applications
+- **Agent Testing and Observability** — testing, monitoring, tracing and evaluating LLM apps/agents at runtime
+
+#### 7. Agent Security
+_Attacks on and defenses for LLM agents and LLM-integrated applications._
+
+- **Prompt Injection** — direct/indirect prompt injection, goal hijacking, prompt leaking and data exfiltration via prompts
+- **Runtime Defense and Policy Enforcement** — guardrails, runtime monitoring, program analysis over agent traces, policy enforcement, agent alignment
+- **Isolation and Access Control** — sandboxing, execution isolation, least privilege, permission and credential handling for agents
+- **Tool and MCP Security** — security of tools, plugins, MCP servers, GPTs/app stores, and the agent supply chain
+
+### Super-group: Agents for Software Development
+
+#### 8. Code Generation
+_LLMs/agents writing and transforming code._
+
+- **Program Synthesis** — NL-to-code, text-to-SQL, competitive programming, domain-specific and multimodal (UI-to-code) generation
+- **Code Completion** — token/line/block completion, fill-in-the-middle, IDE suggestions
+- **Issue Resolution and Repo-Level Coding** — resolving GitHub issues, SWE-bench style tasks, repository-level feature implementation by agents
+- **Program Repair** — automated bug/vulnerability fixing, patch generation, compilation-error repair
+- **Code Translation and Migration** — cross-language translation (e.g., C-to-Rust), API/library/framework migration
+- **Refactoring and Optimization** — refactoring, code editing, performance and efficiency optimization
+
+#### 9. Software Maintenance
+_LLMs/agents for the rest of the software lifecycle._
+
+- **Code Review** — review comment generation, review automation, PR assessment
+- **Documentation and Summarization** — code summarization, comments, docstrings, commit messages, release notes
+- **Log Analysis and Incident Management** — log parsing, anomaly detection, logging statements, incident/outage root-cause and alerting
+- **Build and Environment Setup** — building projects, CI/CD, dependency and configuration, environment setup and test execution
+- **Code Search and Clone Detection** — code retrieval, API recommendation, clone and similarity detection
+- **Requirements and Design** — requirements engineering, design, modeling, effort estimation
+
+### Super-group: Foundations
+
+#### 10. Agent Design
+_How LLM agents are built._
+
+- **Planning and Search** — task decomposition, reasoning strategies, tree/graph search, workflow orchestration
+- **Memory and Context Management** — context windows, memory, retrieval-augmented generation, skills and knowledge bases
+- **Tool Use** — function calling, API and tool invocation, code interpreters, MCP clients
+- **Multi-Agent** — collaborating, debating or role-based agent teams
+- **Self-Refinement** — self-debugging, self-repair, reflection and iterative self-correction without an external analyzer
+
+#### 11. Code Model
+_Training and understanding models of code._
+
+- **Model Training and Data** — pre-training, fine-tuning, instruction tuning, data curation and synthesis, distillation
+- **Reinforcement Learning and Rewards** — RL from execution/verifier feedback, reward and process-reward models, preference optimization
+- **Representation and Interpretability** — code representations and embeddings, probing, attention/neuron analysis, calibration, explanation
+- **Binary and IR Model** — models of binaries, assembly, bytecode and compiler IR
+
+#### 12. Model Safety and Security
+_Safety and security of the models themselves (code models and LLMs)._
+
+- **Adversarial Attack** — adversarial examples and robustness of code models
+- **Backdoor and Poisoning** — backdoor/trojan insertion and detection, data and context poisoning
+- **Memorization and Privacy** — memorization, training-data extraction, membership inference, contamination, privacy leakage
+- **Secure Code Generation** — making generated code secure: security-aware training, decoding and prompting
+- **Watermarking and Provenance** — watermarking, fingerprinting, AI-generated code detection, authorship and licensing
+- **Jailbreaking and Misuse** — jailbreaks, red teaming, harmful/malicious code generation, misuse
+
+### Super-group: Evaluation
+
+#### 13. Evaluation
+_How the field is measured._
+
+- **Benchmark** — datasets, benchmarks, evaluation frameworks and metrics
+- **Empirical Study** — large-scale evaluations, comparative and replication studies
+- **User Study and Practice** — developer/user studies, surveys of practitioners, industrial deployment and case studies
+- **Survey** — literature reviews, systematic mapping, roadmaps and vision papers
+
+### Super-group: Scope
+
+#### 14. Peripheral
+_Kept for context but outside the code-centric scope: no code, program or software artifact is central._
+
+- **General LLM Safety** — LLM safety/security/privacy work not specific to code or software
+- **General LLM Agents** — agent methods or benchmarks not specific to code or software
 
 ### Label Format
 
-Each paper's `labels` field is a flat list containing both top-level and sub-level labels.
-Example: `["Static Analysis", "Bug Detection", "Evaluation", "Benchmark"]`
+Each paper's `labels` field is a flat list containing both top-level and sub-level labels,
+ordered by taxonomy order. Example: `["Static Analysis", "Analyzer Augmentation", "Evaluation", "Benchmark"]`
+
+Use `Peripheral` (with `General LLM Safety` or `General LLM Agents`) in addition to other labels when no
+code, program or software artifact is central to the paper. Papers are never deleted for being peripheral.
 
 ## Relevance Criteria
 

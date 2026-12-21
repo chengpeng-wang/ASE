@@ -4,7 +4,7 @@ This file provides guidance to Claude Code when working with this repository.
 
 ## Repository Purpose
 
-A curated literature database of ~1,663 research papers on Agentic Software Engineering (LLMs/AI agents for code), systematically collected from top-tier venues in SE, PL, Security, and NLP. Hosted at [PurCL/ASE](https://github.com/PurCL/ASE).
+A curated literature database of ~1,700 research papers on Agentic Software Engineering (LLMs/AI agents for code), systematically collected from top-tier venues in SE, PL, Security, and NLP. Hosted at [PurCL/ASE](https://github.com/PurCL/ASE).
 
 There is no build system. All processing is handled by the **paper-labeler** skill in `.claude/skills/paper-labeler/`.
 
@@ -12,7 +12,8 @@ There is no build system. All processing is handled by the **paper-labeler** ski
 
 ```
 data/
-  labeldata/labeldata.json   — canonical paper database (~1,663 entries)
+  labeldata/labeldata.json   — canonical paper database (~1,700 entries)
+  taxonomy.json              — label taxonomy v2 (single source of truth)
   venues.json                — sorted array of processed venue names
   rawdata/<year>/<VENUE>.ext — raw proceedings files (.bib, .html)
   rawdata/original.json      — legacy data, already migrated
@@ -53,15 +54,23 @@ Each paper in `data/labeldata/labeldata.json`:
 
 ## Label Taxonomy
 
-Two-level taxonomy, 9 top-level categories, 47 sub-categories. Labels stored as a flat list. Three super-groups on the website:
+Two-level taxonomy v2 (December 2026): 14 top-level categories, 68 sub-categories, defined in
+`data/taxonomy.json` and read by both `label_papers.py` and `build_site.py`. Labels are stored as a flat list.
+Six super-groups on the website:
 
-**Agent for SE** — Code Generation, Static Analysis, Dynamic Analysis, Code Model, Other SE Tasks
+**Agents for Program Analysis** (primary focus): Static Analysis, Formal Verification, Dynamic Analysis, Security Analysis
 
-**Agent Design and Analysis** — Agent Design, Model Safety and Security, Agent Safety and Security
+**Program Analysis for Agents** (second focus): Analysis-Augmented Agents, Agent Reliability, Agent Security
 
-**Evaluation** — Evaluation (Benchmark, Empirical Study, Survey)
+**Agents for Software Development**: Code Generation, Software Maintenance
 
-Full taxonomy with sub-level definitions: `.claude/skills/paper-labeler/SKILL.md`.
+**Foundations**: Agent Design, Code Model, Model Safety and Security
+
+**Evaluation**: Benchmark, Empirical Study, User Study and Practice, Survey
+
+**Scope**: Peripheral (papers kept for context whose core is not code)
+
+Sub-level definitions: `data/taxonomy.json` and `.claude/skills/paper-labeler/SKILL.md`.
 
 ## Paper-Labeler Pipeline
 
@@ -75,6 +84,7 @@ All scripts in `.claude/skills/paper-labeler/scripts/`:
 | `label_papers.py` | Keyword filter + Claude API labeling via AWS Bedrock |
 | `merge_labeldata.py` | Merge labeled JSON into labeldata.json |
 | `build_site.py` | Regenerate web/index.html from labeldata.json |
+| `update_readme.py` | Refresh README paper count and taxonomy tables |
 | `import_original.py` | One-time import of legacy papers from original.json |
 
 ### Batch Mode (recommended)
@@ -96,8 +106,9 @@ python .claude/skills/paper-labeler/scripts/fetch_ndss_abstracts.py /tmp/ndss_ra
 python .claude/skills/paper-labeler/scripts/label_papers.py /tmp/extracted.json --phase all -o /tmp/labeled.json
 # 3. Merge
 python .claude/skills/paper-labeler/scripts/merge_labeldata.py /tmp/labeled.json
-# 4. Rebuild website
+# 4. Rebuild website and README
 python .claude/skills/paper-labeler/scripts/build_site.py
+python .claude/skills/paper-labeler/scripts/update_readme.py
 ```
 
 ### Prerequisites
@@ -122,6 +133,6 @@ To add a new venue:
 2. Run `python .claude/skills/paper-labeler/scripts/process_folder.py`
 3. Verify on website, then commit
 
-To add individual papers: append to `data/labeldata/labeldata.json`, then run `build_site.py`.
+To add individual papers: append to `data/labeldata/labeldata.json`, then run `build_site.py` and `update_readme.py`.
 
-To extend the taxonomy: edit `TAXONOMY` in `label_papers.py` and `build_site.py`, update `.claude/skills/paper-labeler/SKILL.md`, then rebuild.
+To extend the taxonomy: edit `data/taxonomy.json`, update the taxonomy section of `.claude/skills/paper-labeler/SKILL.md`, then run `build_site.py` and `update_readme.py`.

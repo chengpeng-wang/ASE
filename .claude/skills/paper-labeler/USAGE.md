@@ -162,25 +162,30 @@ After merging, rebuild the website:
 python .claude/skills/paper-labeler/scripts/build_site.py
 ```
 
-Output: `web/index.html` — a single-page app with category sidebar (grouped into three super-groups: Agent for SE, Agent Design and Analysis, Evaluation), search, year/venue filters, clickable label pills, and expandable abstracts.
+Output: `web/index.html` — a single-page app with category sidebar (grouped into the six super-groups of `data/taxonomy.json`), search, year/venue filters, clickable label pills, and expandable abstracts.
 
 ## Label Taxonomy
 
-Two-level taxonomy. A paper can belong to multiple categories.
+Two-level taxonomy v2, defined in `data/taxonomy.json`. A paper can belong to multiple categories.
 
 ### Top-Level Categories
 
-| # | Category | Description |
-|---|----------|-------------|
-| 1 | Code Generation | Synthesis, completion, repair, translation, decompilation, refactoring |
-| 2 | Static Analysis | Bug detection, verification, type inference, data-flow analysis, etc. |
-| 3 | Dynamic Analysis | Test generation, fuzzing, debugging, mutation testing, etc. |
-| 4 | Model Safety and Security | Adversarial attacks, backdoors, memorization, watermarking, jailbreaking |
-| 5 | Agent Safety and Security | Prompt injection, agent defense, access control |
-| 6 | Agent Design | Planning, memory management, tool use, multi-agent |
-| 7 | Code Model | Model training, binary/IR models |
-| 8 | Other SE Tasks | Code review, documentation generation, log analysis |
-| 9 | Evaluation | Benchmarks, empirical studies, surveys |
+| # | Super-group | Category | Description |
+|---|-------------|----------|-------------|
+| 1 | Agents for Program Analysis | Static Analysis | LLMs/agents analyzing source code without running it, alone or together with classic analyzers. |
+| 2 | Agents for Program Analysis | Formal Verification | LLMs/agents producing specifications, invariants and proofs, or code that comes with machine-checked guarantees. |
+| 3 | Agents for Program Analysis | Dynamic Analysis | LLMs/agents that execute programs to test, fuzz, debug or reproduce failures. |
+| 4 | Agents for Program Analysis | Security Analysis | LLMs/agents finding, exploiting, understanding and fixing security problems in software and binaries. |
+| 5 | Program Analysis for Agents | Analysis-Augmented Agents | Program analysis that grounds, constrains or checks what LLMs/agents produce. |
+| 6 | Program Analysis for Agents | Agent Reliability | Analyzing, testing and debugging LLM agents and LLM-integrated software themselves. |
+| 7 | Program Analysis for Agents | Agent Security | Attacks on and defenses for LLM agents and LLM-integrated applications. |
+| 8 | Agents for Software Development | Code Generation | LLMs/agents writing and transforming code. |
+| 9 | Agents for Software Development | Software Maintenance | LLMs/agents for the rest of the software lifecycle. |
+| 10 | Foundations | Agent Design | How LLM agents are built. |
+| 11 | Foundations | Code Model | Training and understanding models of code. |
+| 12 | Foundations | Model Safety and Security | Safety and security of the models themselves (code models and LLMs). |
+| 13 | Evaluation | Evaluation | How the field is measured. |
+| 14 | Scope | Peripheral | Kept for context but outside the code-centric scope: no code, program or software artifact is central. |
 
 ### Sub-Level Categories
 
@@ -272,4 +277,4 @@ A: NDSS HTML pages only list titles and links. Run `fetch_ndss_abstracts.py` to 
 A: Example with ASE2025: 388 raw papers -> 229 after filtering -> ~229 API calls. Uses Claude Sonnet 4.6 via Bedrock; cost depends on AWS pricing.
 
 **Q: How to modify the label taxonomy?**
-A: Update the `TAXONOMY` dict in both `label_papers.py` and `build_site.py`, update the taxonomy section in `SKILL.md`, then run `python .claude/skills/paper-labeler/scripts/build_site.py` to rebuild the website.
+A: Edit `data/taxonomy.json` (both `label_papers.py` and `build_site.py` read it), update the taxonomy section in `SKILL.md`, then run `build_site.py` and `update_readme.py`.
