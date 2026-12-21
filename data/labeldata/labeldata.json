@@ -2183,30 +2183,6 @@
       "Constrained Decoding"
     ]
   },
-  "Reproduction Package (Docker Image) for the ESEC/FSE 2023 Paper \"Copiloting the Copilots: Fusing Large Language Models with Completion Engines for Automated Program Repair\"": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.8281250",
-    "author": "Wei, Yuxiang and Xia, Chunqiu Steven and Zhang, Lingming",
-    "booktitle": "",
-    "title": "Reproduction Package (Docker Image) for the ESEC/FSE 2023 Paper \"Copiloting the Copilots: Fusing Large Language Models with Completion Engines for Automated Program Repair\"",
-    "year": "2023",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>This is the artifact accompanying our ESEC/FSE’23 paper “Copiloting the Copilots: Fusing Large Language Models with Completion Engines for Automated Program Repair”. For user convenience, we deliver our artifact in the form of a Docker image that has resolved all the software dependencies beforehand. The Docker image comprises (1) the source code of <strong>Repilot</strong>, the patch generation tool introduced in the paper, (2) all the data needed to reproduce the experiments done for the paper, (3) a detailed documentation on how to achieve the experimental results step-by-step, and (4) the <code>Dockerfile</code> we use to create this image.</p>",
-    "keywords": "Artifact, Docker Image, Repilot",
-    "url": "https://doi.org/10.5281/zenodo.8281250",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2023",
-    "labels": [
-      "Code Generation",
-      "Program Repair",
-      "Agent Design",
-      "Constrained Decoding"
-    ]
-  },
   "Towards Greener Yet Powerful Code Generation via Quantization: An Empirical Study": {
     "type": "INPROCEEDINGS",
     "key": "10.1145/3611643.3616302",
@@ -2353,30 +2329,6 @@
       "Empirical Study"
     ]
   },
-  "Reproduction Package for Article \"An Extensive Study on Adversarial Attack against Pre-trained Models of Code\"": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.10205303",
-    "author": "Du, Xiaohu and Wen, Ming and Wei, Zichao and Wang, Shangwen and Jin, Hai",
-    "booktitle": "",
-    "title": "Reproduction Package for Article \"An Extensive Study on Adversarial Attack against Pre-trained Models of Code\"",
-    "year": "2023",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>The data, source code, and the results of this paper.</p>",
-    "keywords": "Adversarial Attack, Deep Learning, Pre-Trained Model",
-    "url": "https://doi.org/10.5281/zenodo.10205303",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2023",
-    "labels": [
-      "Model Security",
-      "Adversarial Attack",
-      "Evaluation",
-      "Empirical Study"
-    ]
-  },
   "Pre-training Code Representation with Semantic Flow Graph for Effective Bug Localization": {
     "type": "INPROCEEDINGS",
     "key": "10.1145/3611643.3616338",
@@ -2478,32 +2430,6 @@
       "Output Validation"
     ]
   },
-  "Reproduction Package for Article `TransMap: Pinpointing Mistakes in Neural Code Translation'": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.8283633",
-    "author": "Wang, Bo and Li, Ruishi and Li, Mingkai and Saxena, Prateek",
-    "booktitle": "",
-    "title": "Reproduction Package for Article `TransMap: Pinpointing Mistakes in Neural Code Translation'",
-    "year": "2023",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>This is the artifact for the paper “TransMap: Pinpointing Mistakes in Neural Code Translation” published in ESEC/FSE 2023</p> <p>The latest artifact can be found here: https://github.com/HALOCORE/TransMap</p> <p>This artifact (TransMap) is a tool to pinpoint semantic mistakes in neural code translation by Codex or ChatGPT. More specifically, it focuses on Python to JavaScript code translation.</p> <p>It takes a standalone Python program and its JavaScript translation (by Codex or ChatGPT) as input. It will first generate a source mapping between statements in the target program and the source program, using Codex or ChatGPT. Next, it will use the generated source map to aid in tracing the execution of the translated program and comparing it against the source reference program to pinpoint semantic mistakes in the translated program.</p>",
-    "keywords": "Code Translation, Large Language Models, Semantic Mistakes",
-    "url": "https://doi.org/10.5281/zenodo.8283633",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2023",
-    "labels": [
-      "Dynamic Analysis",
-      "Fault Localization",
-      "Code Generation",
-      "Code Translation",
-      "Agent Design",
-      "Output Validation"
-    ]
-  },
   "Baldur: Whole-Proof Generation and Repair with Large Language Models": {
     "type": "INPROCEEDINGS",
     "key": "10.1145/3611643.3616243",
@@ -2552,30 +2478,6 @@
       "Empirical Study"
     ]
   },
-  "Replication package for the article \"On the Usage of Continual Learning for Out-of-Distribution Generalization in Pre-trained Languages Models of Code\"": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.8272703",
-    "author": "Weyssow, Martin and Zhou, Xin and Kim, Kisub and Lo, David and Sahraoui, Houari",
-    "booktitle": "",
-    "title": "Replication package for the article \"On the Usage of Continual Learning for Out-of-Distribution Generalization in Pre-trained Languages Models of Code\"",
-    "year": "2023",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>The artifact contains the Python project implemented to conduct the experiments presented in the paper. It includes an extensive guide on how to reproduce the experiments and acquire the data for performing pre-training, fine-tuning and inference using pre-trained language models.</p>",
-    "keywords": "continual learning, deep learning for code, out-of-distribution generalization, pre-trained language models",
-    "url": "https://doi.org/10.5281/zenodo.8272703",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2023",
-    "labels": [
-      "Code Model",
-      "Pre-training",
-      "Evaluation",
-      "Empirical Study"
-    ]
-  },
   "Grace: Language Models Meet Code Edits": {
     "type": "INPROCEEDINGS",
     "key": "10.1145/3611643.3616253",
@@ -2600,30 +2502,6 @@
       "Context Retrieval"
     ]
   },
-  "Replication Package for Grace: Language Models Meet Code Edits": {
-    "type": "SOFTWARE",
-    "key": "10.1145/3580411",
-    "author": "Gupta, Priyanshu and Khare, Avishree and Bajpai, Yasharth and Chakraborty, Saikat and Gulwani, Sumit and Kanade, Aditya and Radhakrishna, Arjun and Soares, Gustavo and Tiwari, Ashish",
-    "booktitle": "",
-    "title": "Replication Package for Grace: Language Models Meet Code Edits",
-    "year": "2023",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>The package contains: 1. Code and instructions to create input data for GrACE from the C3PO dataset. 2. Scripts to run experiments described in the paper 3. A tutorial notebook to demonstrate GrACE in action</p>",
-    "keywords": "Associated edits, Code editing, Large language models, Pre-trained\nmodel, Programming language processing",
-    "url": "https://doi.org/10.1145/3580411",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2023",
-    "labels": [
-      "Code Generation",
-      "Refactoring",
-      "Agent Design",
-      "Context Retrieval"
-    ]
-  },
   "CCT5: A Code-Change-Oriented Pre-trained Model": {
     "type": "INPROCEEDINGS",
     "key": "10.1145/3611643.3616339",
@@ -2638,31 +2516,6 @@
     "keywords": "Code Change, Deep Learning, Pre-Training",
     "url": "https://doi.org/10.1145/3611643.3616339",
     "doi": "10.1145/3611643.3616339",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2023",
-    "labels": [
-      "Software Lifecycle",
-      "Code Review",
-      "Commit Message Generation",
-      "Code Model",
-      "Pre-training"
-    ]
-  },
-  "Reproduction package for Article \"CCT5: A Code-Change-Oriented Pre-trained Model\"": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.10213968",
-    "author": "Lin, Bo and Wang, Shangwen and Liu, Zhongxin and Liu, Yepang and Xia, Xin and Mao, Xiaoguang",
-    "booktitle": "",
-    "title": "Reproduction package for Article \"CCT5: A Code-Change-Oriented Pre-trained Model\"",
-    "year": "2023",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>This is the reproduction package for article “CCT5: A Code-Change-Oriented Pre-trained Model”.</p>",
-    "keywords": "Code Change, Deep Learning, Pre-Training",
-    "url": "https://doi.org/10.5281/zenodo.10213968",
-    "doi": "",
     "ISSN": "",
     "month": "",
     "venue": "FSE2023",
@@ -3526,30 +3379,6 @@
       "Deep Learning System"
     ]
   },
-  "ISSTA2023 Artifact for \"Large Language Models Are Zero-Shot Fuzzers: Fuzzing Deep-Learning Libraries via Large Language Models\"": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.7980923",
-    "author": "Deng, Yinlin and Xia, Chunqiu Steven and Peng, Haoran and Yang, Chenyuan and Zhang, Lingming",
-    "booktitle": "",
-    "title": "ISSTA2023 Artifact for \"Large Language Models Are Zero-Shot Fuzzers: Fuzzing Deep-Learning Libraries via Large Language Models\"",
-    "year": "2023",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>The artifact provides the source code of the ISSTA’2023 paper “Large Language Models Are Zero-Shot Fuzzers: Fuzzing Deep-Learning Libraries via Large Language Models”. Specifically, it contains TitanFuzz’s implementation for fuzzing PyTorch and TensorFlow.</p>",
-    "keywords": "Fuzz Testing, Large Language Model, Test Generation",
-    "url": "https://doi.org/10.5281/zenodo.7980923",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "ISSTA2023",
-    "labels": [
-      "Dynamic Analysis",
-      "Fuzzing",
-      "Program Domain",
-      "Deep Learning System"
-    ]
-  },
   "Towards More Realistic Evaluation for Neural Test Oracle Generation": {
     "type": "INPROCEEDINGS",
     "key": "10.1145/3597926.3598080",
@@ -3710,30 +3539,6 @@
     "keywords": "Program Synthesis, Grounded Theory, AI Assistants",
     "url": "https://doi.org/10.1145/3586030",
     "doi": "10.1145/3586030",
-    "ISSN": "",
-    "month": "",
-    "venue": "OOPSLA2023",
-    "labels": [
-      "Code Generation",
-      "Code Completion",
-      "Evaluation",
-      "Human Study"
-    ]
-  },
-  "Replication Package for Article: \"Grounded Copilot: How Programmers Interact with Code-Generating Models\"": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.7713789",
-    "author": "Barke, Shraddha and James, Michael B. and Polikarpova, Nadia",
-    "booktitle": "",
-    "title": "Replication Package for Article: \"Grounded Copilot: How Programmers Interact with Code-Generating Models\"",
-    "year": "2023",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>This artifact contains: - The scripts to generate our plots - Detailed study information to re-run our user study - Livestreams that we observed and included in our dataset - Our codebook</p>",
-    "keywords": "AI Assistants, Grounded Theory, Program Synthesis",
-    "url": "https://doi.org/10.5281/zenodo.7713789",
-    "doi": "",
     "ISSN": "",
     "month": "",
     "venue": "OOPSLA2023",
@@ -9062,30 +8867,6 @@
       "Benchmark"
     ]
   },
-  "Reproduction Package for the FSE 2024 Paper \"EyeTrans: Merging Human and Machine Attention for Neural Code Summarization\"": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.10684985",
-    "author": "Zhang, Yifan and Li, Jiliang and Karas, Zachary and Bansal, Aakash and Li, Toby Jia-Jun and McMillan, Collin and Leach, Kevin and Huang, Yu",
-    "booktitle": "",
-    "title": "Reproduction Package for the FSE 2024 Paper \"EyeTrans: Merging Human and Machine Attention for Neural Code Summarization\"",
-    "year": "2024",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>This artifact accompanies our paper “EyeTrans: Merging Human and Machine Attention for Neural Code Summarization,” which has been accepted for presentation at the ACM International Conference on the Foundations of Software Engineering (FSE) 2024.</p> <p>The artifact contains the dataset derived from a human study using eye-tracking for code comprehension, crucial for the development of the EyeTrans model. Additionally, it includes the source code related to the research questions addressed within our work.</p> <p>This includes the unprocessed data from the eye-tracking study, scripts for data processing, and the source code for the EyeTrans model, which merges human and machine attention within Transformer models. This resource is intended for researchers aiming to replicate our study, conduct further inquiry, or extend the techniques to new datasets in software engineering research.</p>",
-    "keywords": "Code Summarization, Eye-tracking, Human Attention, Machine Attention, Transformer",
-    "url": "https://doi.org/10.5281/zenodo.10684985",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2024",
-    "labels": [
-      "Software Lifecycle",
-      "Code Summarization",
-      "Code Model",
-      "Interpretability"
-    ]
-  },
   "LILAC: Log Parsing using LLMs with Adaptive Parsing Cache": {
     "type": "ARTICLE",
     "key": "10.1145/3643733",
@@ -9205,31 +8986,6 @@
     ],
     "journal": "Proceedings of the ACM on Software Engineering",
     "publisher": "ACM New York, NY, USA"
-  },
-  "Reproduction Package for the Article \"CodeArt: Better Code Models by Attention Regularization When Symbols Are Lacking\"": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.11096386",
-    "author": "Su, Zian and Xu, Xiangzhe and Huang, Ziyang and Zhang, Zhuo and Ye, Yapeng and Huang, Jianjun and Zhang, Xiangyu",
-    "booktitle": "",
-    "title": "Reproduction Package for the Article \"CodeArt: Better Code Models by Attention Regularization When Symbols Are Lacking\"",
-    "year": "2024",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>This artifact includes the code for reproducing the major experiment results in the paper. A docker environment is provided. Data and model checkpoints are hosted on Hugging Face Hub and can be downloaded automatically for experiments.</p>",
-    "keywords": "Attention Regularization, Code Language Models, Self-supervised Learning",
-    "url": "https://doi.org/10.5281/zenodo.11096386",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2024",
-    "labels": [
-      "Code Model",
-      "Pre-training",
-      "Interpretability",
-      "Program Domain",
-      "Binary"
-    ]
   },
   "Natural Is the Best: Model-Agnostic Code Simplification for Pre-trained Large Language Models": {
     "type": "ARTICLE",
@@ -9421,33 +9177,6 @@
       "Empirical Study"
     ]
   },
-  "Artifacts@FSE24: Towards AI-Assisted Synthesis of Verified Dafny Methods": {
-    "type": "SOFTWARE",
-    "key": "10.6084/m9.figshare.25999807.v1",
-    "author": "Misu, Md Rakib Hossain and Lopes, Cristina V. and Ma, Iris and Noble, James",
-    "booktitle": "",
-    "title": "Artifacts@FSE24: Towards AI-Assisted Synthesis of Verified Dafny Methods",
-    "year": "2024",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>This release presents the artifact of our work “Towards AI-Assisted Synthesis of Verified Dafny Methods.” This release has been reviewed in FSE24@Artifacts-Evaluation.</p> <p>In this work, we conduct the first empirical study of LLMs synthesizing verifiable Dafny methods. Using 178 programming problems from the MBPP dataset, we prompt two contemporary models (GPT-4 and PaLM-2) to synthesize methods in Dafny. We demonstrate that a prompt following the principles of Chain of Thought (CoT) with semantically similar few-shot examples explaining how to decompose a problem step-by-step, can synthesize verified and correct Dafny methods with meaningful specifications for 58\\% of problems in our test dataset.</p> <p>The primary purpose of this artifact is to provide a benchmark dataset MBPP-DFY-153, a collection of 153 programming problems with specifications, solutions, and tests in/for Dafny, based on the MBPP (Mostly Basic Python Programming) dataset curated by Google Research. By executing our scripts, researchers should be able to try different prompts and synthesize Dafny methods from natural language problem descriptions. Scripts are also available to run verification and tests for all verified Dafny methods.</p> <p>This release has been prepared to claim three badges: “Available”, “Reusable” and “Functional”. For a thorough evaluation of our artifact, we suggest that reviewers have familiarity with Dafny, and its installation, Bash scripts, and UNIX command-line operations. Artifacts related to our paper are publicly accessible in our GitHub repository at Artifacts@FSE24-Reviewed.</p>",
-    "keywords": "Dafny, LLM, Program Synthesis, Program Verification",
-    "url": "https://doi.org/10.6084/m9.figshare.25999807.v1",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2024",
-    "labels": [
-      "Formal Verification",
-      "Specification Inference",
-      "Proof Generation",
-      "Code Generation",
-      "Program Synthesis",
-      "Evaluation",
-      "Empirical Study"
-    ]
-  },
   "COSTELLO: Contrastive Testing for Embedding-Based Large Language Model as a Service Embeddings": {
     "type": "ARTICLE",
     "key": "10.1145/3643767",
@@ -9508,30 +9237,6 @@
     "keywords": "Copilot, Generative AI, GitHub, Pull Requests",
     "url": "https://doi.org/10.1145/3643773",
     "doi": "10.1145/3643773",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2024",
-    "labels": [
-      "Software Lifecycle",
-      "Commit Message Generation",
-      "Evaluation",
-      "Empirical Study"
-    ]
-  },
-  "Research Artifact - Generative AI for Pull Request Descriptions: Adoption, Impact, and Developer Interventions": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.10656106",
-    "author": "Xiao, Tao and Hata, Hideaki and Treude, Christoph and Matsumoto, Kenichi",
-    "booktitle": "",
-    "title": "Research Artifact - Generative AI for Pull Request Descriptions: Adoption, Impact, and Developer Interventions",
-    "year": "2024",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>This is a research artifact for “Generative AI for Pull Request Descriptions: Adoption, Impact, and Developer Interventions”. This artifact is a repository that includes lists of studied PRs from GitHub, both with and without the use of Copilot for PRs. It also provides the features of PRs that were either generated or not generated by Copilot for PRs (pertaining to RQ2), coding results for RQ3, and scripts. The purpose of this artifact is enabling researchers to replicate our results of the paper, and to reuse our dataset of Copilot for PRs for further research.</p>",
-    "keywords": "Copilot, Generative AI, GitHub, Pull Requests",
-    "url": "https://doi.org/10.5281/zenodo.10656106",
-    "doi": "",
     "ISSN": "",
     "month": "",
     "venue": "FSE2024",
@@ -11110,30 +10815,6 @@
       "Compiler"
     ]
   },
-  "Artifact for \"LPR: Large Language Models-Aided Program Reduction\"": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.12669964",
-    "author": "Zhang, Mengxiao and Tian, Yongqiang and Xu, Zhenyang and Dong, Yiwen and Tan, Shin Hwei and Sun, Chengnian",
-    "booktitle": "",
-    "title": "Artifact for \"LPR: Large Language Models-Aided Program Reduction\"",
-    "year": "2024",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>This is the artifact for the paper “LPR: Large Language Models-Aided Program Reduction”</p>",
-    "keywords": "compiler testing, debugging, LLM, program reduction",
-    "url": "https://doi.org/10.5281/zenodo.12669964",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "ISSTA2024",
-    "labels": [
-      "Dynamic Analysis",
-      "Fault Localization",
-      "Program Domain",
-      "Compiler"
-    ]
-  },
   "Bridge and Hint: Extending Pre-trained Language Models for Long-Range Code": {
     "type": "INPROCEEDINGS",
     "key": "10.1145/3650212.3652127",
@@ -11531,30 +11212,6 @@
       "Mobile Application"
     ]
   },
-  "UniTSyn: A Large-Scale Dataset Capable of Enhancing the Prowess of Large Language Models for Program Testing": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.12639546",
-    "author": "He, Yifeng and Huang, Jiabo and Rong, Yuyang and Guo, Yiwen and Wang, Ethan and Chen, Hao",
-    "booktitle": "",
-    "title": "UniTSyn: A Large-Scale Dataset Capable of Enhancing the Prowess of Large Language Models for Program Testing",
-    "year": "2024",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>Code to build and reproduce dataset UniTSyn.</p>",
-    "keywords": "dataset, Large language models, software testing, test case generation",
-    "url": "https://doi.org/10.5281/zenodo.12639546",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "ISSTA2024",
-    "labels": [
-      "Dynamic Analysis",
-      "Test Generation",
-      "Code Model",
-      "Data Synthesis"
-    ]
-  },
   "When to Stop? Towards Efficient Code Generation in LLMs with Excess Token Prevention": {
     "type": "INPROCEEDINGS",
     "key": "10.1145/3650212.3680343",
@@ -11790,30 +11447,6 @@
       "Deep Learning System"
     ]
   },
-  "Prototype of YanHui, the tools in `Large Language Models Can Connect the Dots: Exploring Model Optimization Bugs with Domain Knowledge-Aware Prompts'": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.12671638",
-    "author": "Guan, Hao and Bai, Guangdong and Liu, Yepang",
-    "booktitle": "",
-    "title": "Prototype of YanHui, the tools in `Large Language Models Can Connect the Dots: Exploring Model Optimization Bugs with Domain Knowledge-Aware Prompts'",
-    "year": "2024",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>Prototype of YanHui, including the data and labels for GitHub issues. Code to generate test cases with large language models.</p>",
-    "keywords": "Large Language Model, Library Testing, Model Optimization",
-    "url": "https://doi.org/10.5281/zenodo.12671638",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "ISSTA2024",
-    "labels": [
-      "Dynamic Analysis",
-      "Test Generation",
-      "Program Domain",
-      "Deep Learning System"
-    ]
-  },
   "AutoCodeRover: Autonomous Program Improvement": {
     "type": "INPROCEEDINGS",
     "key": "10.1145/3650212.3680384",
@@ -11855,28 +11488,6 @@
     "keywords": "Software acceptance testing, fintech software, large language model, test case generation",
     "url": "https://doi.org/10.1145/3650212.3680388",
     "doi": "10.1145/3650212.3680388",
-    "ISSN": "",
-    "month": "",
-    "venue": "ISSTA2024",
-    "labels": [
-      "Dynamic Analysis",
-      "Test Generation"
-    ]
-  },
-  "Reproduction Package for Article `LLM4Fin: Fully Automating LLM-Powered Test Case Generation for FinTech Software Acceptance Testing'": {
-    "type": "SOFTWARE",
-    "key": "10.6084/m9.figshare.26397136.v2",
-    "author": "Xue, Zhiyi and Li, Liangguo and Tian, Senyue and Chen, Xiaohong and Li, Pingping and Chen, Liangyu and Jiang, Tingting and Zhang, Min",
-    "booktitle": "",
-    "title": "Reproduction Package for Article `LLM4Fin: Fully Automating LLM-Powered Test Case Generation for FinTech Software Acceptance Testing'",
-    "year": "2024",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>LLM4Fin is a prototype tool for automatically generating test cases from natural language business rules. It is the official implementation for paper “LLM4Fin: Fully Automating LLM-Powered Test Case Generation for FinTech Software Acceptance Testing” accepted by ISSTA 2024. The process of LLM4Fin can be divided into three steps: I. Rule Extraction, II. Test Scenario Generation, III. Test Data Generation. The workflow is shown as below. Step I.1 and Step I.2 are performed by fine-tuned LLMs, and the other steps are implemented by well-designed algorithms. We evaluate it on real-world stock-trading software. Experimental results shows that LLM4Fin outperforms both general LLMs like ChatGPT and skilled testing engineers, on the business scenario coverage, code coverage, and time consumption.</p>",
-    "keywords": "fintech software, large language model, Software acceptance testing, test case generation",
-    "url": "https://doi.org/10.6084/m9.figshare.26397136.v2",
-    "doi": "",
     "ISSN": "",
     "month": "",
     "venue": "ISSTA2024",
@@ -12137,32 +11748,6 @@
       "Context Retrieval"
     ]
   },
-  "Artifact for Statically Contextualizing Large Language Models with Typed Holes": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.12669479",
-    "author": "Blinn, Andrew and Li, Xiang and Kim, June Hyung and Omar, Cyrus",
-    "booktitle": "",
-    "title": "Artifact for Statically Contextualizing Large Language Models with Typed Holes",
-    "year": "2024",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>Artifact for the paper ‘Artifact for Statically Contextualizing Large Language Models with Typed Holes’, to be published at OOPSLA2024. The artifact consists of raw data from the experiments, the testing harness used, the source for the Hazel Editor and Langauge Server, and a copy of the StarCoder2 LLM weights. The archive is password protected to prevent the benchmark data set from being automatically scrapped; see the Zenodo description for the password.</p>",
-    "keywords": "Large Language Models, Program Synthesis, Programming Languages, Types",
-    "url": "https://doi.org/10.5281/zenodo.12669479",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "OOPSLA2024",
-    "labels": [
-      "Static Analysis",
-      "Type Inference",
-      "Code Generation",
-      "Code Completion",
-      "Agent Design",
-      "Context Retrieval"
-    ]
-  },
   "Knowledge Transfer from High-Resource to Low-Resource Programming Languages for Code LLMs": {
     "type": "ARTICLE",
     "key": "10.1145/3689735",
@@ -12177,30 +11762,6 @@
     "keywords": "Large Language Models trained on Code",
     "url": "https://doi.org/10.1145/3689735",
     "doi": "10.1145/3689735",
-    "ISSN": "",
-    "month": "",
-    "venue": "OOPSLA2024",
-    "labels": [
-      "Code Generation",
-      "Program Synthesis",
-      "Code Model",
-      "Data Synthesis"
-    ]
-  },
-  "Artifact: Knowledge Transfer from High-Resource to Low-Resource Programming Languages for Code LLMs": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.12453932",
-    "author": "Cassano, Federico and Gouwar, John and Lucchetti, Francesca and Schlesinger, Claire and Freeman, Anders and Anderson, Carolyn Jane and Feldman, Molly Q and Greenberg, Michael and Jangda, Abhinav and Guha, Arjun",
-    "booktitle": "",
-    "title": "Artifact: Knowledge Transfer from High-Resource to Low-Resource Programming Languages for Code LLMs",
-    "year": "2024",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>The artifact contains the code to fully reproduce the results in the paper.</p>",
-    "keywords": "large language models trained on code",
-    "url": "https://doi.org/10.5281/zenodo.12453932",
-    "doi": "",
     "ISSN": "",
     "month": "",
     "venue": "OOPSLA2024",
@@ -24913,28 +24474,6 @@
       "Patch Analysis"
     ]
   },
-  "Reproduction Package for Mystique: Automated Vulnerability Patch Porting with Semantic and Syntactic-Enhanced LLM": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.14840986",
-    "author": "Wu, Susheng and Wang, Ruisi and Cao, Yiheng and Chen, Bihuan and Zhou, Zhuotong and Huang, Yiheng and Zhao, JunPeng and Peng, Xin",
-    "booktitle": "",
-    "title": "Reproduction Package for Mystique: Automated Vulnerability Patch Porting with Semantic and Syntactic-Enhanced LLM",
-    "year": "2025",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>Reproduction Package for Mystique: Automated Vulnerability Patch Porting with Semantic and Syntactic-Enhanced LLM</p>",
-    "keywords": "Large Language Model, Open Source Software, Patch Porting",
-    "url": "https://doi.org/10.5281/zenodo.14840986",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2025",
-    "labels": [
-      "Security Analysis",
-      "Patch Analysis"
-    ]
-  },
   "CKTyper: Enhancing Type Inference for Java Code Snippets by Leveraging Crowdsourcing Knowledge in Stack Overflow": {
     "type": "ARTICLE",
     "key": "10.1145/3715724",
@@ -25200,30 +24739,6 @@
       "Empirical Study"
     ]
   },
-  "Replication package for article: Large Language Models for In-File Vulnerability Localization are \"Lost in the End\"": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.14840519",
-    "author": "Sovrano, Francesco and Bauer, Adam and Bacchelli, Alberto",
-    "booktitle": "",
-    "title": "Replication package for article: Large Language Models for In-File Vulnerability Localization are \"Lost in the End\"",
-    "year": "2025",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>Replication package for the ASE 2024 paper titled: Large Language Models for In-File Vulnerability Localization are “Lost in the End” (https://doi.org/10.1145/3715758).</p>",
-    "keywords": "'Lost-in-the-End' Issue, Code Context, In-File Vulnerability Detection, Large Language Models, Path Traversal, SQL Injection, XSS",
-    "url": "https://doi.org/10.5281/zenodo.14840519",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2025",
-    "labels": [
-      "Security Analysis",
-      "Vulnerability Detection",
-      "Evaluation",
-      "Empirical Study"
-    ]
-  },
   "LLMDroid: Enhancing Automated Mobile App GUI Testing Coverage with Large Language Model Guidance": {
     "type": "ARTICLE",
     "key": "10.1145/3715763",
@@ -25308,29 +24823,6 @@
     "keywords": "Cognitive bias, Empirical software engineering, Human judgement, Large Language Models (LLMs), Software effort estimation",
     "url": "https://doi.org/10.1145/3715771",
     "doi": "10.1145/3715771",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2025",
-    "labels": [
-      "Software Lifecycle",
-      "Evaluation",
-      "Empirical Study"
-    ]
-  },
-  "Replication Package of the \"Impact of Request Formats on Effort Estimation: Are LLMs Different than Humans?\" paper": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.15205608",
-    "author": "\\c{C}al\\i{}kl\\i{}, G\\\"{u}l and Alhamed, Mohammed",
-    "booktitle": "",
-    "title": "Replication Package of the \"Impact of Request Formats on Effort Estimation: Are LLMs Different than Humans?\" paper",
-    "year": "2025",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>The replication package for the “Impact of Request Formats on Effort Estimation: Are LLMs Different than Humans?” paper contains a collection of Python code files that allows users to produce estimates of the workload required to develop a software project based on the provided project descriptions (projects_description.txt) and user stories from TAWOS dataset curated by Tawosi et al.&nbsp;[1]. The code integrates with GPT, Gemini, and LLAMA models to generate estimates and fetches project and user story data from the MySQL database. To facilitate reproducibility, the package has the output files generated for each experiment (i.e., llm-study1, llm-study2, …, llm-study5), and each of the LLMs (i.e., Gemini-1.5-Pro, GPT-4.0, and Llama-3.1). For instance, the output files generated for the experiment “llm-study1” using Gemini-1.5-Pro are inside the folder “./llm-see-replication-pack-main/llm-study1/Gemini-1.5-Prollm-study1/Gemini-1.5-Pro/outputs.”</p> <p>Reference: [1] Vali Tawosi, Afnan Al-Subaihin, Rebecca Moussa, and Federica Sarro. 2022. A versatile dataset of agile open-source software projects. In Proceedings of the 19th International Conference on Mining Software Repositories (MSR ’22).</p>",
-    "keywords": "Cognitive bias, Empirical software engineering, Human judgement, Large Language Models (LLMs), Software effort estimation",
-    "url": "https://doi.org/10.5281/zenodo.15205608",
-    "doi": "",
     "ISSN": "",
     "month": "",
     "venue": "FSE2025",
@@ -25453,28 +24945,6 @@
       "Commit Message Generation"
     ]
   },
-  "Replication Package for SmartNote: An LLM-Powered, Personalised Release Note Generator That Just Works": {
-    "type": "SOFTWARE",
-    "key": "10.6084/m9.figshare.26994352.v2",
-    "author": "Daneshyan, Farbod and He, Runzhi and Wu, Jianyu and Zhou, Minghui",
-    "booktitle": "",
-    "title": "Replication Package for SmartNote: An LLM-Powered, Personalised Release Note Generator That Just Works",
-    "year": "2025",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>This replication package contains:</p> <ul> <li>docker_image.tar.zst # A battery-included docker image of SmartNote with all the dependencies installed</li> <li>datasets/ # Datasets for the classifiers and evaluation</li> <li>evaluation/ # Generated release notes for evaluation and the scripts to generate them</li> <li>survey/ # Anonymized survey responses from the human evaluation</li> <li>rq3_*.ipynb # The Jupyter notebooks for the training and evaluation of the classifiers</li> <li>rq4_auto_eval.ipynb # The Jupyter notebook for the automatic evaluation of the release notes</li> <li>rq4_human_eval.ipynb # The Jupyter notebook for the manual evaluation of the release notes</li> <li>pixi* # Environment manifests</li> </ul> <p>Due to the size of the datasets and models and the space constriant of Figshare, we did not include all files in the replication package. For the complete codebase, setup instructions, and additional resources, please visit the GitHub repository: https://github.com/osslab-pku/SmartNote.</p>",
-    "keywords": "Automatic Software Engineering, Large Language Model, Release Notes",
-    "url": "https://doi.org/10.6084/m9.figshare.26994352.v2",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2025",
-    "labels": [
-      "Software Lifecycle",
-      "Commit Message Generation"
-    ]
-  },
   "Incorporating Verification Standards for Security Requirements Generation from Functional Specifications": {
     "type": "ARTICLE",
     "key": "10.1145/3729347",
@@ -25535,30 +25005,6 @@
     "keywords": "Artificial Intelligence, Debugging, Software Engineering",
     "url": "https://doi.org/10.1145/3729355",
     "doi": "10.1145/3729355",
-    "ISSN": "",
-    "month": "",
-    "venue": "FSE2025",
-    "labels": [
-      "Dynamic Analysis",
-      "Fault Localization",
-      "Agent Design",
-      "Tool Use"
-    ]
-  },
-  "Software Artifact for \"ChatDBG: Augmenting Debugging with Large Language Models\"": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.15185773",
-    "author": "Levin, Kyla H. and van Kempen, Nicolas and Berger, Emery D. and Freund, Stephen N.",
-    "booktitle": "",
-    "title": "Software Artifact for \"ChatDBG: Augmenting Debugging with Large Language Models\"",
-    "year": "2025",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>This artifact accompanies our accepted FSE’25 paper titled “ChatDBG: Augmenting Debugging with Large Language Models”. ChatDBG is a debugging assistant that augments conventional debuggers by using an LLM agent to drive the debugging process. By allowing developers to engage in high-level dialogues with the LLM and enabling the LLM to autonomously control the debugger inspect the program state, ChatDBG can significantly enhance the LLM’s ability to diagnose bugs and propose accurate fixes. This artifact contains the source code for ChatDBG at the time of submission, as well as test cases that will enable users to verify the abilities of ChatDBG as outlined in the paper. We are claiming the Available, Functional, and Reusable badges for this artifact. To evaluate it, an x86 Linux system with 8GB of memory and Docker installed is necessary, along with prior experience using Docker and debugging native and/or Python code. The artifact is available on Zenodo at https://doi.org/10.5281/zenodo.15185773.</p>",
-    "keywords": "Artificial Intelligence, Debugging, Software Engineering",
-    "url": "https://doi.org/10.5281/zenodo.15185773",
-    "doi": "",
     "ISSN": "",
     "month": "",
     "venue": "FSE2025",
@@ -29616,28 +29062,6 @@
       "Proof Generation"
     ]
   },
-  "Artifact for OOPSLA 2025 \"Laurel: Unblocking Automated Verification with Large Language Models\"": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.14676571",
-    "author": "Mugnier, Eric and Gonzalez, Emmanuel Anaya and Polikarpova, Nadia and Jhala, Ranjit and Yuanyuan, Zhou",
-    "booktitle": "",
-    "title": "Artifact for OOPSLA 2025 \"Laurel: Unblocking Automated Verification with Large Language Models\"",
-    "year": "2025",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "<p>This artifact contains the GitHub repository https://github.com/emugnier/dafny_repair` with the source code of Laurel.</p>",
-    "keywords": "Dafny, Formal software verification, LLM, Program Synthesis",
-    "url": "https://doi.org/10.5281/zenodo.14676571",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "OOPSLA2025",
-    "labels": [
-      "Formal Verification",
-      "Proof Generation"
-    ]
-  },
   "Interleaving Large Language Models for Compiler Testing": {
     "type": "ARTICLE",
     "key": "10.1145/3763079",
@@ -29652,30 +29076,6 @@
     "keywords": "Compilers, Reliability, Testing",
     "url": "https://doi.org/10.1145/3763079",
     "doi": "10.1145/3763079",
-    "ISSN": "",
-    "month": "",
-    "venue": "OOPSLA2025",
-    "labels": [
-      "Dynamic Analysis",
-      "Fuzzing",
-      "Program Domain",
-      "Compiler"
-    ]
-  },
-  "Artifact for OOPSLA'2025 paper \"Interleaving Large Language Models for Compiler Testing\"": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.15761520",
-    "author": "Ni, Yunbo and Li, Shaohua",
-    "booktitle": "",
-    "title": "Artifact for OOPSLA'2025 paper \"Interleaving Large Language Models for Compiler Testing\"",
-    "year": "2025",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "This is the artifact for the OOPSLA’2025 paper “Interleaving Large Language Models for Compiler Testing”. Please first untar the package and then refer to the README.pdf file for detailed instructions.",
-    "keywords": "Compiler, Reliability, Testing",
-    "url": "https://doi.org/10.5281/zenodo.15761520",
-    "doi": "",
     "ISSN": "",
     "month": "",
     "venue": "OOPSLA2025",
@@ -29803,29 +29203,6 @@
       "Symbolic Execution"
     ],
     "journal": "arXiv preprint arXiv:2505.13452"
-  },
-  "Artifact for the paper \"Large Language Model Powered Symbolic Execution\" - Version reviewed by Artifact Evaluation Committee": {
-    "type": "SOFTWARE",
-    "key": "10.5281/zenodo.17215571",
-    "author": "Li, Yihe and Meng, Ruijie and Duck, Gregory J.",
-    "booktitle": "",
-    "title": "Artifact for the paper \"Large Language Model Powered Symbolic Execution\" - Version reviewed by Artifact Evaluation Committee",
-    "year": "2025",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "abstract": "The version of the artifact reviewed by AEC, including AutoBug’s dataset, executable, and results. Original kick-the-tires documentation is also included.",
-    "keywords": "Automated reasoning, Constraint solving, Large language models (LLMs), Program Analysis, Software Verification, Symbolic execution",
-    "url": "https://doi.org/10.5281/zenodo.17215571",
-    "doi": "",
-    "ISSN": "",
-    "month": "",
-    "venue": "OOPSLA2025",
-    "labels": [
-      "Static Analysis",
-      "Bug Detection",
-      "Symbolic Execution"
-    ]
   },
   "AutoVerus: Automated Proof Generation for Rust Code": {
     "type": "ARTICLE",
@@ -35370,7 +34747,7 @@
     ]
   },
   "Enhancing Static Analysis for Practical Bug Detection: An LLM-Integrated Approach": {
-    "type": "SOFTWARE",
+    "type": "INPROCEEDINGS",
     "key": "10.5281/zenodo.10780591",
     "author": "Li, Haonan and Hao, Yu and Zhai, Yizhuo and Qian, Zhiyun",
     "booktitle": "",

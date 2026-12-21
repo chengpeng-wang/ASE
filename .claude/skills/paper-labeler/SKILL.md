@@ -25,6 +25,8 @@ Steps, run in sequence:
 4. **enrich_metadata.py** — Complete every entry's metadata (authors, abstract, key, full title) from the
    raw files and, when the network allows, from arXiv and NDSS pages; merge duplicates; report missing fields.
    Every paper must have title, author, venue, year, url, abstract and labels.
+   Only papers are included: artifact records, replication/reproduction packages, datasets and software
+   releases (e.g. BibTeX entries of type `software`, titles starting with "Artifact for") are excluded.
 5. **build_site.py** — Rebuild the website from updated labeldata
 6. **update_readme.py** — Regenerate the paper count, the Tracked Venues lists and per-venue count tables, and
    the taxonomy tables in README.md. Run it after every data change; never edit those README sections by hand.
