@@ -4,7 +4,7 @@ This file provides guidance to Claude Code when working with this repository.
 
 ## Repository Purpose
 
-A curated literature database of ~1,700 research papers on Agentic Software Engineering (LLMs/AI agents for code), systematically collected from top-tier venues in SE, PL, Security, and NLP. Hosted at [PurCL/ASE](https://github.com/PurCL/ASE).
+A curated literature database of ~1,550 research papers on Agentic Software Engineering (LLMs/AI agents for code), systematically collected from top-tier venues in SE, PL, Security, and NLP. Hosted at [PurCL/ASE](https://github.com/PurCL/ASE).
 
 There is no build system. All processing is handled by the **paper-labeler** skill in `.claude/skills/paper-labeler/`.
 
@@ -12,8 +12,8 @@ There is no build system. All processing is handled by the **paper-labeler** ski
 
 ```
 data/
-  labeldata/labeldata.json   — canonical paper database (~1,700 entries)
-  taxonomy.json              — label taxonomy v2 (single source of truth)
+  labeldata/labeldata.json   — canonical paper database (~1,550 entries)
+  taxonomy.json              — label taxonomy v3 (single source of truth)
   venues.json                — sorted array of processed venue names
   rawdata/<year>/<VENUE>.ext — raw proceedings files (.bib, .html)
   rawdata/original.json      — legacy data, already migrated
@@ -54,21 +54,22 @@ Each paper in `data/labeldata/labeldata.json`:
 
 ## Label Taxonomy
 
-Two-level taxonomy v2 (December 2026): 14 top-level categories, 68 sub-categories, defined in
-`data/taxonomy.json` and read by both `label_papers.py` and `build_site.py`. Labels are stored as a flat list.
-Six super-groups on the website:
+Two-level taxonomy v3 (December 2026): 13 top-level categories, 93 sub-categories, defined in
+`data/taxonomy.json` and read by both `label_papers.py` and `build_site.py`. Labels are stored as a flat list,
+are atomic, and siblings are disjoint; a paper that fits no sub-category carries only the parent label.
+Categories are organised by technique; Program Domain is an orthogonal dimension. 6 super-groups on the website:
 
 **Agents for Program Analysis** (primary focus): Static Analysis, Formal Verification, Dynamic Analysis, Security Analysis
 
-**Program Analysis for Agents** (second focus): Analysis-Augmented Agents, Agent Reliability, Agent Security
+**Program Analysis for Agents** (second focus): Agent Analysis, Agent Security
 
-**Agents for Software Development**: Code Generation, Software Maintenance
+**Agents for Software Development**: Code Generation, Software Lifecycle
 
-**Foundations**: Agent Design, Code Model, Model Safety and Security
+**AI Foundations**: Agent Design, Code Model, Model Security
 
-**Evaluation**: Benchmark, Empirical Study, User Study and Practice, Survey
+**Evaluation**: Evaluation
 
-**Scope**: Peripheral (papers kept for context whose core is not code)
+**Program Domains**: Program Domain
 
 Sub-level definitions: `data/taxonomy.json` and `.claude/skills/paper-labeler/SKILL.md`.
 

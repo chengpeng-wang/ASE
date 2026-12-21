@@ -23,11 +23,11 @@ START, END = "<!-- TAXONOMY:START -->", "<!-- TAXONOMY:END -->"
 
 GROUP_BLURB = {
     "Agents for Program Analysis": "LLMs and agents that analyze, verify, test and secure programs. This is the primary focus of the database.",
-    "Program Analysis for Agents": "Program analysis that grounds, checks, debugs and secures LLM agents. This is the second focus of the database.",
+    "Program Analysis for Agents": "Program-analysis techniques applied to LLM agents: runtime verification, testing, debugging, repair, optimization and security. This is the second focus of the database.",
     "Agents for Software Development": "LLMs and agents that write, transform and maintain software.",
-    "Foundations": "Agent architectures, code models, and the safety and security of the models themselves.",
-    "Evaluation": "Benchmarks, empirical and user studies, and surveys.",
-    "Scope": "Papers kept for context whose core is not code, programs or software.",
+    "AI Foundations": "How agents and code models are built, and the security of the models themselves.",
+    "Evaluation": "Benchmarks, empirical and human studies, and surveys.",
+    "Program Domains": "An orthogonal dimension: the kind of program a paper targets.",
 }
 
 

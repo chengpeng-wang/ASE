@@ -1,6 +1,6 @@
 # Agentic Software Engineering (ASE) <a href="https://github.com/PurCL/ASE"><img src="https://img.shields.io/github/stars/PurCL/ASE" width="120" height="26" /></a>
 
-A curated literature database of **1,687** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
+A curated literature database of **1,547** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
 
 ## Table of Contents
 
@@ -102,7 +102,7 @@ Tracked venues:
 
 <!-- TAXONOMY:START -->
 
-Papers are classified using a two-level taxonomy with 14 top-level categories and 68 sub-categories (defined in [`data/taxonomy.json`](data/taxonomy.json)). A paper may carry multiple labels. The taxonomy is organized into 6 super-groups and centres on **agentic program analysis in both directions**: agents that perform program analysis, and program analysis for agents.
+Papers are classified using a two-level taxonomy with 13 top-level categories and 93 sub-categories (defined in [`data/taxonomy.json`](data/taxonomy.json)). A paper may carry multiple labels. The taxonomy is organized into 6 super-groups and centres on **agentic program analysis in both directions**: agents that perform program analysis, and program analysis for agents.
 
 ### Agents for Program Analysis
 
@@ -110,20 +110,19 @@ LLMs and agents that analyze, verify, test and secure programs. This is the prim
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Static Analysis** | Bug Detection (165), Analyzer Augmentation (38), Data-flow and Taint Analysis (38), Call Graph and Pointer Analysis (11), Type Inference (18), Symbolic Execution and Abstract Interpretation (10), Program Semantics Reasoning (26) | 240 |
-| **Formal Verification** | Specification Inference (43), Invariant Synthesis (12), Proof Generation (22), Model Checking and Protocol Verification (6), Verified Code Generation (12) | 79 |
-| **Dynamic Analysis** | Test Generation (123), Test Oracle (19), Fuzzing (63), Domain-Specific Testing (56), Debugging and Fault Localization (51), Bug Reproduction (19), Mutation Testing (6) | 286 |
-| **Security Analysis** | Vulnerability Detection (95), Exploit and Penetration Testing (37), Binary Analysis and Decompilation (41), Malware and Supply Chain (12), Smart Contract Security (33), Patch and Vulnerability Management (22) | 198 |
+| **Static Analysis** | Bug Detection (45), Alarm Triage (12), Checker Synthesis (7), Data-flow Analysis (30), Pointer Analysis (2), Call Graph Construction (4), Type Inference (22), Symbolic Execution (4), Abstract Interpretation (2) | 140 |
+| **Formal Verification** | Specification Inference (46), Proof Generation (21), Model Checking (5), Equivalence Checking (6) | 74 |
+| **Dynamic Analysis** | Test Generation (102), Test Oracle (20), Fuzzing (50), Mutation Testing (2), Fault Localization (45), Bug Reproduction (10) | 233 |
+| **Security Analysis** | Vulnerability Detection (91), Exploit Generation (14), Penetration Testing (10), Malware Detection (15), Patch Analysis (17) | 157 |
 
 ### Program Analysis for Agents
 
-Program analysis that grounds, checks, debugs and secures LLM agents. This is the second focus of the database.
+Program-analysis techniques applied to LLM agents: runtime verification, testing, debugging, repair, optimization and security. This is the second focus of the database.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Analysis-Augmented Agents** | Code Context Retrieval (23), Constrained and Feedback-Guided Generation (29), Output Validation (23) | 74 |
-| **Agent Reliability** | Trajectory and Failure Analysis (12), Agent Harness and Framework Bugs (7), Agent Testing and Observability (12) | 30 |
-| **Agent Security** | Prompt Injection (73), Runtime Defense and Policy Enforcement (40), Isolation and Access Control (7), Tool and MCP Security (13) | 92 |
+| **Agent Analysis** | Trajectory Analysis (10), Runtime Verification (12), Agent Testing (19), Agent Debugging (4), Agent Repair (1), Agent Optimization (7) | 47 |
+| **Agent Security** | Prompt Injection (41), Tool Security (14), Sandboxing (2), Access Control (4), Guardrail (23) | 71 |
 
 ### Agents for Software Development
 
@@ -131,34 +130,34 @@ LLMs and agents that write, transform and maintain software.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Code Generation** | Program Synthesis (417), Code Completion (68), Issue Resolution and Repo-Level Coding (27), Program Repair (224), Code Translation and Migration (69), Refactoring and Optimization (50) | 744 |
-| **Software Maintenance** | Code Review (29), Documentation and Summarization (100), Log Analysis and Incident Management (40), Build and Environment Setup (20), Code Search and Clone Detection (68), Requirements and Design (23) | 257 |
+| **Code Generation** | Program Synthesis (292), Code Completion (45), Issue Resolution (32), Program Repair (115), Code Translation (50), Refactoring (26), Code Optimization (14), Decompilation (17) | 583 |
+| **Software Lifecycle** | Code Review (21), Code Summarization (47), Commit Message Generation (15), Log Analysis (24), Incident Management (10), Build Automation (12), Code Search (28), Clone Detection (12), Requirements Engineering (15) | 186 |
 
-### Foundations
+### AI Foundations
 
-Agent architectures, code models, and the safety and security of the models themselves.
+How agents and code models are built, and the security of the models themselves.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Agent Design** | Planning and Search (208), Memory and Context Management (34), Tool Use (159), Multi-Agent (98), Self-Refinement (24) | 349 |
-| **Code Model** | Model Training and Data (408), Reinforcement Learning and Rewards (34), Representation and Interpretability (63), Binary and IR Model (35) | 466 |
-| **Model Safety and Security** | Adversarial Attack (85), Backdoor and Poisoning (36), Memorization and Privacy (40), Secure Code Generation (65), Watermarking and Provenance (35), Jailbreaking and Misuse (66) | 267 |
+| **Agent Design** | Planning (25), Memory (12), Tool Use (72), Multi-Agent (73), Self-Refinement (18), Context Retrieval (75), Constrained Decoding (15), Tool Feedback (36), Output Validation (40) | 343 |
+| **Code Model** | Pre-training (48), Fine-tuning (111), Reinforcement Learning (40), Data Synthesis (61), Representation Learning (43), Interpretability (26), Model Efficiency (36) | 336 |
+| **Model Security** | Adversarial Attack (33), Backdoor (18), Memorization (18), Secure Code Generation (25), Watermarking (8), Generated Code Detection (8), Jailbreaking (8) | 117 |
 
 ### Evaluation
 
-Benchmarks, empirical and user studies, and surveys.
+Benchmarks, empirical and human studies, and surveys.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Evaluation** | Benchmark (397), Empirical Study (625), User Study and Practice (33), Survey (43) | 935 |
+| **Evaluation** | Benchmark (228), Empirical Study (203), Human Study (53), Survey (26) | 505 |
 
-### Scope
+### Program Domains
 
-Papers kept for context whose core is not code, programs or software.
+An orthogonal dimension: the kind of program a paper targets.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Peripheral** | General LLM Safety (42), General LLM Agents (16) | 58 |
+| **Program Domain** | OS Kernel (8), Compiler (27), Network Protocol (17), Smart Contract (32), Binary (51), Web Application (45), Mobile Application (41), Database (32), Deep Learning System (15), Embedded System (19), Hardware Design (6), Cloud System (13), Autonomous System (5), Data Science (16) | 304 |
 
 <!-- TAXONOMY:END -->
 

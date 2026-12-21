@@ -166,26 +166,25 @@ Output: `web/index.html` — a single-page app with category sidebar (grouped in
 
 ## Label Taxonomy
 
-Two-level taxonomy v2, defined in `data/taxonomy.json`. A paper can belong to multiple categories.
+Two-level taxonomy v3, defined in `data/taxonomy.json`. A paper can belong to multiple categories; labels are atomic, siblings are disjoint, and a paper that fits no sub-category carries only the parent label. Program Domain is an orthogonal dimension.
 
 ### Top-Level Categories
 
 | # | Super-group | Category | Description |
 |---|-------------|----------|-------------|
-| 1 | Agents for Program Analysis | Static Analysis | LLMs/agents analyzing source code without running it, alone or together with classic analyzers. |
-| 2 | Agents for Program Analysis | Formal Verification | LLMs/agents producing specifications, invariants and proofs, or code that comes with machine-checked guarantees. |
-| 3 | Agents for Program Analysis | Dynamic Analysis | LLMs/agents that execute programs to test, fuzz, debug or reproduce failures. |
-| 4 | Agents for Program Analysis | Security Analysis | LLMs/agents finding, exploiting, understanding and fixing security problems in software and binaries. |
-| 5 | Program Analysis for Agents | Analysis-Augmented Agents | Program analysis that grounds, constrains or checks what LLMs/agents produce. |
-| 6 | Program Analysis for Agents | Agent Reliability | Analyzing, testing and debugging LLM agents and LLM-integrated software themselves. |
-| 7 | Program Analysis for Agents | Agent Security | Attacks on and defenses for LLM agents and LLM-integrated applications. |
-| 8 | Agents for Software Development | Code Generation | LLMs/agents writing and transforming code. |
-| 9 | Agents for Software Development | Software Maintenance | LLMs/agents for the rest of the software lifecycle. |
-| 10 | Foundations | Agent Design | How LLM agents are built. |
-| 11 | Foundations | Code Model | Training and understanding models of code. |
-| 12 | Foundations | Model Safety and Security | Safety and security of the models themselves (code models and LLMs). |
-| 13 | Evaluation | Evaluation | How the field is measured. |
-| 14 | Scope | Peripheral | Kept for context but outside the code-centric scope: no code, program or software artifact is central. |
+| 1 | Agents for Program Analysis | Static Analysis | Analyzing code without running it. Papers that fit no sub-category stay here. |
+| 2 | Agents for Program Analysis | Formal Verification | Producing machine-checked guarantees. Papers that fit no sub-category stay here. |
+| 3 | Agents for Program Analysis | Dynamic Analysis | Analyzing code by running it. Papers that fit no sub-category stay here. |
+| 4 | Agents for Program Analysis | Security Analysis | Security-specific analysis tasks. Papers that fit no sub-category stay here. |
+| 5 | Program Analysis for Agents | Agent Analysis | Program-analysis techniques applied to LLM agents and LLM-integrated software. |
+| 6 | Program Analysis for Agents | Agent Security | Attacks on and protection of LLM agents. |
+| 7 | Agents for Software Development | Code Generation | Writing and transforming code. |
+| 8 | Agents for Software Development | Software Lifecycle | Other software engineering tasks. |
+| 9 | AI Foundations | Agent Design | How agents are built, including program analysis built into the harness. |
+| 10 | AI Foundations | Code Model | Training and understanding models of code. |
+| 11 | AI Foundations | Model Security | Security and safety of the models themselves. |
+| 12 | Evaluation | Evaluation | How the field is measured. |
+| 13 | Program Domains | Program Domain | Orthogonal dimension: the kind of program under study. Optional; a paper may carry several. |
 
 ### Sub-Level Categories
 

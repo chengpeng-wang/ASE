@@ -146,11 +146,14 @@ LABELING RULES (only if the paper IS relevant):
 3. Always include the most specific applicable sub-level labels.
 4. Be precise: only assign a label if the paper clearly fits that category.
 5. The database focuses on agentic program analysis in both directions: LLMs/agents that perform
-   static/dynamic analysis, verification and security analysis, and program analysis that grounds,
-   checks or secures LLM agents ("Analysis-Augmented Agents", "Agent Reliability", "Agent Security").
-   Label these aspects whenever they apply.
-6. Use "Peripheral, General LLM Safety" or "Peripheral, General LLM Agents" (in addition to other
-   labels) when no code, program or software artifact is central to the paper.
+   program analysis, and program-analysis techniques applied to LLM agents ("Agent Analysis",
+   "Agent Security"). Label these aspects whenever they apply.
+6. Label as fine-grained as possible. If a paper fits a top-level category but none of its
+   sub-categories, return the top-level label alone (e.g. "Static Analysis").
+7. "Program Domain" is a separate dimension: add e.g. "Program Domain, OS Kernel" in addition to the
+   technique labels when the paper targets a specific kind of program.
+8. Papers with no code/software artifact and no agent-security or agent-reliability angle (e.g. general
+   LLM jailbreaks, general web/GUI agents) are NOT_RELEVANT.
 
 TAXONOMY:
 """ + TAXONOMY_STR
