@@ -16,14 +16,18 @@ Classify LLM-for-code research papers from conference proceedings into a two-lev
 
 ## Pipeline Overview
 
-Four steps, run in sequence:
+Steps, run in sequence:
 
 1. **extract_papers.py** — Parse raw venue files into a uniform JSON format
    - For NDSS: also run **fetch_ndss_abstracts.py** to scrape abstracts from paper pages
 2. **label_papers.py** — Filter by relevance keywords, then label with Claude API
 3. **merge_labeldata.py** — Merge results into `data/labeldata/labeldata.json`
-4. **build_site.py** — Rebuild the website from updated labeldata
-5. **update_readme.py** — Refresh the paper count and taxonomy tables in README.md
+4. **enrich_metadata.py** — Complete every entry's metadata (authors, abstract, key, full title) from the
+   raw files and, when the network allows, from arXiv and NDSS pages; merge duplicates; report missing fields.
+   Every paper must have title, author, venue, year, url, abstract and labels.
+5. **build_site.py** — Rebuild the website from updated labeldata
+6. **update_readme.py** — Regenerate the paper count, the Tracked Venues lists and per-venue count tables, and
+   the taxonomy tables in README.md. Run it after every data change; never edit those README sections by hand.
 
 Batch mode:
 - **process_folder.py** — Scan a rawdata folder, skip venues already in `data/venues.json`,
@@ -150,11 +154,12 @@ Options:
 - `--no-overwrite` — skip papers already in labeldata.json
 - `--labeldata PATH` — write to a different file
 
-### Step 4: Rebuild Website
+### Step 4: Complete Metadata, Rebuild Website and README
 
-After merging new papers into labeldata.json, rebuild the website:
+After merging new papers into labeldata.json, complete the metadata and rebuild:
 
 ```bash
+python .claude/skills/paper-labeler/scripts/enrich_metadata.py
 python .claude/skills/paper-labeler/scripts/build_site.py
 python .claude/skills/paper-labeler/scripts/update_readme.py
 ```

@@ -261,6 +261,8 @@ Claude Code will automatically invoke the paper-labeler skill to run the pipelin
     ├── label_papers.py               # Step 2: Filter + Label
     ├── merge_labeldata.py            # Step 3: Merge into labeldata
     ├── build_site.py                 # Step 4: Rebuild website
+    ├── enrich_metadata.py            # Complete authors/abstracts/titles, merge duplicates
+    ├── update_readme.py              # Regenerate README counts, venue tables, taxonomy tables
     └── import_original.py            # Import legacy papers from original.json
 ```
 

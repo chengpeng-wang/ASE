@@ -20,6 +20,7 @@ Output: JSON to stdout, one object per paper with keys:
 import argparse
 import json
 import os
+import html
 import re
 import sys
 
@@ -126,6 +127,8 @@ def parse_acl_html(htmlpath, venue=None, year=None):
             if ti + 1 < len(title_positions)
             else len(content)
         )
+        authors = _acl_authors(content[tpos:next_tpos])
+        anthology_id = turl.strip("/").split("/")[-1] if turl else ""
 
         while ai < len(abstract_positions) and abstract_positions[ai][0] < tpos:
             ai += 1
@@ -146,8 +149,8 @@ def parse_acl_html(htmlpath, venue=None, year=None):
         entries[ttitle] = _normalize_entry(
             {
                 "type": "INPROCEEDINGS",
-                "key": "",
-                "author": "",
+                "key": anthology_id,
+                "author": authors,
                 "booktitle": venue_label,
                 "title": ttitle,
                 "year": year or "",
@@ -159,6 +162,32 @@ def parse_acl_html(htmlpath, venue=None, year=None):
         )
 
     return entries
+
+
+def _acl_authors(block):
+    """Author names in an ACL Anthology listing block, joined with ' and ' as in BibTeX."""
+    head = block.split("</strong>", 1)[-1].split("</p>", 1)[0]
+    names = re.findall(r'<a href=/people/[^>]+>(.*?)</a>', head, re.DOTALL)
+    names = [html.unescape(re.sub(r"<[^>]+>", "", n)).strip() for n in names]
+    return " and ".join(n for n in names if n)
+
+
+def _ndss_authors(text):
+    """NDSS lists 'Name (Affiliation), Name (Affiliation)'. Drop affiliations, join with ' and '."""
+    text = html.unescape(re.sub(r"<[^>]+>", "", text)).strip()
+    if text.endswith("..."):
+        return ""  # truncated listing; the paper page has the full list
+    # remove parenthesised affiliations (may contain commas)
+    depth, out = 0, []
+    for ch in text:
+        if ch == "(":
+            depth += 1
+        elif ch == ")":
+            depth = max(0, depth - 1)
+        elif depth == 0:
+            out.append(ch)
+    names = [n.strip() for n in "".join(out).split(",")]
+    return " and ".join(n for n in names if n)
 
 
 def parse_ndss_html(htmlpath, venue=None, year=None):
@@ -180,19 +209,21 @@ def parse_ndss_html(htmlpath, venue=None, year=None):
     # New (2026+): <h2 class="pt-cv-title"><a href="...">Title</a></h2>
     if "pt-cv-title" in content:
         ptcv_pattern = re.compile(
-            r'<h2 class="pt-cv-title"><a href="([^"]*)"[^>]*>(.*?)</a></h2>',
+            r'<h2 class="pt-cv-title"><a href="([^"]*)"[^>]*>(.*?)</a></h2>'
+            r'(?:\s*<div class="pt-cv-ctf-list">.*?pt-cv-ctf-display_authors.*?<p>(.*?)</p>)?',
             re.DOTALL,
         )
         for m in ptcv_pattern.finditer(content):
             url = m.group(1).strip()
-            ttitle = re.sub(r"<[^>]+>", "", m.group(2)).strip()
+            ttitle = html.unescape(re.sub(r"<[^>]+>", "", m.group(2))).strip()
+            authors = _ndss_authors(m.group(3) or "")
             if not ttitle:
                 continue
             entries[ttitle] = _normalize_entry(
                 {
                     "type": "INPROCEEDINGS",
                     "key": "",
-                    "author": "",
+                    "author": authors,
                     "booktitle": venue,
                     "title": ttitle,
                     "year": year or "",
