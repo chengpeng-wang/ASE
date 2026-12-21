@@ -4,7 +4,7 @@ This file provides guidance to Claude Code when working with this repository.
 
 ## Repository Purpose
 
-A curated literature database of ~1,550 research papers on Agentic Software Engineering (LLMs/AI agents for code), systematically collected from top-tier venues in SE, PL, Security, and NLP. Hosted at [PurCL/ASE](https://github.com/PurCL/ASE).
+A curated literature database of ~1,550 research papers on Agentic Software Engineering (LLMs/AI agents for code), systematically collected from top-tier venues in SE, PL, Security, and NLP. Hosted at [chengpeng-wang/ASE](https://github.com/chengpeng-wang/ASE).
 
 There is no build system. All processing is handled by the **paper-labeler** skill in `.claude/skills/paper-labeler/`.
 

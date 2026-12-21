@@ -1,4 +1,4 @@
-# Agentic Software Engineering (ASE) <a href="https://github.com/PurCL/ASE"><img src="https://img.shields.io/github/stars/PurCL/ASE" width="120" height="26" /></a>
+# Agentic Software Engineering (ASE) <a href="https://github.com/chengpeng-wang/ASE"><img src="https://img.shields.io/github/stars/chengpeng-wang/ASE" width="120" height="26" /></a>
 
 A curated literature database of **1,547** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
 
@@ -334,7 +334,7 @@ Full documentation: `.claude/skills/paper-labeler/USAGE.md`
 
 ### Report missing papers
 
-If a tracked venue's proceedings have been published but are not yet reflected in the database, please [open an issue](https://github.com/PurCL/ASE/issues) with the venue name and a link to the proceedings. You may also suggest specific papers with labels.
+If a tracked venue's proceedings have been published but are not yet reflected in the database, please [open an issue](https://github.com/chengpeng-wang/ASE/issues) with the venue name and a link to the proceedings. You may also suggest specific papers with labels.
 
 ---
 
