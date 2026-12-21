@@ -34747,8 +34747,8 @@
     ]
   },
   "Enhancing Static Analysis for Practical Bug Detection: An LLM-Integrated Approach": {
-    "type": "INPROCEEDINGS",
-    "key": "10.5281/zenodo.10780591",
+    "type": "ARTICLE",
+    "key": "10.1145/3649828",
     "author": "Li, Haonan and Hao, Yu and Zhai, Yizhuo and Qian, Zhiyun",
     "booktitle": "",
     "title": "Enhancing Static Analysis for Practical Bug Detection: An LLM-Integrated Approach",
@@ -34758,7 +34758,7 @@
     "pages": "",
     "abstract": "<p>This repo contains all the code and test cases for the paper “Enhancing Static Analysis for Practical Bug Detection: An LLM-Integrated Approach”. LLift is an automated framework enhancing static analysis in bug detection with LLMs.</p>",
     "keywords": "bug detection, large language model, Static analysis",
-    "url": "https://doi.org/10.5281/zenodo.10780591",
+    "url": "https://doi.org/10.1145/3649828",
     "doi": "10.1145/3649828",
     "ISSN": "",
     "month": "",
