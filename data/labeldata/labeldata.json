@@ -40162,5 +40162,351 @@
       "Dynamic Analysis",
       "PoC and Exploit Generation"
     ]
+  },
+  "Self-Induced Livelock in LLM Agent Harnesses": {
+    "type": "article",
+    "key": "arXiv:2612.29384",
+    "author": "Xin Xu and Yuxiang Liu and Yang Liu and Jiayu Lu",
+    "title": "Self-Induced Livelock in LLM Agent Harnesses",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.29384",
+    "doi": "10.48550/arXiv.2612.29384",
+    "abstract": "",
+    "labels": [
+      "Agent Design",
+      "Memory Management",
+      "Agent Safety and Security",
+      "Agent Defense"
+    ]
+  },
+  "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels": {
+    "type": "article",
+    "key": "arXiv:2612.29125",
+    "author": "Mahadi Hasan and Anamul Hoque Emtiaj and Xiayan Ji and Wenxi Wang",
+    "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.29125",
+    "doi": "10.48550/arXiv.2612.29125",
+    "abstract": "",
+    "labels": [
+      "Code Generation",
+      "Program Synthesis",
+      "Static Analysis",
+      "Program Verification",
+      "Agent Design",
+      "Tool Use"
+    ]
+  },
+  "ContextForge: On-Demand Context Acquisition via Iterative Tool Generation for Multi-Agent Vulnerability Detection": {
+    "type": "article",
+    "key": "arXiv:2612.28403",
+    "author": "Ziliang Wang",
+    "title": "ContextForge: On-Demand Context Acquisition via Iterative Tool Generation for Multi-Agent Vulnerability Detection",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.28403",
+    "doi": "10.48550/arXiv.2612.28403",
+    "abstract": "",
+    "labels": [
+      "Static Analysis",
+      "Bug Detection",
+      "Agent Design",
+      "Tool Use",
+      "Multi-Agent",
+      "Memory Management"
+    ]
+  },
+  "\"Fix This, Please\": The Price of Delegating Tasks to the GitHub Copilot Cloud Agent": {
+    "type": "article",
+    "key": "arXiv:2612.28460",
+    "author": "Yagut Shakizada and Jonan Richards and Gianmario Voria and Hao Li and Youmei Fan and Mohammed Sayagh and Mairieli Wessel and Yutaro Kashiwa",
+    "title": "\"Fix This, Please\": The Price of Delegating Tasks to the GitHub Copilot Cloud Agent",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.28460",
+    "doi": "10.48550/arXiv.2612.28460",
+    "abstract": "",
+    "labels": [
+      "Evaluation",
+      "Empirical Study"
+    ]
+  },
+  "History-Aware and Scope-Constrained Skill Evolution for Coding Agents": {
+    "type": "article",
+    "key": "arXiv:2612.28888",
+    "author": "Xuyang Zheng and Zhonghao Jiang and Zhongxin Liu and Tao Jiang and Jianfeng Chen and Shuiguang Deng",
+    "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.28888",
+    "doi": "10.48550/arXiv.2612.28888",
+    "abstract": "",
+    "labels": [
+      "Agent Design",
+      "Memory Management"
+    ]
+  },
+  "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents": {
+    "type": "article",
+    "key": "arXiv:2612.28863",
+    "author": "Hengjie Zhu and Yongxin Wang and Dayan Wu and Jingxuan Yu and Sijia Yao and Siyuan Liu and Peng Fu and Zheng Lin and Weiping Wang and Ruqian Shi and Sicheng Zhou and Zhiyong Cao",
+    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.28863",
+    "doi": "10.48550/arXiv.2612.28863",
+    "abstract": "",
+    "labels": [
+      "Evaluation",
+      "Benchmark"
+    ]
+  },
+  "Generative Verification of Evolving Code States for Early Feedback and RL Rewards": {
+    "type": "article",
+    "key": "arXiv:2612.29253",
+    "author": "Zihan Ma and Taolin Zhang and Jiahao Wang and Shudong Liu and Jiashuai Liu and Yifei Li and Zhuoyi Lin and Minnan Luo",
+    "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.29253",
+    "doi": "10.48550/arXiv.2612.29253",
+    "abstract": "",
+    "labels": [
+      "Code Model",
+      "Model Training",
+      "Code Generation",
+      "Program Synthesis"
+    ]
+  },
+  "SysWeaver: Mining User-space Utilities for Kernel Fuzzing": {
+    "type": "article",
+    "key": "arXiv:2612.27584",
+    "author": "Xinqian Sun and Zijun Hu and Ziyi Guo and Meng Xu and Xinyu Xing",
+    "title": "SysWeaver: Mining User-space Utilities for Kernel Fuzzing",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.27584",
+    "doi": "10.48550/arXiv.2612.27584",
+    "abstract": "",
+    "labels": [
+      "Dynamic Analysis",
+      "Fuzzing"
+    ]
+  },
+  "Energy-Efficient LLM-Based Decompilation via a Two-Stage Pipeline on Constrained Hardware": {
+    "type": "article",
+    "key": "arXiv:2612.27649",
+    "author": "Rodolphe Picot and Ahmad Shahnejat Bushehri and Felipe Gohring de Magalhães and Maroua Ben Atti and Alejandro Quintero and Gabriela Nicolescu",
+    "title": "Energy-Efficient LLM-Based Decompilation via a Two-Stage Pipeline on Constrained Hardware",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.27649",
+    "doi": "10.48550/arXiv.2612.27649",
+    "abstract": "",
+    "labels": [
+      "Code Generation",
+      "Decompilation"
+    ]
+  },
+  "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks": {
+    "type": "article",
+    "key": "arXiv:2612.27877",
+    "author": "Kensei Ma and Chansu Han and Takeshi Takahashi",
+    "title": "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.27877",
+    "doi": "10.48550/arXiv.2612.27877",
+    "abstract": "",
+    "labels": [
+      "Agent Safety and Security",
+      "Agent Defense",
+      "Evaluation",
+      "Benchmark"
+    ]
+  },
+  "LLM-Based Automated Penetration Testing": {
+    "type": "article",
+    "key": "arXiv:2612.28153",
+    "author": "Jiaren Peng and Yan Wang and Zeqing Li and Hanlin Sun and Xuan Tian and Chang You and Shuqiao Zhang and Lijun He and Yuqiang Sun and Renyang Liu and Haoran Ou and Ruozhao Yang and Junyi Liu and Zihan Zhou and Changkun Wang and Jiancheng Zhang and Kunshu Song and Yutong Jiao and Jianguo Zhao and Chao Zhang and Fan Shi and Hongda Sun and Rui Yan and Cheng Huang",
+    "title": "LLM-Based Automated Penetration Testing",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.28153",
+    "doi": "10.48550/arXiv.2612.28153",
+    "abstract": "",
+    "labels": [
+      "Dynamic Analysis",
+      "PoC and Exploit Generation",
+      "Evaluation",
+      "Survey",
+      "Benchmark"
+    ]
+  },
+  "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents": {
+    "type": "article",
+    "key": "arXiv:2612.30583",
+    "author": "Sicong Li and Zhaoyang Zhu and Zihan Liao and Luyao Ma and Zhihua Zhang and Lei Liu and Yue Shen and Jian Wang and Jinjie Gu",
+    "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.30583",
+    "doi": "10.48550/arXiv.2612.30583",
+    "abstract": "",
+    "labels": [
+      "Evaluation",
+      "Benchmark",
+      "Code Generation",
+      "Program Repair"
+    ]
+  },
+  "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability": {
+    "type": "article",
+    "key": "arXiv:2612.27948",
+    "author": "Jianhe Li",
+    "title": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.27948",
+    "doi": "10.48550/arXiv.2612.27948",
+    "abstract": "",
+    "labels": [
+      "Evaluation",
+      "Empirical Study",
+      "Agent Design"
+    ]
+  },
+  "acumen: optimizing package-specific agentic skills": {
+    "type": "article",
+    "key": "arXiv:2612.27552",
+    "author": "Pau Badia-i-Mompel and Severin Dicks and Tim Treis and Fabian J. Theis and Anshul Kundaje",
+    "title": "acumen: optimizing package-specific agentic skills",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.27552",
+    "doi": "10.48550/arXiv.2612.27552",
+    "abstract": "",
+    "labels": [
+      "Agent Design",
+      "Memory Management",
+      "Code Generation",
+      "Program Synthesis"
+    ]
+  },
+  "Agentic Data Integration: Towards Understanding Agent-generated Code": {
+    "type": "article",
+    "key": "arXiv:2612.28639",
+    "author": "Ralph Peeters and Aaron Steiner and Christian Bizer",
+    "title": "Agentic Data Integration: Towards Understanding Agent-generated Code",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.28639",
+    "doi": "10.48550/arXiv.2612.28639",
+    "abstract": "",
+    "labels": [
+      "Evaluation",
+      "Empirical Study"
+    ]
+  },
+  "Prospector: Synthesizing Log Alerting Rules with LLMs": {
+    "type": "article",
+    "key": "arXiv:2612.27255",
+    "author": "Yajie Zhou and Isha Chaudhary and Francis Y. Yan and Zaoxing Liu and Behnaz Arzani and Siva Kesava Reddy Kakarla and Ryan Beckett",
+    "title": "Prospector: Synthesizing Log Alerting Rules with LLMs",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.27255",
+    "doi": "10.48550/arXiv.2612.27255",
+    "abstract": "",
+    "labels": [
+      "Other SE Tasks",
+      "Log Analysis",
+      "Code Generation",
+      "Program Synthesis"
+    ]
+  },
+  "User-Intent Alignment in Text-to-SQL: Comparing Business-Intent and SQL-Realisation Clarification": {
+    "type": "article",
+    "key": "arXiv:2612.27249",
+    "author": "Heeyong Eun",
+    "title": "User-Intent Alignment in Text-to-SQL: Comparing Business-Intent and SQL-Realisation Clarification",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.27249",
+    "doi": "10.48550/arXiv.2612.27249",
+    "abstract": "",
+    "labels": [
+      "Code Generation",
+      "Program Synthesis",
+      "Evaluation",
+      "Empirical Study"
+    ]
+  },
+  "The BESSER method: a Low-Code Workflow for Reliable Agentic Development": {
+    "type": "article",
+    "key": "arXiv:2612.29338",
+    "author": "Iván Alfonso and Jordi Cabot and Renaud Pawlak and Armen Sulejmani",
+    "title": "The BESSER method: a Low-Code Workflow for Reliable Agentic Development",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.29338",
+    "doi": "10.48550/arXiv.2612.29338",
+    "abstract": "",
+    "labels": [
+      "Code Generation",
+      "Program Synthesis"
+    ]
+  },
+  "From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX": {
+    "type": "article",
+    "key": "arXiv:2612.27705",
+    "author": "Yirui He and Xiaoxu Liu and Ruitao Yin and Xian Shu and Hongquan Lai and Haoyun Xu",
+    "title": "From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.27705",
+    "doi": "10.48550/arXiv.2612.27705",
+    "abstract": "",
+    "labels": [
+      "Agent Design",
+      "Multi-Agent",
+      "Tool Use"
+    ]
+  },
+  "How Far Does the First Post Go? LLM and Human Diagnosis of Performance Problems Reported by FPGA HLS Developers": {
+    "type": "article",
+    "key": "arXiv:2612.27861",
+    "author": "Yichen Li and Zhenyu Qi and Jiajie Wang and Haotang Li and Xudong Yu and Zhihao Deng and Yutong Zhao and Sen He",
+    "title": "How Far Does the First Post Go? LLM and Human Diagnosis of Performance Problems Reported by FPGA HLS Developers",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.27861",
+    "doi": "10.48550/arXiv.2612.27861",
+    "abstract": "",
+    "labels": [
+      "Dynamic Analysis",
+      "Debugging",
+      "Evaluation",
+      "Empirical Study"
+    ]
+  },
+  "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization": {
+    "type": "article",
+    "key": "arXiv:2612.27619",
+    "author": "Tianyang Huang and Michael A.P. Warner and John T. Hwang",
+    "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
+    "year": "2026",
+    "venue": "arXiv2026",
+    "url": "https://arxiv.org/abs/2612.27619",
+    "doi": "10.48550/arXiv.2612.27619",
+    "abstract": "",
+    "labels": [
+      "Evaluation",
+      "Benchmark",
+      "Code Generation",
+      "Program Synthesis"
+    ]
   }
 }
