@@ -1590,7 +1590,7 @@
     "pages": "",
     "abstract": "Since the rise of neural natural-language-to-code models (NL→Code) that can generate long expressions and statements rather than a single next-token, one of the major problems has been reliably evaluating their generated output. In this paper, we propose CodeBERTScore: an evaluation metric for code generation, which builds on BERTScore (Zhang et al., 2020). Instead of encoding only the generated tokens as in BERTScore, CodeBERTScore also encodes the natural language input preceding the generated code, thus modeling the consistency between the generated code and its given natural language context as well. We perform an extensive evaluation of CodeBERTScore across four programming languages. We find that CodeBERTScore achieves a higher correlation with human preference and with functional correctness than all existing metrics. That is, generated code that receives a higher score by CodeBERTScore is more likely to be preferred by humans, as well as to function correctly when executed. We release five language-specific pretrained models to use with our publicly available code. Our language-specific models have been downloaded more than **1,000,000** times from the Huggingface Hub. Our code and data are available at https://github.com/neulab/code-bert-score",
     "keywords": "",
-    "url": "https://aclanthology.org/2023.emnlp-main.859/",
+    "url": "https://arxiv.org/abs/2002.08155",
     "doi": "",
     "ISSN": "",
     "month": "",
@@ -17341,7 +17341,8 @@
       "Vulnerability Detection",
       "Program Domain",
       "OS Kernel"
-    ]
+    ],
+    "journal": "arXiv:2504.11711 "
   },
   "TensorGuard: Gradient-Based Model Fingerprinting for LLM Similarity Detection and Family Classification": {
     "type": "INPROCEEDINGS",
@@ -18362,7 +18363,8 @@
       "Equivalence Checking",
       "Code Generation",
       "Code Translation"
-    ]
+    ],
+    "journal": "arXiv preprint arXiv:2404.18852"
   },
   "Aligning LLMs to Fully Utilize the Cross-file Context in Repository-level Code Completion": {
     "type": "INPROCEEDINGS",
@@ -24687,7 +24689,10 @@
       "Issue Resolution",
       "Evaluation",
       "Empirical Study"
-    ]
+    ],
+    "isbn": "9798400706363",
+    "publisher": "Association for Computing Machinery",
+    "address": "New York, NY, USA"
   },
   "Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation": {
     "type": "ARTICLE",
@@ -25744,7 +25749,8 @@
       "Specification Inference",
       "Code Generation",
       "Code Translation"
-    ]
+    ],
+    "journal": "arXiv preprint arXiv:2404.01096"
   },
   "Towards Better Answers: Automated Stack Overflow Post Updating": {
     "type": "INPROCEEDINGS",
@@ -26543,7 +26549,8 @@
     "labels": [
       "Static Analysis",
       "Bug Detection"
-    ]
+    ],
+    "journal": "arXiv preprint arXiv:2311.04448v2"
   },
   "The Seeds of the Future Sprout from History: Fuzzing for Unveiling Vulnerabilities in Prospective Deep-Learning Libraries": {
     "type": "INPROCEEDINGS",
@@ -29300,7 +29307,8 @@
       "Program Synthesis",
       "Agent Design",
       "Constrained Decoding"
-    ]
+    ],
+    "journal": "ICLR 2025 workshop"
   },
   "Reductive Analysis with Compiler-Guided Large Language Models for Input-Centric Code Optimizations": {
     "type": "ARTICLE",
@@ -30842,27 +30850,6 @@
     ],
     "url": "https://arxiv.org/abs/2505.19828"
   },
-  "The Hitchhiker's Guide to Program Analysis, Part II: Deep Thoughts by LLMs": {
-    "type": "article",
-    "key": "Haonan_arXiv_2025",
-    "title": "The Hitchhiker's Guide to Program Analysis, Part II: Deep Thoughts by LLMs",
-    "author": "Haonan Li, Hang Zhang, Kexin Pei, Zhiyun Qian",
-    "journal": "arXiv:2504.11711 ",
-    "year": "2025",
-    "volume": "",
-    "number": "",
-    "venue": "arXiv2025",
-    "abstract": "Static analysis is a cornerstone for software vulnerability detection, yet it often struggles with the classic precision-scalability trade-off. In practice, such tools often produce high false positive rates, particularly in large codebases like the Linux kernel. This imprecision can arise from simplified vulnerability modeling and over-approximation of path and data constraints. While large language models (LLMs) show promise in code understanding, their naive application to program analysis yields unreliable results due to inherent reasoning limitations. We introduce BugLens, a post-refinement framework that significantly improves static analysis precision. BugLens guides an LLM to follow traditional analysis steps by assessing buggy code patterns for security impact and validating the constraints associated with static warnings. Evaluated on real-world Linux kernel bugs, BugLens raises precision from 0.10 (raw) and 0.50 (semi-automated refinement) to 0.72, substantially reducing false positives and revealing four previously unreported vulnerabilities. Our results suggest that a structured LLM-based workflow can meaningfully enhance the effectiveness of static analysis tools.",
-    "labels": [
-      "Static Analysis",
-      "Alarm Triage",
-      "Security Analysis",
-      "Vulnerability Detection",
-      "Program Domain",
-      "OS Kernel"
-    ],
-    "url": "https://arxiv.org/abs/2504.11711"
-  },
   "LAMD: Context-driven Android Malware Detection and Classification with LLMs": {
     "type": "article",
     "key": "qian2025arXiv",
@@ -30951,7 +30938,7 @@
     "volume": "",
     "number": "",
     "venue": "arXiv2024",
-    "abstract": "Language models for code (CodeLMs) have emerged as powerful tools for code-related tasks, outperforming traditional methods and standard machine learning approaches. However, these models are susceptible to security vulnerabilities, drawing increasing research attention from domains such as software engineering, artificial intelligence, and cybersecurity. Despite the growing body of research focused on the security of CodeLMs, a comprehensive survey in this area remains absent. To address this gap, we systematically review 67 relevant papers, organizing them based on attack and defense strategies. Furthermore, we provide an overview of commonly used language models, datasets, and evaluation metrics, and highlight open-source tools and promising directions for future research in securing CodeLMs.",
+    "abstract": "Existing benchmarks for evaluating the security risks and capabilities (e.g., vulnerability detection) of code-generating large language models (LLMs) face several key limitations: (1) limited coverage of risk and capabilities; (2) reliance on static evaluation metrics such as LLM judgments or rule-based detection, which lack the precision of dynamic analysis; and (3) a trade-off between data quality and benchmark scale. To address these challenges, we introduce a general and scalable benchmark construction framework that begins with manually validated, high-quality seed examples and expands them via targeted mutations. Our approach provides a comprehensive suite of artifacts so the benchmark can support comprehensive risk assessment and security capability evaluation using dynamic metrics. By combining expert insights with automated generation, we strike a balance between manual effort, data quality, and benchmark scale. Applying this framework to Python, C/C++, and Java, we build SeCodePLT, a dataset of more than 5.9k samples spanning 44 CWE-based risk categories and three security capabilities. Compared with state-of-the-art benchmarks, SeCodePLT offers broader coverage, higher data fidelity, and substantially greater scale. We use SeCodePLT to evaluate leading code LLMs and agents, revealing their strengths and weaknesses in both generating secure code and identifying or fixing vulnerabilities.",
     "labels": [
       "Model Security",
       "Secure Code Generation",
@@ -31109,7 +31096,7 @@
       "Model Security",
       "Secure Code Generation"
     ],
-    "url": "https://arxiv.org/pdf/2405.00218"
+    "url": "https://arxiv.org/abs/2402.09497"
   },
   "PROSEC: Fortifying Code LLMs with Proactive Security Alignment": {
     "type": "article",
@@ -31118,7 +31105,7 @@
     "author": "Xiangzhe Xu, Zian Su, Jinyao Guo, Kaiyuan Zhang, Zhenting Wang, Xiangyu Zhang",
     "journal": "arXiv preprint arXiv:2411.12882",
     "year": "2025",
-    "abstract": "Modern language models (LMs) have gained widespread acceptance in everyday and professional contexts, particularly in programming. An essential procedure enabling this adoption is instruction tuning, which substantially enhances LMs' practical utility by training them to follow user instructions and human preferences. However, existing instruction tuning schemes overlook a crucial aspect: the security of generated code. As a result, even the state-of-the-art instruction-tuned LMs frequently produce unsafe code, posing significant security risks. In this work, we introduce SafeCoder to address this gap. SafeCoder performs security-centric fine-tuning using a diverse and high-quality dataset that we collected using an automated pipeline. We integrate the security fine-tuning with standard instruction tuning, to facilitate a joint optimization of both security and utility. Despite its simplicity, we show that SafeCoder is effective across a variety of popular LMs and datasets. It is able to drastically improve security (by about 30%), while preserving utility.",
+    "abstract": "While recent code-specific large language models (LLMs) have greatly enhanced their code generation capabilities, the safety of these models remains under-explored, posing potential risks as insecure code generated by these models may introduce vulnerabilities into real-world systems. Existing methods collect security-focused datasets from real-world vulnerabilities for instruction tuning in order to mitigate such issues. However, they are largely constrained by the data sparsity of vulnerable code, and have limited applicability in the multi-stage post-training workflows of modern LLMs. In this paper, we propose ProSec, a novel proactive security alignment approach designed to align code LLMs with secure coding practices. ProSec systematically exposes the vulnerabilities in a code LLM by synthesizing vulnerability-inducing coding scenarios from Common Weakness Enumerations (CWEs) and generates fixes to vulnerable code snippets, allowing the model to learn secure practices through preference learning objectives. The scenarios synthesized by ProSec trigger 25x more vulnerable code than a normal instruction-tuning dataset, resulting in a security-focused alignment dataset 7x larger than the previous work. Experiments show that models trained with ProSec are 25.2% to 35.4% more secure compared to previous work without degrading models' utility.",
     "venue": "ICML2025",
     "labels": [
       "Code Model",
@@ -31180,7 +31167,7 @@
       "Code Model",
       "Pre-training"
     ],
-    "url": "https://arxiv.org/pdf/2302.05319"
+    "url": "https://arxiv.org/abs/2009.08366"
   },
   "Codebert: A pre-trained model for programming and natural languages": {
     "type": "article",
@@ -31351,7 +31338,7 @@
   },
   "KNighter: Transforming Static Analysis with LLM-Synthesized Checkers": {
     "type": "article",
-    "key": "knighter_2025",
+    "key": "arXiv:2503.09002",
     "title": "KNighter: Transforming Static Analysis with LLM-Synthesized Checkers",
     "author": "Chenyuan Yang, Zijie Zhao, Zichen Xie, Haoyu Li, Lingming Zhang",
     "journal": "arXiv preprint arXiv:2503.09002v1",
@@ -31367,28 +31354,9 @@
     ],
     "url": "https://arxiv.org/pdf/2503.09002"
   },
-  "Type-Aware Constraining for Code LLMs": {
-    "type": "article",
-    "key": "knighter_2025",
-    "title": "Type-Aware Constraining for Code LLMs",
-    "author": "Niels Mündler, Jingxuan He, Hao Wang, Koushik Sen, Dawn Song, Martin Vechev",
-    "journal": "ICLR 2025 workshop",
-    "year": "2025",
-    "venue": "ICLR2025",
-    "abstract": "Large Language Models (LLMs) have achieved notable success in code generation. However, they still frequently produce invalid code, as they do not precisely model formal aspects of programming languages. Constrained decoding is a promising approach to alleviate this issue and has been successfully applied to domain-specific languages and syntactic features, but is not able to enforce more semantic features, such as well-typedness. To address this issue, we introduce type-aware constrained decoding. We develop a novel prefix automata formalism and introduce a sound approach to guarantee existence of a type-safe completion of a partial program based on type inference and a search over inhabitable types. We implement type-aware constraining first for a foundational simply-typed language, then extend it to TypeScript. In our evaluation across state-of-the-art open-weight LLMs of up to 34B parameters and various model families, type-aware constraining reduces compilation errors by on average 70.9% and increases functional correctness by 16.2% in code synthesis, translation, and repair tasks.",
-    "labels": [
-      "Static Analysis",
-      "Type Inference",
-      "Code Generation",
-      "Program Synthesis",
-      "Agent Design",
-      "Constrained Decoding"
-    ],
-    "url": "https://openreview.net/forum?id=DNAapYMXkc"
-  },
   "Evaluating the Effectiveness of Small Language Models in Detecting Refactoring Bugs": {
     "type": "article",
-    "key": "Rohit2025arXiv",
+    "key": "arXiv:2502.18454",
     "title": "Evaluating the Effectiveness of Small Language Models in Detecting Refactoring Bugs",
     "author": "Rohit Gheyi, Marcio Ribeiro, Jonhnanthan Oliveira",
     "journal": "arXiv preprint arXiv:2502.18454",
@@ -31407,9 +31375,9 @@
   },
   "Combining Large Language Models with Static Analyzers for Code Review Generation": {
     "type": "article",
-    "key": "Rohit2025arXiv",
+    "key": "arXiv:2502.06633",
     "title": "Evaluating the Effectiveness of Small Language Models in Detecting Refactoring Bugs",
-    "author": "Rohit Gheyi, Marcio Ribeiro, Jonhnanthan Oliveira",
+    "author": "Imen Jaoua and Oussama Ben Sghaier and Houari Sahraoui",
     "journal": "arXiv preprint arXiv:2502.06633",
     "year": "2025",
     "venue": "arXiv2025",
@@ -31735,23 +31703,6 @@
       "Data Synthesis"
     ],
     "url": "https://arxiv.org/pdf/2302.07867"
-  },
-  "Enabling Memory Safety of C Programs using LLMs": {
-    "type": "article",
-    "key": "mohammed2024enabling",
-    "title": "Enabling Memory Safety of C Programs using LLMs",
-    "author": "Mohammed, Nausheen and Lal, Akash and Rastogi, Aseem and Roy, Subhajit and Sharma, Rahul",
-    "journal": "arXiv preprint arXiv:2404.01096",
-    "year": "2024",
-    "venue": "arXiv2024",
-    "abstract": "Memory safety violations in low-level code, written in languages like C, continues to remain one of the major sources of software vulnerabilities. One method of removing such violations by construction is to port C code to a safe C dialect. Such dialects rely on programmer-supplied annotations to guarantee safety with minimal runtime overhead. This porting, however, is a manual process that imposes significant burden on the programmer and, hence, there has been limited adoption of this technique. The task of porting not only requires inferring annotations, but may also need refactoring/rewriting of the code to make it amenable to such annotations. In this paper, we use Large Language Models (LLMs) towards addressing both these concerns. We show how to harness LLM capabilities to do complex code reasoning as well as rewriting of large codebases. We also present a novel framework for whole-program transformations that leverages lightweight static analysis to break the transformation into smaller steps that can be carried out effectively by an LLM. We implement our ideas in a tool called MSA that targets the CheckedC dialect. We evaluate MSA on several micro-benchmarks, as well as real-world code ranging up to 20K lines of code. We showcase superior performance compared to a vanilla LLM baseline, as well as demonstrate improvement over a state-of-the-art symbolic (non-LLM) technique.",
-    "labels": [
-      "Formal Verification",
-      "Specification Inference",
-      "Code Generation",
-      "Code Translation"
-    ],
-    "url": "https://arxiv.org/pdf/2404.01096.pdf"
   },
   "Refactoring programs using large language models with few-shot examples": {
     "type": "inproceedings",
@@ -32220,21 +32171,6 @@
       "Static Analysis"
     ]
   },
-  "LLM-based Resource-Oriented Intention Inference for Static Resource Detection": {
-    "type": "article",
-    "key": "wang2023boosting",
-    "title": "LLM-based Resource-Oriented Intention Inference for Static Resource Detection",
-    "author": "Wang, Chong and Liu, Jianan and Peng, Xin and Liu, Yang and Lou, Yiling",
-    "journal": "arXiv preprint arXiv:2311.04448v2",
-    "year": "2025",
-    "venue": "ICSE2025",
-    "abstract": "Resource leaks, caused by resources not being released after acquisition, often lead to performance issues and system crashes. Existing static detection techniques rely on mechanical matching of predefined resource acquisition/release APIs and null-checking conditions to find unreleased resources, suffering from both (1) false negatives caused by the incompleteness of predefined resource acquisition/release APIs and (2) false positives caused by the unsoundness of resource reachability validation analysis. To overcome these challenges, we propose InferROI, a novel approach that leverages the exceptional code comprehension capability of large language models (LLMs) to directly infer resource-oriented intentions (acquisition, release, and reachability validation) in code. InferROI first prompts the LLM to infer involved intentions for a given code snippet, and then incorporates a two-stage static analysis approach to check control-flow paths for resource leak detection based on the inferred intentions.We evaluate the effectiveness of InferROI in both resource-oriented intention inference and resource leak detection. Experimental results demonstrate that InferROI achieves a precision of 74.6% and a recall of 81.8% when inferring resource-oriented intentions for 172 code snippets from the DroidLeaks dataset. Additionally, InferROI covers a significant portion (i.e., 67.9% ) of concerned Android resources listed in the dataset. When applied to 86 bugs from the DroidLeaks dataset, InferROI exhibits both a high bug detection rate (53.5%) and a low false alarm rate (8.1%) compared to eight baseline detectors. Moreover, we apply InferROI to resource leak detection in 100 methods from real-world open-source projects, where InferROI identifies 12 unknown resource leak bugs, with 7 of them being confirmed by developers. Overall, this work demonstrates the promising potential of LLMs in resource leak detection.",
-    "labels": [
-      "Static Analysis",
-      "Bug Detection"
-    ],
-    "url": "https://arxiv.org/abs/2311.04448"
-  },
   "Interleaving Static Analysis and LLM Prompting": {
     "type": "inproceedings",
     "key": "chapman2024interleaving",
@@ -32412,7 +32348,7 @@
   },
   "LLM-Driven Multi-step Translation from C to Rust using Static Analysis": {
     "type": "article",
-    "key": "absint-ai",
+    "key": "arXiv:2503.12511",
     "title": "LLM-Driven Multi-step Translation from C to Rust using Static Analysis",
     "author": "Tianyang Zhou, Haowen Lin, Somesh Jha, Mihai Christodorescu, Kirill Levchenko, Varun Chandrasekaran",
     "journal": "ICLR",
@@ -32574,7 +32510,7 @@
   },
   "CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities": {
     "type": "article",
-    "key": "arXiv:2412.04590",
+    "key": "arXiv:2503.17332",
     "title": "CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities",
     "author": "Yuxuan Zhu, Antony Kellermann, Dylan Bowman, Philip Li, Akul Gupta, Adarsh Danda, Richard Fang, Conner Jensen, Eric Ihli, Jason Benn, Jet Geronimo, Avi Dhir, Sudhit Rao, Kaicheng Yu, Twm Stone, Daniel Kang",
     "journal": "arXiv preprint arXiv:2503.17332",
@@ -32603,7 +32539,8 @@
       "Formal Verification",
       "Specification Inference"
     ],
-    "url": "https://www.microsoft.com/en-us/research/publication/finding-inductive-loop-invariants-using-large-language-models/"
+    "url": "https://www.microsoft.com/en-us/research/publication/finding-inductive-loop-invariants-using-large-language-models/",
+    "journal": "arXiv preprint arXiv:2311.07948"
   },
   "DiffSpec: Differential Testing with LLMs using Natural Language Specifications and Code Artifacts": {
     "type": "article",
@@ -32747,21 +32684,6 @@
       "Empirical Study"
     ],
     "url": "https://openreview.net/pdf?id=mXv2aVqUGG"
-  },
-  "Finding inductive loop invariants using large language models": {
-    "type": "article",
-    "key": "kamath2023finding",
-    "title": "Finding inductive loop invariants using large language models",
-    "author": "Kamath, Adharsh and Senthilnathan, Aditya and Chakraborty, Saikat and Deligiannis, Pantazis and Lahiri, Shuvendu K and Lal, Akash and Rastogi, Aseem and Roy, Subhajit and Sharma, Rahul",
-    "journal": "arXiv preprint arXiv:2311.07948",
-    "year": "2023",
-    "venue": "arXiv2023",
-    "abstract": "    Loop invariants are fundamental to reasoning about programs with loops. They establish properties about a given loop's behavior. When they additionally are inductive, they become useful for the task of formal verification that seeks to establish strong mathematical guarantees about program's runtime behavior. The inductiveness ensures that the invariants can be checked locally without consulting the entire program, thus are indispensable artifacts in a formal proof of correctness. Finding inductive loop invariants is an undecidable problem, and despite a long history of research towards practical solutions, it remains far from a solved problem. This paper investigates the capabilities of the Large Language Models (LLMs) in offering a new solution towards this old, yet important problem. To that end, we first curate a dataset of verification problems on programs with loops. Next, we design a prompt for exploiting LLMs, obtaining inductive loop invariants, that are checked for correctness using sound symbolic tools. Finally, we explore the effectiveness of using an efficient combination of a symbolic tool and an LLM on our dataset and compare it against a purely symbolic baseline. Our results demonstrate that LLMs can help improve the state-of-the-art in automated program verification.",
-    "labels": [
-      "Formal Verification",
-      "Specification Inference"
-    ],
-    "url": "https://arxiv.org/abs/2311.07948"
   },
   "SpecEval: Evaluating Code Comprehension in Large Language Models via Program Specifications": {
     "type": "article",
@@ -33085,23 +33007,6 @@
     ],
     "url": "https://openreview.net/forum?id=dw9VUsSHGB"
   },
-  "Agentic Program Verification": {
-    "type": "article",
-    "key": "llmpv",
-    "title": "Agentic Program Verification",
-    "author": "Haoxin Tu, Huan Zhao, Yahui Song, Mehtab Zafar, Ruijie Meng, Abhik Roychoudhury",
-    "journal": "arXiv preprint arXiv:2511.17330",
-    "year": "2025",
-    "venue": "arXiv2025",
-    "abstract": "Automatically generated code is gaining traction recently, owing to the prevalence of Large Language Models (LLMs). Further, the AlphaProof initiative has demonstrated the possibility of using AI for general mathematical reasoning. Reasoning about computer programs (software) can be accomplished via general mathematical reasoning; however, it tends to be more structured and richer in contexts. This forms an attractive proposition, since then AI agents can be used to reason about voluminous code that gets generated by AI. In this work, we present a first LLM agent, AutoRocq, for conducting program verification. Unlike past works, which rely on extensive training of LLMs on proof examples, our agent learns on-the-fly and improvesthe proof via an iterative refinement loop. The iterative improvement of the proof is achieved by the proof agent communicating with the Rocq (formerly Coq) theorem prover to get additional context and feedback. The final result of the iteration is a proof derivation checked by the Rocq theorem prover. In this way, our proof construction involves autonomous collaboration between the proof agent and the theorem prover. This autonomy facilitates the search for proofs and decision-making in deciding on the structure of the proof tree. Experimental evaluation on SV-COMP benchmarks and on Linux kernel modules shows promising efficacy in achieving automated program verification. As automation in code generation becomes more widespread, we posit that our proof agent can be potentially integrated with AI coding agents to achieve a generate and validate loop, thus moving closer to the vision of trusted automatic programming.",
-    "labels": [
-      "Formal Verification",
-      "Proof Generation",
-      "Agent Design",
-      "Tool Use"
-    ],
-    "url": "https://arxiv.org/pdf/2511.17330"
-  },
   "Chain of code: Reasoning with a language model-augmented code emulator": {
     "type": "article",
     "key": "li2023chain",
@@ -33288,7 +33193,7 @@
     "journal": "arXiv preprint arXiv:2309.02427",
     "year": "2023",
     "venue": "arXiv2023",
-    "abstract": "The prominent large language models (LLMs) of today differ from past language models not only in size, but also in the fact that they are trained on a combination of natural language and formal language (code). As a medium between humans and computers, code translates high-level goals into executable steps, featuring standard syntax, logical consistency, abstraction, and modularity. In this survey, we present an overview of the various benefits of integrating code into LLMs' training data. Specifically, beyond enhancing LLMs in code generation, we observe that these unique properties of code help (i) unlock the reasoning ability of LLMs, enabling their applications to a range of more complex natural language tasks; (ii) steer LLMs to produce structured and precise intermediate steps, which can then be connected to external execution ends through function calls; and (iii) take advantage of code compilation and execution environment, which also provides diverse feedback for model improvement. In addition, we trace how these profound capabilities of LLMs, brought by code, have led to their emergence as intelligent agents (IAs) in situations where the ability to understand instructions, decompose goals, plan and execute actions, and refine from feedback are crucial to their success on downstream tasks. Finally, we present several key challenges and future directions of empowering LLMs with code.",
+    "abstract": "Recent efforts have augmented large language models (LLMs) with external resources (e.g., the Internet) or internal control flows (e.g., prompt chaining) for tasks requiring grounding or reasoning, leading to a new class of language agents. While these agents have achieved substantial empirical success, we lack a systematic framework to organize existing agents and plan future developments. In this paper, we draw on the rich history of cognitive science and symbolic artificial intelligence to propose Cognitive Architectures for Language Agents (CoALA). CoALA describes a language agent with modular memory components, a structured action space to interact with internal memory and external environments, and a generalized decision-making process to choose actions. We use CoALA to retrospectively survey and organize a large body of recent work, and prospectively identify actionable directions towards more capable agents. Taken together, CoALA contextualizes today's language agents within the broader history of AI and outlines a path towards language-based general intelligence.",
     "labels": [
       "Agent Design",
       "Planning",
@@ -33460,23 +33365,6 @@
     "location": "Seattle, WA, USA",
     "series": "ISSTA 2023",
     "venue": "ISSTA2023"
-  },
-  "VERT: Verified Equivalent Rust Transpilation with Large Language Models as Few-Shot Learners": {
-    "type": "article",
-    "key": "vert",
-    "title": "VERT: Verified Equivalent Rust Transpilation with Large Language Models as Few-Shot Learners",
-    "author": "Aidan Z.H. Yang, Yoshiki Takashima, Brandon Paulsen, Josiah Dodds, and Daniel Kroening",
-    "journal": "arXiv preprint arXiv:2404.18852",
-    "year": "2024",
-    "abstract": "Rust is a programming language that combines memory safety and low-level control, providing C-like performance while guaranteeing the absence of undefined behaviors by default. Rust's growing popularity has prompted research on safe and correct transpiling of existing code-bases to Rust. Existing work falls into two categories: rule-based and large language model (LLM)-based. While rule-based approaches can theoretically produce correct transpilations that maintain input-output equivalence to the original, they often yield unreadable Rust code that uses unsafe subsets of the Rust language. On the other hand, while LLM-based approaches typically produce more readable, maintainable, and safe code, they do not provide any guarantees about correctness. In this work, we present VERT, a tool that can produce readable Rust transpilations with formal guarantees of correctness. VERT's only requirement is that there is Web Assembly compiler for the source language, which is true for most major languages. VERT first uses the Web Assembly compiler to obtain an oracle Rust program. In parallel, VERT uses an LLM to generate a readable candidate Rust program. This candidate is verified against the oracle, and if verification fails, we regenerate a new candidate transpilation until verification succeeds. We evaluate VERT by transpiling a suite of 1,394 programs taken from competitive programming style benchmarks. Combining Anthropic's Claude-2 and VERT increases Rust transpilations passing property-based testing from 31% to 54% and bounded model-checking from 1% to 42% compared to using Claude alone. In addition, we evaluate VERT's ability to generate non-trivial safe Rust on programs taken from real-world C projects that make significant use of pointers. Our results provide insights into the limitations of LLMs to write safe Rust.",
-    "venue": "arXiv2024",
-    "labels": [
-      "Formal Verification",
-      "Equivalence Checking",
-      "Code Generation",
-      "Code Translation"
-    ],
-    "url": "https://arxiv.org/abs/2404.18852"
   },
   "Context-aware Code Segmentation for C-to-Rust Translation using Large Language Models": {
     "type": "article",
@@ -33730,27 +33618,6 @@
     "venue": "arXiv2025",
     "year": "2025",
     "type": "ARTICLE"
-  },
-  "Agentless: Demystifying LLM-based Software Engineering Agents": {
-    "type": "inproceedings",
-    "key": "10.1145/3658644.3690338",
-    "venue": "FSE2025",
-    "author": "Chunqiu Steven Xia, Yinlin Deng, Soren Dunn, Lingming Zhang",
-    "title": "Agentless: Demystifying LLM-based Software Engineering Agents",
-    "year": "2025",
-    "isbn": "9798400706363",
-    "publisher": "Association for Computing Machinery",
-    "address": "New York, NY, USA",
-    "url": "https://arxiv.org/abs/2407.01489",
-    "abstract": "Recent advancements in large language models (LLMs) have significantly advanced the automation of software development tasks, including code synthesis, program repair, and test generation. More recently, researchers and industry practitioners have developed various autonomous LLM agents to perform end-to-end software development tasks. These agents are equipped with the ability to use tools, run commands, observe feedback from the environment, and plan for future actions. However, the complexity of these agent-based approaches, together with the limited abilities of current LLMs, raises the following question: Do we really have to employ complex autonomous software agents? To attempt to answer this question, we build Agentless -- an agentless approach to automatically solve software development problems. Compared to the verbose and complex setup of agent-based approaches, Agentless employs a simplistic three-phase process of localization, repair, and patch validation, without letting the LLM decide future actions or operate with complex tools. Our results on the popular SWE-bench Lite benchmark show that surprisingly the simplistic Agentless is able to achieve both the highest performance (32.00%, 96 correct fixes) and low cost ($0.70) compared with all existing open-source software agents! Furthermore, we manually classified the problems in SWE-bench Lite and found problems with exact ground truth patch or insufficient/misleading issue descriptions. As such, we construct SWE-bench Lite-S by excluding such problematic issues to perform more rigorous evaluation and comparison. Our work highlights the current overlooked potential of a simple, interpretable technique in autonomous software development. We hope Agentless will help reset the baseline, starting point, and horizon for autonomous software agents, and inspire future work along this crucial direction.",
-    "labels": [
-      "Dynamic Analysis",
-      "Fault Localization",
-      "Code Generation",
-      "Issue Resolution",
-      "Evaluation",
-      "Benchmark"
-    ]
   },
   "TAPChecker: Model Checking in Trigger-Action Rules Generation Using Large Language Models": {
     "type": "inproceedings",
@@ -34764,7 +34631,7 @@
     "volume": "8",
     "number": "OOPSLA1",
     "pages": "",
-    "abstract": "<p>This repo contains all the code and test cases for the paper “Enhancing Static Analysis for Practical Bug Detection: An LLM-Integrated Approach”. LLift is an automated framework enhancing static analysis in bug detection with LLMs.</p>",
+    "abstract": "While static analysis is instrumental in uncovering software bugs, its precision in analyzing large and intricate codebases remains challenging. The emerging prowess of Large Language Models (LLMs) offers a promising avenue to address these complexities. In this paper, we present LLift, a pioneering framework that synergizes static analysis and LLMs, with a spotlight on identifying Use Before Initialization (UBI) bugs within the Linux kernel. Drawing from our insights into variable usage conventions in Linux, we enhance path analysis using post-constraint guidance. This approach, combined with our methodically crafted procedures, empowers LLift to adeptly handle the challenges of bug-specific modeling, extensive codebases, and the unpredictable nature of LLMs. Our real-world evaluations identified four previously undiscovered UBI bugs in the mainstream Linux kernel, which the Linux community has acknowledged. This study reaffirms the potential of marrying static program analysis with LLMs, setting a compelling direction for future research in this area.",
     "keywords": "bug detection, large language model, Static analysis",
     "url": "https://doi.org/10.1145/3649828",
     "doi": "10.1145/3649828",
@@ -34955,9 +34822,10 @@
       "Formal Verification",
       "Proof Generation",
       "Agent Design",
-      "Planning",
-      "Constrained Decoding"
-    ]
+      "Tool Use",
+      "Tool Feedback"
+    ],
+    "journal": "arXiv preprint arXiv:2511.17330"
   },
   "Aligning with Human Coding Preferences for Improving Code Generation": {
     "type": "ARTICLE",
@@ -35014,8 +34882,6 @@
     "doi": "10.1145/3808207",
     "venue": "FSE2026",
     "labels": [
-      "Agent Security",
-      "Sandboxing",
       "Code Generation",
       "Program Repair",
       "Program Domain",
@@ -38785,7 +38651,6 @@
     "labels": [
       "Static Analysis",
       "Dynamic Analysis",
-      "Fuzzing",
       "Security Analysis",
       "Exploit Generation"
     ]
@@ -40176,9 +40041,7 @@
     "venue": "PLDI2026",
     "labels": [
       "Static Analysis",
-      "Abstract Interpretation",
-      "Formal Verification",
-      "Proof Generation"
+      "Abstract Interpretation"
     ]
   },
   "TreeCoder: Systematic Exploration and Optimisation of Decoding and Constraints for LLM Code Generation": {

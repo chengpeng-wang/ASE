@@ -13,7 +13,8 @@ This script
   3. aligns `year` with the year in `venue` and fills a missing `type`;
   4. merges duplicate entries (same normalized title, or a truncated NDSS title
      that is a prefix of the full one), keeping the richer record;
-  5. prints a report of what is still missing.
+  5. prints a report of what is still missing, and of suspected duplicates whose
+     titles differ (same URL or very similar abstract) for manual review.
 
 Usage:
     python .claude/skills/paper-labeler/scripts/enrich_metadata.py            # repair and write
@@ -25,12 +26,14 @@ import argparse
 import glob
 import html
 import json
+import math
 import os
 import re
 import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
+from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extract_papers import parse_acl_html, parse_ndss_html, _ndss_authors  # noqa: E402
@@ -243,6 +246,31 @@ def fix_fields(data, log):
             log.append(f"type set: {t[:60]}")
 
 
+def suspected_duplicates(data, threshold=0.35):
+    """Pairs that share a URL or have very similar abstracts under different titles.
+
+    Papers are often renamed between the preprint and the published version, so title
+    matching alone misses them. Words are weighted by rarity; pairs are only reported.
+    """
+    titles = list(data)
+    words = [set(re.findall(r"[a-z0-9]{3,}", (data[t].get("abstract") or "").lower())) for t in titles]
+    freq = Counter(w for ws in words for w in ws)
+    weight = {w: math.log(len(titles) / c) for w, c in freq.items()}
+    total = [sum(weight[w] for w in ws) for ws in words]
+    urls = [arxiv_id(data[t].get("url")) or data[t].get("url") for t in titles]
+    pairs = []
+    for i in range(len(titles)):
+        for j in range(i + 1, len(titles)):
+            shared = words[i] & words[j]
+            sim = 0.0
+            if len(shared) >= 25:
+                common = sum(weight[w] for w in shared)
+                sim = common / (total[i] + total[j] - common)
+            if sim > threshold or (urls[i] and urls[i] == urls[j]):
+                pairs.append((sim, titles[i], titles[j]))
+    return sorted(pairs, reverse=True)
+
+
 def report(data):
     missing = {f: [t for t, e in data.items() if not e.get(f)] for f in REQUIRED}
     print(f"{len(data)} papers")
@@ -251,6 +279,11 @@ def report(data):
             print(f"  missing {f}: {len(ts)}")
             for t in ts[:5]:
                 print(f"    - {t[:90]}")
+    pairs = suspected_duplicates(data)
+    if pairs:
+        print(f"  suspected duplicates (check by hand): {len(pairs)}")
+        for sim, a, b in pairs:
+            print(f"    - {sim:.2f} {a[:70]} [{data[a]['venue']}] <> {b[:70]} [{data[b]['venue']}]")
     return sum(len(v) for v in missing.values())
 
 

@@ -1,6 +1,6 @@
 # Agentic Software Engineering (ASE) <a href="https://github.com/chengpeng-wang/ASE"><img src="https://img.shields.io/github/stars/chengpeng-wang/ASE" width="120" height="26" /></a>
 
-A curated literature database of **1,822** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
+A curated literature database of **1,814** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
 
 ## Table of Contents
 
@@ -52,13 +52,13 @@ Tracked venues (processed proceedings):
 
 | Venue | 2022 | 2023 | 2024 | 2025 | 2026 | Total |
 |:------|:-----|:-----|:-----|:-----|:-----|------:|
-| ICSE | — | `███░░░░░░░░░░░░░░░░░`&nbsp;23 | `██████░░░░░░░░░░░░░░`&nbsp;49 | `██████████░░░░░░░░░░`&nbsp;90 | — | **162** |
-| FSE | — | `███░░░░░░░░░░░░░░░░░`&nbsp;25 | `████░░░░░░░░░░░░░░░░`&nbsp;39 | `██████░░░░░░░░░░░░░░`&nbsp;49 | `██████████████░░░░░░`&nbsp;121 | **234** |
+| ICSE | — | `███░░░░░░░░░░░░░░░░░`&nbsp;23 | `██████░░░░░░░░░░░░░░`&nbsp;49 | `██████████░░░░░░░░░░`&nbsp;89 | — | **161** |
+| FSE | — | `███░░░░░░░░░░░░░░░░░`&nbsp;25 | `████░░░░░░░░░░░░░░░░`&nbsp;39 | `█████░░░░░░░░░░░░░░░`&nbsp;48 | `██████████████░░░░░░`&nbsp;121 | **233** |
 | ASE | — | `████░░░░░░░░░░░░░░░░`&nbsp;34 | `█████████░░░░░░░░░░░`&nbsp;77 | `████████████████████`&nbsp;178 | — | **289** |
 | ISSTA | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;9 | `████░░░░░░░░░░░░░░░░`&nbsp;40 | `█████░░░░░░░░░░░░░░░`&nbsp;43 | `█████████████░░░░░░░`&nbsp;119 | **212** |
 | TSE | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;11 | `██░░░░░░░░░░░░░░░░░░`&nbsp;22 | — | — | **33** |
 | TOSEM | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4 | `██░░░░░░░░░░░░░░░░░░`&nbsp;21 | — | — | **25** |
-| **Total** | **1** | **106** | **248** | **360** | **240** | **955** |
+| **Total** | **1** | **106** | **248** | **358** | **240** | **953** |
 
 #### 🔬 Programming Languages (PL)
 
@@ -98,14 +98,14 @@ Tracked venues (processed proceedings):
 |:------|:-----|:-----|:-----|:-----|:-----|------:|
 | ICML | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | — | `███████░░░░░░░░░░░░░`&nbsp;3 | `███████░░░░░░░░░░░░░`&nbsp;3 | `███████░░░░░░░░░░░░░`&nbsp;3 | **10** |
 | NeurIPS | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | `███████░░░░░░░░░░░░░`&nbsp;3 | `████████████████████`&nbsp;9 | — | **13** |
-| ICLR | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | `████████████████░░░░`&nbsp;7 | `█████████░░░░░░░░░░░`&nbsp;4 | **13** |
-| **Total** | **2** | **1** | **7** | **19** | **7** | **36** |
+| ICLR | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | `████████████████░░░░`&nbsp;7 | `███████░░░░░░░░░░░░░`&nbsp;3 | **12** |
+| **Total** | **2** | **1** | **7** | **19** | **6** | **35** |
 
 #### 📄 Other sources
 
 | Source | Papers |
 |:-------|-------:|
-| arXiv (2023: 13, 2024: 33, 2025: 27, 2026: 92) | 165 |
+| arXiv (2023: 12, 2024: 31, 2025: 25, 2026: 92) | 160 |
 | AAAI (2024: 1, 2025: 3) | 4 |
 | Google (2023: 1, 2024: 2) | 3 |
 | Microsoft (2023: 2, 2024: 1) | 3 |
@@ -124,7 +124,7 @@ Tracked venues (processed proceedings):
 | SOSP (2024: 1) | 1 |
 | TKDD (2024: 1) | 1 |
 | TMLR (2024: 1) | 1 |
-| **Total** | **190** |
+| **Total** | **185** |
 
 <!-- VENUES:END -->
 
@@ -142,10 +142,10 @@ LLMs and agents that analyze, verify, test and secure programs. This is the prim
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Static Analysis** | Bug Detection (50), Alarm Triage (17), Checker Synthesis (8), Data-flow Analysis (32), Pointer Analysis (3), Call Graph Construction (5), Type Inference (22), Symbolic Execution (7), Abstract Interpretation (3) | 173 |
-| **Formal Verification** | Specification Inference (54), Proof Generation (29), Model Checking (6), Equivalence Checking (6) | 91 |
-| **Dynamic Analysis** | Test Generation (142), Test Oracle (33), Fuzzing (58), Mutation Testing (10), Fault Localization (49), Bug Reproduction (16) | 303 |
-| **Security Analysis** | Vulnerability Detection (100), Exploit Generation (18), Penetration Testing (10), Malware Detection (15), Patch Analysis (18) | 176 |
+| **Static Analysis** | Bug Detection (49), Alarm Triage (16), Checker Synthesis (8), Data-flow Analysis (32), Pointer Analysis (3), Call Graph Construction (5), Type Inference (21), Symbolic Execution (7), Abstract Interpretation (3) | 170 |
+| **Formal Verification** | Specification Inference (52), Proof Generation (27), Model Checking (6), Equivalence Checking (5) | 86 |
+| **Dynamic Analysis** | Test Generation (142), Test Oracle (33), Fuzzing (57), Mutation Testing (10), Fault Localization (48), Bug Reproduction (16) | 302 |
+| **Security Analysis** | Vulnerability Detection (99), Exploit Generation (18), Penetration Testing (10), Malware Detection (15), Patch Analysis (18) | 175 |
 
 ### Program Analysis for Agents
 
@@ -154,7 +154,7 @@ Program-analysis techniques applied to LLM agents: runtime verification, testing
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
 | **Agent Analysis** | Trajectory Analysis (15), Runtime Verification (14), Agent Testing (32), Agent Debugging (6), Agent Repair (3), Agent Optimization (11) | 77 |
-| **Agent Security** | Prompt Injection (50), Tool Security (22), Sandboxing (5), Access Control (9), Guardrail (23) | 94 |
+| **Agent Security** | Prompt Injection (50), Tool Security (22), Sandboxing (4), Access Control (9), Guardrail (23) | 93 |
 
 ### Agents for Software Development
 
@@ -162,7 +162,7 @@ LLMs and agents that write, transform and maintain software.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Code Generation** | Program Synthesis (323), Code Completion (50), Issue Resolution (42), Program Repair (134), Code Translation (58), Refactoring (25), Code Optimization (19), Decompilation (20) | 663 |
+| **Code Generation** | Program Synthesis (322), Code Completion (50), Issue Resolution (41), Program Repair (134), Code Translation (56), Refactoring (25), Code Optimization (19), Decompilation (20) | 659 |
 | **Software Lifecycle** | Code Review (27), Code Summarization (49), Commit Message Generation (12), Log Analysis (25), Incident Management (14), Build Automation (15), Code Search (31), Clone Detection (15), Requirements Engineering (19) | 212 |
 
 ### AI Foundations
@@ -171,7 +171,7 @@ How agents and code models are built, and the security of the models themselves.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Agent Design** | Planning (33), Memory (19), Tool Use (76), Multi-Agent (96), Self-Refinement (19), Context Retrieval (95), Constrained Decoding (22), Tool Feedback (48), Output Validation (50) | 424 |
+| **Agent Design** | Planning (32), Memory (19), Tool Use (76), Multi-Agent (96), Self-Refinement (19), Context Retrieval (95), Constrained Decoding (20), Tool Feedback (49), Output Validation (50) | 422 |
 | **Code Model** | Pre-training (43), Fine-tuning (128), Reinforcement Learning (50), Data Synthesis (65), Representation Learning (46), Interpretability (27), Model Efficiency (46) | 372 |
 | **Model Security** | Adversarial Attack (31), Backdoor (19), Memorization (19), Secure Code Generation (30), Watermarking (10), Generated Code Detection (9), Jailbreaking (10) | 128 |
 
@@ -181,7 +181,7 @@ Benchmarks, empirical and human studies, and surveys.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Evaluation** | Benchmark (263), Empirical Study (241), Human Study (59), Survey (27) | 584 |
+| **Evaluation** | Benchmark (262), Empirical Study (241), Human Study (59), Survey (27) | 583 |
 
 ### Program Domains
 
@@ -189,7 +189,7 @@ An orthogonal dimension: the kind of program a paper targets.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Program Domain** | OS Kernel (12), Compiler (35), Network Protocol (18), Smart Contract (41), Binary (54), Web Application (58), Mobile Application (55), Database (37), Deep Learning System (18), Embedded System (22), Hardware Design (8), Cloud System (20), Autonomous System (7), Data Science (18) | 380 |
+| **Program Domain** | OS Kernel (11), Compiler (35), Network Protocol (18), Smart Contract (41), Binary (54), Web Application (58), Mobile Application (55), Database (37), Deep Learning System (18), Embedded System (22), Hardware Design (8), Cloud System (20), Autonomous System (7), Data Science (18) | 379 |
 
 <!-- TAXONOMY:END -->
 
