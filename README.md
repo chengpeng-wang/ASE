@@ -1,6 +1,6 @@
 # Agentic Software Engineering (ASE) <a href="https://github.com/chengpeng-wang/ASE"><img src="https://img.shields.io/github/stars/chengpeng-wang/ASE" width="120" height="26" /></a>
 
-A curated literature database of **1,814** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
+A curated literature database of **1,813** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
 
 ## Table of Contents
 
@@ -105,7 +105,7 @@ Tracked venues (processed proceedings):
 
 | Source | Papers |
 |:-------|-------:|
-| arXiv (2023: 12, 2024: 31, 2025: 25, 2026: 92) | 160 |
+| arXiv (2023: 11, 2024: 31, 2025: 25, 2026: 92) | 159 |
 | AAAI (2024: 1, 2025: 3) | 4 |
 | Google (2023: 1, 2024: 2) | 3 |
 | Microsoft (2023: 2, 2024: 1) | 3 |
@@ -124,7 +124,7 @@ Tracked venues (processed proceedings):
 | SOSP (2024: 1) | 1 |
 | TKDD (2024: 1) | 1 |
 | TMLR (2024: 1) | 1 |
-| **Total** | **185** |
+| **Total** | **184** |
 
 <!-- VENUES:END -->
 
@@ -142,7 +142,7 @@ LLMs and agents that analyze, verify, test and secure programs. This is the prim
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Static Analysis** | Bug Detection (49), Alarm Triage (16), Checker Synthesis (8), Data-flow Analysis (32), Pointer Analysis (3), Call Graph Construction (5), Type Inference (21), Symbolic Execution (7), Abstract Interpretation (3) | 170 |
+| **Static Analysis** | Bug Detection (49), Alarm Triage (16), Checker Synthesis (8), Data-flow Analysis (31), Pointer Analysis (3), Call Graph Construction (5), Type Inference (21), Symbolic Execution (7), Abstract Interpretation (3) | 169 |
 | **Formal Verification** | Specification Inference (52), Proof Generation (27), Model Checking (6), Equivalence Checking (5) | 86 |
 | **Dynamic Analysis** | Test Generation (142), Test Oracle (33), Fuzzing (57), Mutation Testing (10), Fault Localization (48), Bug Reproduction (16) | 302 |
 | **Security Analysis** | Vulnerability Detection (99), Exploit Generation (18), Penetration Testing (10), Malware Detection (15), Patch Analysis (18) | 175 |
@@ -162,7 +162,7 @@ LLMs and agents that write, transform and maintain software.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Code Generation** | Program Synthesis (322), Code Completion (50), Issue Resolution (41), Program Repair (134), Code Translation (56), Refactoring (25), Code Optimization (19), Decompilation (20) | 659 |
+| **Code Generation** | Program Synthesis (322), Code Completion (50), Issue Resolution (41), Program Repair (134), Code Translation (56), Refactoring (25), Code Optimization (19), Decompilation (19) | 658 |
 | **Software Lifecycle** | Code Review (27), Code Summarization (49), Commit Message Generation (12), Log Analysis (25), Incident Management (14), Build Automation (15), Code Search (31), Clone Detection (15), Requirements Engineering (19) | 212 |
 
 ### AI Foundations
@@ -189,7 +189,7 @@ An orthogonal dimension: the kind of program a paper targets.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Program Domain** | OS Kernel (11), Compiler (35), Network Protocol (18), Smart Contract (41), Binary (54), Web Application (58), Mobile Application (55), Database (37), Deep Learning System (18), Embedded System (22), Hardware Design (8), Cloud System (20), Autonomous System (7), Data Science (18) | 379 |
+| **Program Domain** | OS Kernel (11), Compiler (35), Network Protocol (18), Smart Contract (41), Binary (53), Web Application (58), Mobile Application (55), Database (37), Deep Learning System (18), Embedded System (22), Hardware Design (8), Cloud System (20), Autonomous System (7), Data Science (18) | 378 |
 
 <!-- TAXONOMY:END -->
 
