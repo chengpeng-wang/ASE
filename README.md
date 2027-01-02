@@ -1,6 +1,6 @@
 # Agentic Software Engineering (ASE) <a href="https://github.com/chengpeng-wang/ASE"><img src="https://img.shields.io/github/stars/chengpeng-wang/ASE" width="120" height="26" /></a>
 
-A curated literature database of **2,454** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
+A curated literature database of **2,453** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
 
 ## Table of Contents
 
@@ -35,7 +35,7 @@ All filter dimensions (year, venue, labels) are optional and combine with AND lo
 
 <!-- VENUES:START -->
 
-Papers are **systematically** collected from the full proceedings of the tracked venues listed below (years whose proceedings have been processed). The database also includes selected papers from other venues, industry reports and arXiv preprints on a best-effort basis. Covered years: 2020–2026.
+Papers are **systematically** collected from the full proceedings of the tracked venues listed below (years whose proceedings have been processed). The database also includes selected papers from other venues, industry reports and arXiv preprints on a best-effort basis. Covered years: 2020–2027.
 
 Tracked venues (processed proceedings):
 
@@ -50,15 +50,15 @@ Tracked venues (processed proceedings):
 
 #### 🔧 Software Engineering (SE)
 
-| Venue | 2022 | 2023 | 2024 | 2025 | 2026 | Total |
-|:------|:-----|:-----|:-----|:-----|:-----|------:|
-| ICSE | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;23 | `████░░░░░░░░░░░░░░░░`&nbsp;49 | `███████░░░░░░░░░░░░░`&nbsp;89 | `████████████░░░░░░░░`&nbsp;150 | **311** |
-| FSE | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;25 | `███░░░░░░░░░░░░░░░░░`&nbsp;39 | `████░░░░░░░░░░░░░░░░`&nbsp;48 | `██████████░░░░░░░░░░`&nbsp;121 | **233** |
-| ASE | — | `███░░░░░░░░░░░░░░░░░`&nbsp;34 | `██████░░░░░░░░░░░░░░`&nbsp;77 | `██████████████░░░░░░`&nbsp;178 | `████████████████████`&nbsp;246 | **535** |
-| ISSTA | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;9 | `███░░░░░░░░░░░░░░░░░`&nbsp;40 | `███░░░░░░░░░░░░░░░░░`&nbsp;43 | `██████████░░░░░░░░░░`&nbsp;119 | **212** |
-| TSE | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;11 | `██░░░░░░░░░░░░░░░░░░`&nbsp;22 | — | — | **33** |
-| TOSEM | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4 | `██░░░░░░░░░░░░░░░░░░`&nbsp;21 | — | — | **25** |
-| **Total** | **1** | **106** | **248** | **358** | **636** | **1349** |
+| Venue | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|:------|:-----|:-----|:-----|:-----|:-----|:-----|------:|
+| ICSE | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;23 | `████░░░░░░░░░░░░░░░░`&nbsp;49 | `███████░░░░░░░░░░░░░`&nbsp;89 | `████████████░░░░░░░░`&nbsp;150 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;15 | **326** |
+| FSE | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;25 | `███░░░░░░░░░░░░░░░░░`&nbsp;39 | `████░░░░░░░░░░░░░░░░`&nbsp;48 | `██████████░░░░░░░░░░`&nbsp;121 | — | **233** |
+| ASE | — | `███░░░░░░░░░░░░░░░░░`&nbsp;34 | `██████░░░░░░░░░░░░░░`&nbsp;76 | `██████████████░░░░░░`&nbsp;178 | `████████████████████`&nbsp;246 | — | **534** |
+| ISSTA | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;9 | `███░░░░░░░░░░░░░░░░░`&nbsp;40 | `███░░░░░░░░░░░░░░░░░`&nbsp;43 | `██████████░░░░░░░░░░`&nbsp;119 | — | **212** |
+| TSE | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;11 | `██░░░░░░░░░░░░░░░░░░`&nbsp;22 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;3 | — | **37** |
+| TOSEM | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4 | `██░░░░░░░░░░░░░░░░░░`&nbsp;21 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4 | — | **30** |
+| **Total** | **1** | **106** | **247** | **360** | **643** | **15** | **1372** |
 
 #### 🔬 Programming Languages (PL)
 
@@ -89,42 +89,67 @@ Tracked venues (processed proceedings):
 | ACL | — | `███░░░░░░░░░░░░░░░░░`&nbsp;22 | `█████████░░░░░░░░░░░`&nbsp;69 | `████████████████████`&nbsp;155 | **246** |
 | EMNLP | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `█████░░░░░░░░░░░░░░░`&nbsp;36 | `██████░░░░░░░░░░░░░░`&nbsp;48 | `████████████████░░░░`&nbsp;121 | **206** |
 | NAACL | — | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;3 | `██░░░░░░░░░░░░░░░░░░`&nbsp;16 | **19** |
-| COLM | — | — | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | **1** |
-| **Total** | **1** | **58** | **120** | **293** | **472** |
+| COLM | — | — | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;2 | **2** |
+| **Total** | **1** | **58** | **120** | **294** | **473** |
 
 #### 🧠 Machine Learning (ML)
 
-| Venue | 2021 | 2022 | 2023 | 2024 | 2025 | Total |
-|:------|:-----|:-----|:-----|:-----|:-----|------:|
-| ICML | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | — | `███████░░░░░░░░░░░░░`&nbsp;3 | `███████░░░░░░░░░░░░░`&nbsp;3 | `███████░░░░░░░░░░░░░`&nbsp;3 | **10** |
-| NeurIPS | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | `███████░░░░░░░░░░░░░`&nbsp;3 | `████████████████████`&nbsp;9 | — | **13** |
-| ICLR | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | `████████████████░░░░`&nbsp;7 | `███████░░░░░░░░░░░░░`&nbsp;3 | **12** |
-| **Total** | **2** | **1** | **7** | **19** | **6** | **35** |
+| Venue | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|:------|:-----|:-----|:-----|:-----|:-----|:-----|:-----|------:|
+| ICML | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | — | `██████░░░░░░░░░░░░░░`&nbsp;3 | `████████░░░░░░░░░░░░`&nbsp;4 | `██████████░░░░░░░░░░`&nbsp;5 | — | — | **13** |
+| NeurIPS | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | `██████░░░░░░░░░░░░░░`&nbsp;3 | `████████████████████`&nbsp;10 | `██████░░░░░░░░░░░░░░`&nbsp;3 | — | — | **17** |
+| ICLR | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;1 | `██████████████░░░░░░`&nbsp;7 | `██████████████░░░░░░`&nbsp;7 | `████░░░░░░░░░░░░░░░░`&nbsp;2 | `██████████████░░░░░░`&nbsp;7 | **25** |
+| **Total** | **2** | **1** | **7** | **21** | **15** | **2** | **7** | **55** |
 
 #### 📄 Other sources
 
 | Source | Papers |
 |:-------|-------:|
-| arXiv (2023: 11, 2024: 30, 2025: 24, 2026: 224) | 289 |
-| AAAI (2024: 1, 2025: 3) | 4 |
-| Google (2023: 1, 2024: 2) | 3 |
-| Microsoft (2023: 2, 2024: 1) | 3 |
+| arXiv (2023: 5, 2024: 13, 2025: 7, 2026: 185) | 210 |
+| AAAI (2024: 1, 2025: 3, 2027: 1) | 5 |
+| ICST (2025: 1, 2027: 2) | 3 |
+| LLM4Code (2025: 2, 2027: 1) | 3 |
+| SANER (2025: 1, 2027: 2) | 3 |
+| AAMAS (2027: 2) | 2 |
+| EACL (2026: 1, 2027: 1) | 2 |
+| Google (2024: 2) | 2 |
+| Microsoft (2023: 2) | 2 |
+| SOSP (2024: 1, 2025: 1) | 2 |
+| TMLR (2024: 2) | 2 |
+| ACSACW (2026: 1) | 1 |
+| AIware (2026: 1) | 1 |
 | APSEC (2023: 1) | 1 |
 | ASIACCS (2024: 1) | 1 |
 | ASPLOS (2024: 1) | 1 |
+| AgenticDev (2026: 1) | 1 |
+| BuildSEC (2026: 1) | 1 |
+| CACM (2026: 1) | 1 |
+| CHI (2027: 1) | 1 |
+| COLING (2025: 1) | 1 |
+| COMPSAC (2025: 1) | 1 |
+| EMSE (2025: 1) | 1 |
 | FASE (2024: 1) | 1 |
 | FMCAD (2024: 1) | 1 |
 | Galois (2024: 1) | 1 |
-| LLM4Code (2025: 1) | 1 |
+| ICA (2026: 1) | 1 |
+| InfFus (2025: 1) | 1 |
+| JSS (2026: 1) | 1 |
+| LMPL (2025: 1) | 1 |
 | LangSec (2025: 1) | 1 |
+| MSR (2025: 1) | 1 |
 | Meta (2024: 1) | 1 |
 | NVIDIA (2024: 1) | 1 |
 | ProtectAI (2024: 1) | 1 |
+| SAIV (2025: 1) | 1 |
+| SCP (2026: 1) | 1 |
 | SOAP (2024: 1) | 1 |
-| SOSP (2024: 1) | 1 |
+| SPCE (2026: 1) | 1 |
+| SPW (2025: 1) | 1 |
+| SaTML (2027: 1) | 1 |
+| TECS (2026: 1) | 1 |
 | TKDD (2024: 1) | 1 |
-| TMLR (2024: 1) | 1 |
-| **Total** | **314** |
+| TPS-ISA (2023: 1) | 1 |
+| **Total** | **269** |
 
 <!-- VENUES:END -->
 
@@ -163,7 +188,7 @@ LLMs and agents that write, transform and maintain software.
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
 | **Code Generation** | Program Synthesis (387), Code Completion (57), Issue Resolution (58), Program Repair (173), Code Translation (69), Refactoring (29), Code Optimization (31), Decompilation (25) | 816 |
-| **Software Lifecycle** | Code Review (37), Code Summarization (57), Commit Message Generation (14), Log Analysis (32), Incident Management (25), Build Automation (19), Code Search (33), Clone Detection (19), Requirements Engineering (36) | 290 |
+| **Software Lifecycle** | Code Review (37), Code Summarization (57), Commit Message Generation (14), Log Analysis (32), Incident Management (25), Build Automation (19), Code Search (33), Clone Detection (18), Requirements Engineering (36) | 289 |
 
 ### AI Foundations
 
@@ -181,7 +206,7 @@ Benchmarks, empirical and human studies, and surveys.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Evaluation** | Benchmark (331), Empirical Study (351), Human Study (89), Survey (35) | 788 |
+| **Evaluation** | Benchmark (331), Empirical Study (350), Human Study (89), Survey (35) | 787 |
 
 ### Program Domains
 
