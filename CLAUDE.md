@@ -4,7 +4,7 @@ This file provides guidance to Claude Code when working with this repository.
 
 ## Repository Purpose
 
-A curated literature database of ~1,800 research papers on Agentic Software Engineering (LLMs/AI agents for code), systematically collected from top-tier venues in SE, PL, Security, and NLP. Hosted at [chengpeng-wang/ASE](https://github.com/chengpeng-wang/ASE).
+A curated literature database of ~2,450 research papers on Agentic Software Engineering (LLMs/AI agents for code), systematically collected from top-tier venues in SE, PL, Security, and NLP. Hosted at [chengpeng-wang/ASE](https://github.com/chengpeng-wang/ASE).
 
 There is no build system. All processing is handled by the **paper-labeler** skill in `.claude/skills/paper-labeler/`.
 
@@ -12,7 +12,7 @@ There is no build system. All processing is handled by the **paper-labeler** ski
 
 ```
 data/
-  labeldata/labeldata.json   — canonical paper database (~1,800 entries)
+  labeldata/labeldata.json   — canonical paper database (~2,450 entries)
   taxonomy.json              — label taxonomy v3 (single source of truth)
   venues.json                — sorted array of processed venue names
   rawdata/<year>/<VENUE>.ext — raw proceedings files (.bib, .html)

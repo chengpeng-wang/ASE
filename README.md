@@ -1,6 +1,6 @@
 # Agentic Software Engineering (ASE) <a href="https://github.com/chengpeng-wang/ASE"><img src="https://img.shields.io/github/stars/chengpeng-wang/ASE" width="120" height="26" /></a>
 
-A curated literature database of **1,813** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
+A curated literature database of **2,454** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
 
 ## Table of Contents
 
@@ -39,9 +39,9 @@ Papers are **systematically** collected from the full proceedings of the tracked
 
 Tracked venues (processed proceedings):
 
-- **Software Engineering (SE)**: ICSE (2023--2025), FSE (2023--2026), ASE (2023--2025), ISSTA (2022--2026), TSE (2023--2024), TOSEM (2023--2024)
+- **Software Engineering (SE)**: ICSE (2023--2026), FSE (2023--2026), ASE (2023--2026), ISSTA (2022--2026), TSE (2023--2024), TOSEM (2023--2024)
 - **Programming Languages (PL)**: PLDI (2023, 2025--2026), OOPSLA (2023--2026), POPL (2025--2026)
-- **Security**: S&P (2023--2025), USENIX Security (2023--2025), CCS (2023--2025), NDSS (2024--2026), RAID (2023)
+- **Security**: S&P (2023--2026), USENIX Security (2023--2026), CCS (2023--2026), NDSS (2024--2026), RAID (2023)
 - **Natural Language Processing (NLP)**: ACL (2023--2025), EMNLP (2020, 2023--2025), NAACL (2024--2025)
 
 ### Paper Counts by Venue
@@ -52,13 +52,13 @@ Tracked venues (processed proceedings):
 
 | Venue | 2022 | 2023 | 2024 | 2025 | 2026 | Total |
 |:------|:-----|:-----|:-----|:-----|:-----|------:|
-| ICSE | — | `███░░░░░░░░░░░░░░░░░`&nbsp;23 | `██████░░░░░░░░░░░░░░`&nbsp;49 | `██████████░░░░░░░░░░`&nbsp;89 | — | **161** |
-| FSE | — | `███░░░░░░░░░░░░░░░░░`&nbsp;25 | `████░░░░░░░░░░░░░░░░`&nbsp;39 | `█████░░░░░░░░░░░░░░░`&nbsp;48 | `██████████████░░░░░░`&nbsp;121 | **233** |
-| ASE | — | `████░░░░░░░░░░░░░░░░`&nbsp;34 | `█████████░░░░░░░░░░░`&nbsp;77 | `████████████████████`&nbsp;178 | — | **289** |
-| ISSTA | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;9 | `████░░░░░░░░░░░░░░░░`&nbsp;40 | `█████░░░░░░░░░░░░░░░`&nbsp;43 | `█████████████░░░░░░░`&nbsp;119 | **212** |
+| ICSE | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;23 | `████░░░░░░░░░░░░░░░░`&nbsp;49 | `███████░░░░░░░░░░░░░`&nbsp;89 | `████████████░░░░░░░░`&nbsp;150 | **311** |
+| FSE | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;25 | `███░░░░░░░░░░░░░░░░░`&nbsp;39 | `████░░░░░░░░░░░░░░░░`&nbsp;48 | `██████████░░░░░░░░░░`&nbsp;121 | **233** |
+| ASE | — | `███░░░░░░░░░░░░░░░░░`&nbsp;34 | `██████░░░░░░░░░░░░░░`&nbsp;77 | `██████████████░░░░░░`&nbsp;178 | `████████████████████`&nbsp;246 | **535** |
+| ISSTA | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;9 | `███░░░░░░░░░░░░░░░░░`&nbsp;40 | `███░░░░░░░░░░░░░░░░░`&nbsp;43 | `██████████░░░░░░░░░░`&nbsp;119 | **212** |
 | TSE | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;11 | `██░░░░░░░░░░░░░░░░░░`&nbsp;22 | — | — | **33** |
 | TOSEM | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4 | `██░░░░░░░░░░░░░░░░░░`&nbsp;21 | — | — | **25** |
-| **Total** | **1** | **106** | **248** | **358** | **240** | **953** |
+| **Total** | **1** | **106** | **248** | **358** | **636** | **1349** |
 
 #### 🔬 Programming Languages (PL)
 
@@ -75,12 +75,12 @@ Tracked venues (processed proceedings):
 
 | Venue | 2023 | 2024 | 2025 | 2026 | Total |
 |:------|:-----|:-----|:-----|:-----|------:|
-| S&P | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `██████░░░░░░░░░░░░░░`&nbsp;6 | `█████████░░░░░░░░░░░`&nbsp;9 | — | **16** |
-| USENIX Security | `███░░░░░░░░░░░░░░░░░`&nbsp;3 | `██████████░░░░░░░░░░`&nbsp;11 | `███████████░░░░░░░░░`&nbsp;12 | — | **26** |
-| CCS | `███░░░░░░░░░░░░░░░░░`&nbsp;3 | `██████████████░░░░░░`&nbsp;15 | `████████████░░░░░░░░`&nbsp;13 | — | **31** |
-| NDSS | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;2 | `██████████░░░░░░░░░░`&nbsp;11 | `████████████████████`&nbsp;21 | **34** |
+| S&P | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `██░░░░░░░░░░░░░░░░░░`&nbsp;6 | `███░░░░░░░░░░░░░░░░░`&nbsp;9 | `█████████░░░░░░░░░░░`&nbsp;26 | **42** |
+| USENIX Security | `█░░░░░░░░░░░░░░░░░░░`&nbsp;3 | `████░░░░░░░░░░░░░░░░`&nbsp;11 | `████░░░░░░░░░░░░░░░░`&nbsp;12 | `███████████░░░░░░░░░`&nbsp;32 | **58** |
+| CCS | `█░░░░░░░░░░░░░░░░░░░`&nbsp;3 | `█████░░░░░░░░░░░░░░░`&nbsp;15 | `█████░░░░░░░░░░░░░░░`&nbsp;13 | `████████████████████`&nbsp;57 | **88** |
+| NDSS | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;2 | `████░░░░░░░░░░░░░░░░`&nbsp;11 | `███████░░░░░░░░░░░░░`&nbsp;21 | **34** |
 | RAID | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | — | — | — | **1** |
-| **Total** | **8** | **34** | **45** | **21** | **108** |
+| **Total** | **8** | **34** | **45** | **136** | **223** |
 
 #### 💬 Natural Language Processing (NLP)
 
@@ -105,7 +105,7 @@ Tracked venues (processed proceedings):
 
 | Source | Papers |
 |:-------|-------:|
-| arXiv (2023: 11, 2024: 31, 2025: 25, 2026: 92) | 159 |
+| arXiv (2023: 11, 2024: 30, 2025: 24, 2026: 224) | 289 |
 | AAAI (2024: 1, 2025: 3) | 4 |
 | Google (2023: 1, 2024: 2) | 3 |
 | Microsoft (2023: 2, 2024: 1) | 3 |
@@ -124,7 +124,7 @@ Tracked venues (processed proceedings):
 | SOSP (2024: 1) | 1 |
 | TKDD (2024: 1) | 1 |
 | TMLR (2024: 1) | 1 |
-| **Total** | **184** |
+| **Total** | **314** |
 
 <!-- VENUES:END -->
 
@@ -142,10 +142,10 @@ LLMs and agents that analyze, verify, test and secure programs. This is the prim
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Static Analysis** | Bug Detection (49), Alarm Triage (16), Checker Synthesis (8), Data-flow Analysis (31), Pointer Analysis (3), Call Graph Construction (5), Type Inference (21), Symbolic Execution (7), Abstract Interpretation (3) | 169 |
-| **Formal Verification** | Specification Inference (52), Proof Generation (27), Model Checking (6), Equivalence Checking (5) | 86 |
-| **Dynamic Analysis** | Test Generation (142), Test Oracle (33), Fuzzing (57), Mutation Testing (10), Fault Localization (48), Bug Reproduction (16) | 302 |
-| **Security Analysis** | Vulnerability Detection (99), Exploit Generation (18), Penetration Testing (10), Malware Detection (15), Patch Analysis (18) | 175 |
+| **Static Analysis** | Bug Detection (57), Alarm Triage (19), Checker Synthesis (16), Data-flow Analysis (44), Pointer Analysis (4), Call Graph Construction (5), Type Inference (22), Symbolic Execution (12), Abstract Interpretation (5) | 217 |
+| **Formal Verification** | Specification Inference (73), Proof Generation (42), Model Checking (11), Equivalence Checking (5) | 131 |
+| **Dynamic Analysis** | Test Generation (187), Test Oracle (47), Fuzzing (89), Mutation Testing (11), Fault Localization (55), Bug Reproduction (25) | 409 |
+| **Security Analysis** | Vulnerability Detection (150), Exploit Generation (29), Penetration Testing (18), Malware Detection (21), Patch Analysis (28) | 262 |
 
 ### Program Analysis for Agents
 
@@ -153,8 +153,8 @@ Program-analysis techniques applied to LLM agents: runtime verification, testing
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Agent Analysis** | Trajectory Analysis (15), Runtime Verification (14), Agent Testing (32), Agent Debugging (6), Agent Repair (3), Agent Optimization (11) | 77 |
-| **Agent Security** | Prompt Injection (50), Tool Security (22), Sandboxing (4), Access Control (9), Guardrail (23) | 93 |
+| **Agent Analysis** | Trajectory Analysis (25), Runtime Verification (33), Agent Testing (48), Agent Debugging (7), Agent Repair (6), Agent Optimization (19) | 131 |
+| **Agent Security** | Prompt Injection (76), Tool Security (38), Sandboxing (10), Access Control (20), Guardrail (35) | 176 |
 
 ### Agents for Software Development
 
@@ -162,8 +162,8 @@ LLMs and agents that write, transform and maintain software.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Code Generation** | Program Synthesis (322), Code Completion (50), Issue Resolution (41), Program Repair (134), Code Translation (56), Refactoring (25), Code Optimization (19), Decompilation (19) | 658 |
-| **Software Lifecycle** | Code Review (27), Code Summarization (49), Commit Message Generation (12), Log Analysis (25), Incident Management (14), Build Automation (15), Code Search (31), Clone Detection (15), Requirements Engineering (19) | 212 |
+| **Code Generation** | Program Synthesis (387), Code Completion (57), Issue Resolution (58), Program Repair (173), Code Translation (69), Refactoring (29), Code Optimization (31), Decompilation (25) | 816 |
+| **Software Lifecycle** | Code Review (37), Code Summarization (57), Commit Message Generation (14), Log Analysis (32), Incident Management (25), Build Automation (19), Code Search (33), Clone Detection (19), Requirements Engineering (36) | 290 |
 
 ### AI Foundations
 
@@ -171,9 +171,9 @@ How agents and code models are built, and the security of the models themselves.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Agent Design** | Planning (32), Memory (19), Tool Use (76), Multi-Agent (96), Self-Refinement (19), Context Retrieval (95), Constrained Decoding (20), Tool Feedback (49), Output Validation (50) | 422 |
-| **Code Model** | Pre-training (43), Fine-tuning (128), Reinforcement Learning (50), Data Synthesis (65), Representation Learning (46), Interpretability (27), Model Efficiency (46) | 372 |
-| **Model Security** | Adversarial Attack (31), Backdoor (19), Memorization (19), Secure Code Generation (30), Watermarking (10), Generated Code Detection (9), Jailbreaking (10) | 128 |
+| **Agent Design** | Planning (41), Memory (34), Tool Use (83), Multi-Agent (150), Self-Refinement (20), Context Retrieval (116), Constrained Decoding (24), Tool Feedback (70), Output Validation (58) | 557 |
+| **Code Model** | Pre-training (44), Fine-tuning (149), Reinforcement Learning (63), Data Synthesis (81), Representation Learning (50), Interpretability (42), Model Efficiency (52) | 440 |
+| **Model Security** | Adversarial Attack (36), Backdoor (23), Memorization (24), Secure Code Generation (44), Watermarking (12), Generated Code Detection (11), Jailbreaking (12) | 161 |
 
 ### Evaluation
 
@@ -181,7 +181,7 @@ Benchmarks, empirical and human studies, and surveys.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Evaluation** | Benchmark (262), Empirical Study (241), Human Study (59), Survey (27) | 583 |
+| **Evaluation** | Benchmark (331), Empirical Study (351), Human Study (89), Survey (35) | 788 |
 
 ### Program Domains
 
@@ -189,7 +189,7 @@ An orthogonal dimension: the kind of program a paper targets.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Program Domain** | OS Kernel (11), Compiler (35), Network Protocol (18), Smart Contract (41), Binary (53), Web Application (58), Mobile Application (55), Database (37), Deep Learning System (18), Embedded System (22), Hardware Design (8), Cloud System (20), Autonomous System (7), Data Science (18) | 378 |
+| **Program Domain** | OS Kernel (23), Compiler (38), Network Protocol (30), Smart Contract (52), Binary (65), Web Application (93), Mobile Application (73), Database (48), Deep Learning System (27), Embedded System (29), Hardware Design (11), Cloud System (36), Autonomous System (9), Data Science (19) | 529 |
 
 <!-- TAXONOMY:END -->
 
