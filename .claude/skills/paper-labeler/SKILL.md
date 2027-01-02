@@ -27,6 +27,9 @@ Steps, run in sequence:
    Every paper must have title, author, venue, year, url, abstract and labels.
    Only papers are included: artifact records, replication/reproduction packages, datasets and software
    releases (e.g. BibTeX entries of type `software`, titles starting with "Artifact for") are excluded.
+   Also keep one entry per study: move published or accepted arXiv preprints to their conference or journal
+   (published title, venue, year and `doi`; `url` stays on arXiv), and merge a poster, tool demo or short version
+   of the same work into the full paper. Titles often change, so compare authors, abstracts and system names too.
 5. **build_site.py** — Rebuild the website from updated labeldata
 6. **update_readme.py** — Regenerate the paper count, the Tracked Venues lists and per-venue count tables, and
    the taxonomy tables in README.md. Run it after every data change; never edit those README sections by hand.

@@ -7185,30 +7185,6 @@
       "Empirical Study"
     ]
   },
-  "AgoneTest: Automated creation and assessment of Unit tests leveraging Large Language Models": {
-    "type": "INPROCEEDINGS",
-    "key": "10.1145/3691620.3695318",
-    "author": "Lops, Andrea and Narducci, Fedelucio and Ragone, Azzurra and Trizio, Michelantonio",
-    "booktitle": "Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering",
-    "title": "AgoneTest: Automated creation and assessment of Unit tests leveraging Large Language Models",
-    "year": "2024",
-    "volume": "",
-    "number": "",
-    "pages": "2440–2441",
-    "abstract": "Software correctness is crucial, with unit testing playing an indispensable role in the software development lifecycle. However, creating unit tests is time-consuming and costly, underlining the need for automation. Leveraging Large Language Models (LLMs) for unit test generation is a promising solution, but existing studies focus on simple, small-scale scenarios, leaving a gap in understanding LLMs' performance in real-world applications, particularly regarding integration and assessment efficacy at scale. Here, we present AgoneTest, a system focused on automatically generating and evaluating complex class-level test suites. Our contributions include a scalable automated system, a newly developed dataset for rigorous evaluation, and a detailed methodology for test quality assessment.",
-    "keywords": "software testing, large language model, automatic assessment",
-    "url": "https://doi.org/10.1145/3691620.3695318",
-    "doi": "10.1145/3691620.3695318",
-    "ISSN": "",
-    "month": "",
-    "venue": "ASE2024",
-    "labels": [
-      "Dynamic Analysis",
-      "Test Generation",
-      "Evaluation",
-      "Benchmark"
-    ]
-  },
   "Bridging Gaps in LLM Code Translation: Reducing Errors with Call Graphs and Bridged Debuggers": {
     "type": "INPROCEEDINGS",
     "key": "10.1145/3691620.3695322",
@@ -31358,25 +31334,6 @@
     "booktitle": "AI Verification (SAIV 2025), Lecture Notes in Computer Science",
     "doi": "10.1007/978-3-031-99991-8_4"
   },
-  "Refining Decompiled C Code with Large Language Models": {
-    "type": "article",
-    "key": "ken2023",
-    "title": "Refining Decompiled C Code with Large Language Models",
-    "author": "Wai Kin Wong, Huaijin Wang, Zongjie Li, Zhibo Liu, Shuai Wang, Qiyi Tang, Sen Nie, and Shi Wu",
-    "journal": "arXiv preprint arXiv:2310.06530",
-    "year": "2023",
-    "venue": "arXiv2023",
-    "abstract": "A C decompiler converts an executable into source code. The recovered C source code, once re-compiled, is expected to produce an executable with the same functionality as the original executable. With over twenty years of development, C decompilers have been widely used in production to support reverse engineering applications. Despite the prosperous development of C decompilers, it is widely acknowledged that decompiler outputs are mainly used for human consumption, and are not suitable for automatic recompilation. Often, a substantial amount of manual effort is required to fix the decompiler outputs before they can be recompiled and executed properly. This paper is motived by the recent success of large language models (LLMs) in comprehending dense corpus of natural language. To alleviate the tedious, costly and often error-prone manual effort in fixing decompiler outputs, we investigate the feasibility of using LLMs to augment decompiler outputs, thus delivering recompilable decompilation. Note that different from previous efforts that focus on augmenting decompiler outputs with higher readability (e.g., recovering type/variable names), we focus on augmenting decompiler outputs with recompilability, meaning to generate code that can be recompiled into an executable with the same functionality as the original executable. We conduct a pilot study to characterize the obstacles in recompiling the outputs of the de facto commercial C decompiler -- IDA-Pro. We then propose a two-step, hybrid approach to augmenting decompiler outputs with LLMs. We evaluate our approach on a set of popular C test cases, and show that our approach can deliver a high recompilation success rate to over 75% with moderate effort, whereas none of the IDA-Pro's original outputs can be recompiled. We conclude with a discussion on the limitations of our approach and promising future research directions.",
-    "labels": [
-      "Code Generation",
-      "Decompilation",
-      "Agent Design",
-      "Tool Feedback",
-      "Program Domain",
-      "Binary"
-    ],
-    "url": "https://arxiv.org/abs/2310.06530"
-  },
   "Jtrans: Jump-aware transformer for binary code similarity detection": {
     "type": "inproceedings",
     "key": "wang2022jtrans",
@@ -32316,23 +32273,6 @@
       "Smart Contract"
     ],
     "url": "https://arxiv.org/pdf/2306.12338.pdf"
-  },
-  "Automated Static Vulnerability Detection via a Holistic Neuro-symbolic Approach": {
-    "type": "article",
-    "key": "MoCQ2025",
-    "title": "Automated Static Vulnerability Detection via a Holistic Neuro-symbolic Approach",
-    "author": "Penghui Li, Songchen Yao, Josef Sarfati Korich, Changhua Luo, Jianjia Yu, Yinzhi Cao, Junfeng Yang",
-    "journal": "arXiv preprint arXiv:2504.16057",
-    "year": "2025",
-    "venue": "arXiv2025",
-    "abstract": "Static vulnerability detection is still a challenging problem and demands excessive human efforts, e.g., manual curation of good vulnerability patterns. None of prior works, including classic program analysis or Large Language Model (LLM)-based approaches, have fully automated such vulnerability pattern generations with reasonable detection accuracy. In this paper, we design and implement, MoCQ, a novel holistic neuro-symbolic framework that combines the complementary strengths of LLMs and classical static analysis to enable scalable vulnerability detection. The key insight is that MoCQ leverages an LLM to automatically extract vulnerability patterns and translate them into detection queries, and then on static analysis to refine such queries in a feedback loop and eventually execute them for analyzing large codebases and mining vulnerabilities. We evaluate MoCQ on seven types of vulnerabilities spanning two programming languages. We found MoCQ-generated queries uncovered at least 12 patterns that were missed by experts. On a ground truth dataset, MoCQ achieved comparable precision and recall compared to expert-crafted queries. Moreover, MoCQ has identified seven previously unknown vulnerabilities in real-world applications, demonstrating its practical effectiveness. We have responsibly disclosed them to the corresponding developers.",
-    "labels": [
-      "Static Analysis",
-      "Checker Synthesis",
-      "Security Analysis",
-      "Vulnerability Detection"
-    ],
-    "url": "https://arxiv.org/abs/2504.16057"
   },
   "Fixing 7,400 Bugs for 1$: Cheap Crash-Site Program Repair": {
     "type": "article",
@@ -43704,23 +43644,6 @@
       "Agent Design"
     ]
   },
-  "LintCFG: DSL-Driven Linter Configuration Generation for Coding Standards": {
-    "type": "INPROCEEDINGS",
-    "key": "10.1145/3832783.3834632",
-    "author": "Tang, Yi and Zhang, Zejun and Xing, Zhenchang and Pan, Minxue and Zhang, Tian and Li, Xuandong",
-    "title": "LintCFG: DSL-Driven Linter Configuration Generation for Coding Standards",
-    "year": "2026",
-    "venue": "ASE2026",
-    "url": "https://doi.org/10.1145/3832783.3834632",
-    "booktitle": "ASE2026",
-    "doi": "10.1145/3832783.3834632",
-    "pages": "3542-3546",
-    "abstract": "Coding standards are essential for code quality, but configuring linters to enforce them remains manual, error-prone, and hard to maintain. We present LintCFG, a tool that automates linter configuration generation from natural language coding standards. It leverages a domain-specific language (DSL) to structurally represent coding rules and an LLM-based compilation pipeline to produce tool-specific configurations. Our evaluation shows that the tool achieves over 70% accuracy and more than double the precision of existing LLM-based baselines for Checkstyle (Java) and ESLint (JavaScript), confirming its effectiveness and generality. Source code is available at https://github.com/crowdedplus/gen-linter-config, SKILL is available at https://github.com/idiomaticrefactoring/LintConfig/, and a video demonstration is available at https://www.youtube.com/watch?v=95wk0jsogAY.",
-    "labels": [
-      "Static Analysis",
-      "Checker Synthesis"
-    ]
-  },
   "MACO-AI: Multi-agent Code Optimization via Annotations and Intrinsics": {
     "type": "INPROCEEDINGS",
     "key": "10.1145/3832783.3844580",
@@ -45852,7 +45775,7 @@
     "title": "Automatically Learning Vulnerability Patterns for Scalable Static Analysis of Web Applications",
     "year": "2026",
     "venue": "CCS2026",
-    "url": "https://doi.org/10.1145/3830454.3846556",
+    "url": "https://arxiv.org/abs/2504.16057",
     "booktitle": "CCS2026",
     "doi": "10.1145/3830454.3846556",
     "pages": "4597-4611",

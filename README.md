@@ -1,6 +1,6 @@
 # Agentic Software Engineering (ASE) <a href="https://github.com/chengpeng-wang/ASE"><img src="https://img.shields.io/github/stars/chengpeng-wang/ASE" width="120" height="26" /></a>
 
-A curated literature database of **2,453** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
+A curated literature database of **2,449** research papers on Agentic Software Engineering, drawn from top-tier venues in Software Engineering, Programming Languages, Security, and NLP. This repository also provides an **automated paper-labeling skill** — a Claude Code pipeline that extracts, filters, and classifies new papers from raw proceedings files in various formats (e.g., bib and html), keeping the database up to date with minimal manual effort.
 
 ## Table of Contents
 
@@ -54,11 +54,11 @@ Tracked venues (processed proceedings):
 |:------|:-----|:-----|:-----|:-----|:-----|:-----|------:|
 | ICSE | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;23 | `████░░░░░░░░░░░░░░░░`&nbsp;49 | `███████░░░░░░░░░░░░░`&nbsp;89 | `████████████░░░░░░░░`&nbsp;150 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;15 | **326** |
 | FSE | — | `██░░░░░░░░░░░░░░░░░░`&nbsp;25 | `███░░░░░░░░░░░░░░░░░`&nbsp;39 | `████░░░░░░░░░░░░░░░░`&nbsp;48 | `██████████░░░░░░░░░░`&nbsp;121 | — | **233** |
-| ASE | — | `███░░░░░░░░░░░░░░░░░`&nbsp;34 | `██████░░░░░░░░░░░░░░`&nbsp;76 | `██████████████░░░░░░`&nbsp;178 | `████████████████████`&nbsp;246 | — | **534** |
-| ISSTA | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;9 | `███░░░░░░░░░░░░░░░░░`&nbsp;40 | `███░░░░░░░░░░░░░░░░░`&nbsp;43 | `██████████░░░░░░░░░░`&nbsp;119 | — | **212** |
+| ASE | — | `███░░░░░░░░░░░░░░░░░`&nbsp;34 | `██████░░░░░░░░░░░░░░`&nbsp;75 | `███████████████░░░░░`&nbsp;178 | `████████████████████`&nbsp;245 | — | **532** |
+| ISSTA | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;9 | `███░░░░░░░░░░░░░░░░░`&nbsp;40 | `████░░░░░░░░░░░░░░░░`&nbsp;43 | `██████████░░░░░░░░░░`&nbsp;119 | — | **212** |
 | TSE | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;11 | `██░░░░░░░░░░░░░░░░░░`&nbsp;22 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;3 | — | **37** |
 | TOSEM | — | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4 | `██░░░░░░░░░░░░░░░░░░`&nbsp;21 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;1 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4 | — | **30** |
-| **Total** | **1** | **106** | **247** | **360** | **643** | **15** | **1372** |
+| **Total** | **1** | **106** | **246** | **360** | **642** | **15** | **1370** |
 
 #### 🔬 Programming Languages (PL)
 
@@ -105,7 +105,7 @@ Tracked venues (processed proceedings):
 
 | Source | Papers |
 |:-------|-------:|
-| arXiv (2023: 5, 2024: 13, 2025: 7, 2026: 185) | 210 |
+| arXiv (2023: 4, 2024: 13, 2025: 6, 2026: 185) | 208 |
 | AAAI (2024: 1, 2025: 3, 2027: 1) | 5 |
 | ICST (2025: 1, 2027: 2) | 3 |
 | LLM4Code (2025: 2, 2027: 1) | 3 |
@@ -149,7 +149,7 @@ Tracked venues (processed proceedings):
 | TECS (2026: 1) | 1 |
 | TKDD (2024: 1) | 1 |
 | TPS-ISA (2023: 1) | 1 |
-| **Total** | **269** |
+| **Total** | **267** |
 
 <!-- VENUES:END -->
 
@@ -167,10 +167,10 @@ LLMs and agents that analyze, verify, test and secure programs. This is the prim
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Static Analysis** | Bug Detection (57), Alarm Triage (19), Checker Synthesis (16), Data-flow Analysis (44), Pointer Analysis (4), Call Graph Construction (5), Type Inference (22), Symbolic Execution (12), Abstract Interpretation (5) | 217 |
+| **Static Analysis** | Bug Detection (57), Alarm Triage (19), Checker Synthesis (14), Data-flow Analysis (44), Pointer Analysis (4), Call Graph Construction (5), Type Inference (22), Symbolic Execution (12), Abstract Interpretation (5) | 215 |
 | **Formal Verification** | Specification Inference (73), Proof Generation (42), Model Checking (11), Equivalence Checking (5) | 131 |
-| **Dynamic Analysis** | Test Generation (187), Test Oracle (47), Fuzzing (89), Mutation Testing (11), Fault Localization (55), Bug Reproduction (25) | 409 |
-| **Security Analysis** | Vulnerability Detection (150), Exploit Generation (29), Penetration Testing (18), Malware Detection (21), Patch Analysis (28) | 262 |
+| **Dynamic Analysis** | Test Generation (186), Test Oracle (47), Fuzzing (89), Mutation Testing (11), Fault Localization (55), Bug Reproduction (25) | 408 |
+| **Security Analysis** | Vulnerability Detection (149), Exploit Generation (29), Penetration Testing (18), Malware Detection (21), Patch Analysis (28) | 261 |
 
 ### Program Analysis for Agents
 
@@ -187,7 +187,7 @@ LLMs and agents that write, transform and maintain software.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Code Generation** | Program Synthesis (387), Code Completion (57), Issue Resolution (58), Program Repair (173), Code Translation (69), Refactoring (29), Code Optimization (31), Decompilation (25) | 816 |
+| **Code Generation** | Program Synthesis (387), Code Completion (57), Issue Resolution (58), Program Repair (173), Code Translation (69), Refactoring (29), Code Optimization (31), Decompilation (24) | 815 |
 | **Software Lifecycle** | Code Review (37), Code Summarization (57), Commit Message Generation (14), Log Analysis (32), Incident Management (25), Build Automation (19), Code Search (33), Clone Detection (18), Requirements Engineering (36) | 289 |
 
 ### AI Foundations
@@ -196,7 +196,7 @@ How agents and code models are built, and the security of the models themselves.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Agent Design** | Planning (41), Memory (34), Tool Use (83), Multi-Agent (150), Self-Refinement (20), Context Retrieval (116), Constrained Decoding (24), Tool Feedback (70), Output Validation (58) | 557 |
+| **Agent Design** | Planning (41), Memory (34), Tool Use (83), Multi-Agent (150), Self-Refinement (20), Context Retrieval (116), Constrained Decoding (24), Tool Feedback (69), Output Validation (58) | 556 |
 | **Code Model** | Pre-training (44), Fine-tuning (149), Reinforcement Learning (63), Data Synthesis (81), Representation Learning (50), Interpretability (42), Model Efficiency (52) | 440 |
 | **Model Security** | Adversarial Attack (36), Backdoor (23), Memorization (24), Secure Code Generation (44), Watermarking (12), Generated Code Detection (11), Jailbreaking (12) | 161 |
 
@@ -206,7 +206,7 @@ Benchmarks, empirical and human studies, and surveys.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Evaluation** | Benchmark (331), Empirical Study (350), Human Study (89), Survey (35) | 787 |
+| **Evaluation** | Benchmark (330), Empirical Study (350), Human Study (89), Survey (35) | 786 |
 
 ### Program Domains
 
@@ -214,7 +214,7 @@ An orthogonal dimension: the kind of program a paper targets.
 
 | Category | Sub-Categories | Papers |
 |----------|---------------|--------|
-| **Program Domain** | OS Kernel (23), Compiler (38), Network Protocol (30), Smart Contract (52), Binary (65), Web Application (93), Mobile Application (73), Database (48), Deep Learning System (27), Embedded System (29), Hardware Design (11), Cloud System (36), Autonomous System (9), Data Science (19) | 529 |
+| **Program Domain** | OS Kernel (23), Compiler (38), Network Protocol (30), Smart Contract (52), Binary (64), Web Application (93), Mobile Application (73), Database (48), Deep Learning System (27), Embedded System (29), Hardware Design (11), Cloud System (36), Autonomous System (9), Data Science (19) | 528 |
 
 <!-- TAXONOMY:END -->
 
@@ -228,6 +228,8 @@ Each venue's proceedings are processed through a four-stage pipeline:
 2. **Filter** — retain papers whose title or abstract contains both LLM-related terms (e.g., "large language model", "GPT", "agent") and code-related terms (e.g., "program", "software", "testing", "verification"). This keyword pass is deliberately permissive (high recall).
 3. **Classify** — pass each candidate to the Claude API, which verifies relevance and assigns taxonomy labels. A paper is included only if LLMs or AI agents constitute a **central contribution**, not merely a baseline or comparison point.
 4. **Merge** — add the classified papers to the canonical database (`data/labeldata/labeldata.json`) and regenerate the website.
+
+Each study is counted **once**. A preprint that has been published (or that its authors report as accepted) is listed under its conference or journal, with the link still pointing to arXiv, and a poster, tool demo or other short version that presents the same work is merged into the full paper.
 
 ---
 
